@@ -7,6 +7,7 @@ export default defineConfig({
     imageService: 'compile',
   }),
   site: 'https://sunrisegases.com',
+  trailingSlash: 'always',
   compressHTML: true,
   prefetch: {
     prefetchAll: false,
