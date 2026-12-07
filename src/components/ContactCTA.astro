@@ -6,10 +6,10 @@ const msg = product
   ? `Hi Sunrise Gases, I need ${product} in Nagpur.\nQuantity: \nDelivery location: `
   : `Hi Sunrise Gases, I would like a quote.\nGas / product: \nQuantity: \nDelivery location: `;
 const title = heading ?? (product ? `Need ${product} in Nagpur?` : 'Need gas cylinders in Nagpur?');
-const label = product ?? 'general';
 const mail = mailtoLink(product ? `Enquiry: ${product}` : 'Enquiry: gas cylinders', `Hello Sunrise Gases,\n\nI need ${product ?? 'gas cylinders'} in Nagpur.\nQuantity: \nDelivery location: \n`);
+const Tag = variant === 'card' ? 'section' : 'div';
 ---
-<section class={`cta cta--${variant}`}>
+<Tag class={`cta cta--${variant}`}>
   {variant === 'card' && (
     <div class="cta-text">
       <h2 class="cta-title">{title}</h2>
@@ -21,7 +21,7 @@ const mail = mailtoLink(product ? `Enquiry: ${product}` : 'Enquiry: gas cylinder
     <a class="btn btn--wa" href={waLink(msg)} target="_blank" rel="noopener">WhatsApp us</a>
     <a class="btn btn--mail" href={mail}>Email us</a>
   </div>
-</section>
+</Tag>
 <style>
   .cta--card { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; background: var(--color-card); border: 1px solid var(--color-border); border-radius: var(--radius-cards); padding: 1.5rem; margin: 2rem 0; }
   .cta--hero { margin-top: 1.25rem; }
