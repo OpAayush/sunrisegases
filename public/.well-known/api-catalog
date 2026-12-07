@@ -1,29 +1,38 @@
 {
   "linkset": [
     {
-      "anchor": "https://sunrisegases.com/",
-      "describedby": [
+      "anchor": "https://sunrisegases.com/feeds/openai-products.jsonl.gz",
+      "service-desc": [
+        {
+          "href": "https://sunrisegases.com/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
         {
           "href": "https://sunrisegases.com/llms.txt",
           "type": "text/markdown"
-        },
+        }
+      ],
+      "alternate": [
+        {
+          "href": "https://sunrisegases.com/feeds/openai-products.csv",
+          "type": "text/csv"
+        }
+      ]
+    },
+    {
+      "anchor": "https://sunrisegases.com/llms.txt",
+      "service-desc": [
+        {
+          "href": "https://sunrisegases.com/.well-known/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
         {
           "href": "https://sunrisegases.com/llms-full.txt",
           "type": "text/markdown"
-        },
-        {
-          "href": "https://sunrisegases.com/index.md",
-          "type": "text/markdown"
-        }
-      ],
-      "item": [
-        {
-          "href": "https://sunrisegases.com/feeds/openai-products.jsonl",
-          "type": "application/x-ndjson"
-        },
-        {
-          "href": "https://sunrisegases.com/sitemap.xml",
-          "type": "application/xml"
         }
       ]
     }

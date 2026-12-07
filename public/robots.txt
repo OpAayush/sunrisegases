@@ -18,6 +18,7 @@ User-agent: Perplexity-User
 User-agent: DuckAssistBot
 User-agent: MistralAI-User
 User-agent: Applebot
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://sunrisegases.com/sitemap.xml

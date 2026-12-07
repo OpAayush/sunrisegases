@@ -1,0 +1,130 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Sunrise Gases Nagpur Static Catalog & Discovery API",
+    "version": "1.0.0",
+    "description": "Read-only static HTTP catalog, Markdown-for-Agents endpoints, and OpenAI Commerce product feeds for Sunrise Gases (Nagpur, Maharashtra, India).",
+    "contact": {
+      "name": "Sunrise Gases",
+      "url": "https://sunrisegases.com/contact/",
+      "email": "info@sunrisegases.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://sunrisegases.com",
+      "description": "Production static edge"
+    }
+  ],
+  "paths": {
+    "/index.md": {
+      "get": {
+        "operationId": "getHomepageMarkdown",
+        "summary": "Get homepage catalog overview in Markdown",
+        "responses": {
+          "200": {
+            "description": "Homepage Markdown with YAML frontmatter and JSON-LD",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/{collection}/{slug}.md": {
+      "get": {
+        "operationId": "getProductOrIndustryMarkdown",
+        "summary": "Get full product or industry specification in Markdown",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured Markdown specification",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feeds/openai-products.jsonl.gz": {
+      "get": {
+        "operationId": "getProductFeedJsonlGz",
+        "summary": "Download gzip-compressed UTF-8 JSONL product feed (71 SKUs)",
+        "responses": {
+          "200": {
+            "description": "Gzipped JSONL product catalog",
+            "content": {
+              "application/gzip": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feeds/openai-products.csv": {
+      "get": {
+        "operationId": "getProductFeedCsv",
+        "summary": "Download UTF-8 CSV product feed (71 SKUs)",
+        "responses": {
+          "200": {
+            "description": "UTF-8 CSV product catalog",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Get concise LLM catalog index",
+        "responses": {
+          "200": {
+            "description": "Concise Markdown index",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

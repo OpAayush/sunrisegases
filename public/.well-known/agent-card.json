@@ -7,6 +7,23 @@
     "organization": "Sunrise Gases",
     "url": "https://sunrisegases.com/"
   },
+  "supportedInterfaces": [
+    {
+      "url": "https://sunrisegases.com/index.md",
+      "protocolBinding": "HTTP+Markdown",
+      "protocolVersion": "1.0"
+    },
+    {
+      "url": "https://sunrisegases.com/.well-known/api-catalog",
+      "protocolBinding": "RFC9727",
+      "protocolVersion": "1.0"
+    },
+    {
+      "url": "https://sunrisegases.com/feeds/openai-products.jsonl.gz",
+      "protocolBinding": "JSONL+GZIP",
+      "protocolVersion": "1.0"
+    }
+  ],
   "capabilities": {
     "streaming": false,
     "pushNotifications": false,

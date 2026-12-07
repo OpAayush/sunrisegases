@@ -12,12 +12,12 @@ const logoSrc = logo['/src/assets/products/logo-sunrise-gases.webp'].default.src
 
 <nav class="nav" aria-label="Primary">
   <div class="nav-inner">
-    <a href="/" class="nav-logo">
-      <img src={logoSrc} alt="Sunrise Gases" class="nav-logo-img" />
+    <a href="/" class="nav-logo" aria-label="Sunrise Gases Home">
+      <img src={logoSrc} alt="Sunrise Gases" width="36" height="36" decoding="async" class="nav-logo-img" />
     </a>
     <ul class="nav-links">
       {links.map((link) => (
-        <li><a href={link.href} class="nav-link" aria-current={currentPath.startsWith(link.href) && link.href !== '/' ? 'page' : undefined}>{link.icon && <img src={iconSrc(link.icon)} alt="" class="nav-link-icon" />}{link.label}</a></li>
+        <li><a href={link.href} class="nav-link" aria-current={currentPath.startsWith(link.href) && link.href !== '/' ? 'page' : undefined}>{link.icon && <img src={iconSrc(link.icon)} alt="" width="16" height="16" decoding="async" class="nav-link-icon" />}{link.label}</a></li>
       ))}
     </ul>
   </div>

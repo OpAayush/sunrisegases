@@ -92,7 +92,7 @@ const faqSchema = {
     </div>
   </section>
 
-  <section class="gas-grid-section">
+  <div class="gas-grid-section">
     <div class="gas-grid">
       {gases.sort((a, b) => a.data.name.localeCompare(b.data.name)).map((gas) => {
         const basePurity = gas.data.grades?.[0]?.purity;
@@ -118,9 +118,9 @@ const faqSchema = {
       <a href="/gases/" class="gas-all-link">View all industrial gases &rarr;</a>
       <a href="/specialty-gases/ultra-high-pure-gases/" class="gas-all-link">Explore 99.999% UHP lab gases &rarr;</a>
     </div>
-  </section>
+  </div>
 
-  <section class="also-section">
+  <div class="also-section">
     <div class="also-row">
       <span class="also-label">Specialty &amp; Cooling</span>
       <a href="/gas-mixtures/" class="also-link">
@@ -139,7 +139,7 @@ const faqSchema = {
         <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" width="14" height="14" loading="lazy" decoding="async" /> Liquid nitrogen (LN2)
       </a>
     </div>
-  </section>
+  </div>
 
   <section class="categories-section">
     <div class="categories-grid">
@@ -156,12 +156,12 @@ const faqSchema = {
     </div>
   </section>
 
-  <section class="gallery-section">
+  <div class="gallery-section">
     <div class="gallery">
       <Image src={homepage1} alt="Sunrise Gases cylinder facility in Nagpur" class="gallery-img" widths={[160, 320]} sizes="(max-width: 600px) 160px, 200px" loading="lazy" />
       <Image src={homepage2} alt="BIS and CCOE approved gas cylinders at Sunrise Gases Nagpur" class="gallery-img" widths={[160, 320]} sizes="(max-width: 600px) 160px, 200px" loading="lazy" />
     </div>
-  </section>
+  </div>
 
   <section class="lp" style="padding-bottom:0">
     <h2 class="lp-h2" style="margin-top:0">Gas cylinder delivery across Nagpur and within 200 km</h2>
@@ -225,10 +225,10 @@ const faqSchema = {
     </div>
   </section>
 
-  <section class="cta-section">
+  <div class="cta-section">
     <p class="cta-text">Need a gas cylinder refill, medical oxygen, dry ice, or bulk supply in Nagpur? We are open 24 hours a day, 7 days a week.</p>
     <a href="/contact/" class="cta-button">Get a quote &rarr;</a>
-  </section>
+  </div>
 </BaseLayout>
 
 <style>

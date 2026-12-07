@@ -57,7 +57,7 @@ const ogImageAlt = firstRasterImg?.alt ?? `${hero.name} supplied by Sunrise Gase
       <div class="product-images">
         {images.map((img) =>
           img.src.format === 'svg' ? (
-            <img src={img.src.src} alt={img.alt} class="product-image" loading="lazy" />
+            <img src={img.src.src} alt={img.alt} width={img.src.width} height={img.src.height} decoding="async" class="product-image" loading="lazy" />
           ) : (
             <Image
               src={img.src}

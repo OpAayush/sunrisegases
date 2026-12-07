@@ -33,7 +33,7 @@ export const STATIC_PAGES = [
   '/biomass-fuel/',
   '/industries/',
   '/about/',
-  '/quality-and-safety/',
+  '/quality-and-safety/', '/privacy-policy/',
   '/contact/',
   '/service-area/',
   '/locations/',

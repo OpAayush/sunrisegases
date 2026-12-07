@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { BUSINESS } from '../data/business';
+---
+
+<BaseLayout
+  title="Privacy Policy & Business Terms | Sunrise Gases Nagpur"
+  description="Privacy policy, contact inquiry handling, and business terms for Sunrise Gases in Nagpur, Maharashtra."
+  crumbName="Privacy Policy"
+>
+  <article class="detail">
+    <header class="detail-hero">
+      <span class="detail-label">Legal &amp; Trust</span>
+      <h1 class="detail-name">Privacy Policy &amp; Business Terms</h1>
+      <p class="detail-summary">
+        How Sunrise Gases (Nagpur, Maharashtra) handles website visits, phone and WhatsApp inquiries, and B2B order requests.
+      </p>
+    </header>
+
+    <section class="detail-section">
+      <h2>Information We Collect</h2>
+      <p>
+        This website is a static informational catalog. We do not run user accounts, payment checkouts, third-party ad trackers, or marketing cookies. When you call {BUSINESS.phoneDisplay}, message us on WhatsApp, or email {BUSINESS.email}, we use your contact details only to quote, schedule, and fulfill your gas cylinder, cryogenic, welding, or fire safety order.
+      </p>
+    </section>
+
+    <section class="detail-section">
+      <h2>Analytics &amp; Edge Security</h2>
+      <p>
+        Basic aggregated traffic and performance metrics are served through Cloudflare without storing personal profiles or cross-site tracking cookies.
+      </p>
+    </section>
+
+    <section class="detail-section">
+      <h2>Safety Compliance &amp; Cylinder Terms</h2>
+      <p>
+        All gas cylinders are supplied in BIS-certified and CCOE (PESO) approved vessels. Material Safety Data Sheets (MSDS) and batch purity or hydrotest certificates are provided on request. Rental cylinders remain the property of {BUSINESS.name} unless purchased outright.
+      </p>
+    </section>
+
+    <section class="detail-section">
+      <h2>Contact Us</h2>
+      <p>
+        For any privacy or compliance questions, email <a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a> or call <a href={`tel:${BUSINESS.phone}`}>{BUSINESS.phoneDisplay}</a>.
+      </p>
+    </section>
+  </article>
+</BaseLayout>
