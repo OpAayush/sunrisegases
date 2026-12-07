@@ -1,0 +1,31 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://sunrisegases.com/",
+      "describedby": [
+        {
+          "href": "https://sunrisegases.com/llms.txt",
+          "type": "text/markdown"
+        },
+        {
+          "href": "https://sunrisegases.com/llms-full.txt",
+          "type": "text/markdown"
+        },
+        {
+          "href": "https://sunrisegases.com/index.md",
+          "type": "text/markdown"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://sunrisegases.com/feeds/openai-products.jsonl",
+          "type": "application/x-ndjson"
+        },
+        {
+          "href": "https://sunrisegases.com/sitemap.xml",
+          "type": "application/xml"
+        }
+      ]
+    }
+  ]
+}

@@ -164,7 +164,7 @@ export const LOCAL_PAGES: LocalPage[] = [
   {
     slug: 'medical-oxygen-cylinder-nagpur',
     crumb: 'Medical oxygen in Nagpur',
-    title: 'Medical Oxygen Cylinder in Nagpur 24x7 | Sunrise Gases',
+    title: '24x7 Medical Oxygen Cylinder Supply Nagpur | Sunrise Gases',
     description: '24x7 medical oxygen cylinder sale, rent and refill in Nagpur (10L B-type and 47L Jumbo D-type) for hospitals, clinics and home care. Call +91-7743916090.',
     h1: 'Medical oxygen cylinder supply and rent in Nagpur',
     serviceType: 'Medical oxygen cylinder supply, rental and refilling',

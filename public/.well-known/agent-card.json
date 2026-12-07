@@ -1,0 +1,39 @@
+{
+  "name": "Sunrise Gases Nagpur",
+  "description": "Nagpur supplier of UHP, industrial, medical, refrigerant, calibration and cryogenic gases, dry ice, liquid nitrogen, welding supplies, fire safety, and advertising balloons. Open 24x7.",
+  "url": "https://sunrisegases.com/",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Sunrise Gases",
+    "url": "https://sunrisegases.com/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "text/markdown"
+  ],
+  "defaultOutputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "catalog-lookup",
+      "name": "Product & Gas Catalog Lookup",
+      "description": "Retrieve specifications, cylinder sizes, safety documentation, and Nagpur delivery coverage for 71 industrial, medical, cryogenic, welding, and fire safety products.",
+      "tags": [
+        "nagpur",
+        "industrial-gases",
+        "medical-oxygen",
+        "dry-ice",
+        "liquid-nitrogen",
+        "welding"
+      ]
+    }
+  ],
+  "documentationUrl": "https://sunrisegases.com/llms.txt"
+}

@@ -82,7 +82,7 @@ const faqSchema = {
 <BaseLayout businessSchema="full" title="Sunrise Gases Nagpur | Industrial & Medical Gases 24x7" description="Nagpur supplier of UHP, industrial, medical & refrigerant gases, dry ice, liquid nitrogen, welding & fire safety. BIS/CCOE cylinders, 24x7 delivery: +91-7743916090." schemas={[faqSchema]}>
   <section class="hero">
     <div class="hero-bg-decor" aria-hidden="true">
-      <img src={iconSrc('icon-flame')} alt="" />
+      <img src={iconSrc('icon-flame')} alt="" width="280" height="280" decoding="async" />
     </div>
     <div class="hero-content">
       <h1 class="hero-title">Industrial, medical &amp; specialty<br />gases <span class="hero-accent">supplied across Nagpur</span></h1>
@@ -124,19 +124,19 @@ const faqSchema = {
     <div class="also-row">
       <span class="also-label">Specialty &amp; Cooling</span>
       <a href="/gas-mixtures/" class="also-link">
-        <img src={iconSrc('icon-flame')} alt="" class="also-icon" /> Gas mixtures (Argoshield, P10, Zero Air)
+        <img src={iconSrc('icon-flame')} alt="" class="also-icon" width="14" height="14" loading="lazy" decoding="async" /> Gas mixtures (Argoshield, P10, Zero Air)
       </a>
       <a href="/specialty-gases/" class="also-link">
-        <img src={iconSrc('icon-shield')} alt="" class="also-icon" /> UHP, SF6 &amp; calibration gases
+        <img src={iconSrc('icon-shield')} alt="" class="also-icon" width="14" height="14" loading="lazy" decoding="async" /> UHP, SF6 &amp; calibration gases
       </a>
       <a href="/refrigerants/" class="also-link">
-        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" /> Refrigerants (R134a, R410A, R404A)
+        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" width="14" height="14" loading="lazy" decoding="async" /> Refrigerants (R134a, R410A, R404A)
       </a>
       <a href="/cryogenic/dry-ice/" class="also-link">
-        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" /> Dry ice Nagpur
+        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" width="14" height="14" loading="lazy" decoding="async" /> Dry ice Nagpur
       </a>
       <a href="/cryogenic/liquid-nitrogen/" class="also-link">
-        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" /> Liquid nitrogen (LN2)
+        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" width="14" height="14" loading="lazy" decoding="async" /> Liquid nitrogen (LN2)
       </a>
     </div>
   </section>
@@ -146,7 +146,7 @@ const faqSchema = {
       {secondaryCategories.map((cat) => (
         <a href={cat.href} class="category-card">
           <div class="category-card-icon">
-            <img src={iconSrc(cat.icon)} alt="" />
+            <img src={iconSrc(cat.icon)} alt="" width="22" height="22" loading="lazy" decoding="async" />
           </div>
           <h2 class="category-title">{cat.label}</h2>
           <p class="category-description">{cat.description}</p>

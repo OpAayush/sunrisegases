@@ -1,0 +1,26 @@
+{
+  "serverInfo": {
+    "name": "sunrisegases-catalog",
+    "version": "1.0.0",
+    "title": "Sunrise Gases Nagpur Static Catalog"
+  },
+  "description": "Read-only static product catalog, Markdown specifications, and OpenAI Commerce JSONL feed for Sunrise Gases in Nagpur, Maharashtra, India.",
+  "documentationUrl": "https://sunrisegases.com/llms.txt",
+  "resources": [
+    {
+      "uri": "https://sunrisegases.com/llms.txt",
+      "name": "Catalog Index",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://sunrisegases.com/llms-full.txt",
+      "name": "Full Markdown Catalog",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://sunrisegases.com/feeds/openai-products.jsonl",
+      "name": "OpenAI Commerce Feed",
+      "mimeType": "application/x-ndjson"
+    }
+  ]
+}

@@ -8,7 +8,7 @@ Features deferred from initial build. To be implemented when dynamic infrastruct
 - Schema: name, company, email, phone, gas/product, quantity, delivery pincode, message
 
 > **Note on `quote.ts` placement:** the stub lives at the repo root, outside
-> `src/pages/`, so it is intentionally inert — Astro only builds routes under
+> `src/pages/`, so it is intentionally inert - Astro only builds routes under
 > `src/pages/`. Move it to `src/pages/api/quote.ts` (or similar) when wiring the
 > form, not before.
 
@@ -19,7 +19,7 @@ Features deferred from initial build. To be implemented when dynamic infrastruct
 > `_worker.js` and two coordinated changes are required or the route will 404
 > instead of executing:
 > 1. Add `"main": "./dist/_worker.js/index.js"` to `wrangler.jsonc`.
-> 2. Set `assets.run_worker_first` to a scoped array — `["/api/*"]` — not `true`
+> 2. Set `assets.run_worker_first` to a scoped array - `["/api/*"]` - not `true`
 >    (blanket `true` routes every static page through Worker invocation first,
 >    reintroducing latency/cost; scoping keeps the fast static path intact).
 

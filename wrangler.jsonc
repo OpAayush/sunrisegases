@@ -1,7 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "sunrisegases",
-  "compatibility_date": "2026-07-31",
+  "compatibility_date": "2026-10-03",
   "routes": [
     {
       "pattern": "sunrisegases.com",

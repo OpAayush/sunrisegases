@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "sunrise-gases-catalog",
+      "type": "skill-md",
+      "description": "Query 71 industrial, medical, cryogenic, welding, and fire safety products supplied 24x7 by Sunrise Gases in Nagpur, India.",
+      "url": "https://sunrisegases.com/agent-skills/sunrise-gases-catalog/SKILL.md",
+      "digest": "sha256:148ee1b082b25352b1f883f208ad1a13d33de8dd5b3b2ced863d9bf64dba4082"
+    }
+  ]
+}

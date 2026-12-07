@@ -1,8 +1,6 @@
 ---
 import '@fontsource/barlow-condensed/latin-700.css';
-import '@fontsource/barlow-condensed/latin-800.css';
 import '@fontsource/inter/latin-400.css';
-import '@fontsource/inter/latin-500.css';
 import '@fontsource/inter/latin-600.css';
 import '@fontsource/jetbrains-mono/latin-400.css';
 import '@fontsource/playfair-display/latin-600.css';
@@ -84,7 +82,8 @@ const siteName = 'Sunrise Gases';
     <link rel="preload" as="font" type="font/woff2" href={interLatin400} crossorigin />
     <link rel="preload" as="font" type="font/woff2" href={barlow700} crossorigin />
     <link rel="preload" as="font" type="font/woff2" href={playfair600} crossorigin />
-    {mdHref && <link rel="alternate" type="text/markdown" href={`https://sunrisegases.com${mdHref}`} />}
+    <link rel="alternate" type="text/markdown" href={`https://sunrisegases.com${mdHref || (Astro.url.pathname === "/" ? "/index.md" : "/llms.txt")}`} />
+    <link rel="api-catalog" href="https://sunrisegases.com/.well-known/api-catalog" />
     {businessSchema === 'full' && <script is:inline type="application/ld+json" set:html={JSON.stringify(businessGraph())} />}
     {autoCrumbSchema && <script is:inline type="application/ld+json" set:html={JSON.stringify(autoCrumbSchema)} />}
     {schemas?.map((schema) => (

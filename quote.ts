@@ -11,7 +11,7 @@ export const POST: APIRoute = async ({ request }) => {
     return new Response(JSON.stringify({ error: 'invalid payload' }), { status: 400 });
   }
 
-  // Placeholder ack — replace with queue.send(body) once LEAD_QUEUE binding exists.
+  // Placeholder ack - replace with queue.send(body) once LEAD_QUEUE binding exists.
   return new Response(JSON.stringify({ ok: true }), {
     status: 200,
     headers: { 'content-type': 'application/json' },

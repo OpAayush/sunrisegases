@@ -7,7 +7,12 @@ export default defineConfig({
     imageService: 'compile',
   }),
   site: 'https://sunrisegases.com',
+  compressHTML: true,
+  prefetch: {
+    prefetchAll: false,
+    defaultStrategy: 'hover',
+  },
   build: {
-    inlineStylesheets: 'auto',
+    inlineStylesheets: 'always',
   },
 });
