@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// SEO audit for sunrisegases.com — audits BUILT HTML (dist/client) with a real
+// SEO audit for sunrisegases.com, audits BUILT HTML (dist/client) with a real
 // parser approach (HTML comments stripped first), plus live-site checks.
 // Usage: node scripts/seo-audit.mjs [--live]
 
@@ -84,16 +84,16 @@ for (const p of pages) {
   const types = p.lds.flatMap((ld) => Array.isArray(ld['@graph']) ? ld['@graph'].map((n) => n['@type']) : [ld['@type']]);
   if (!p.lds.length) flag('MED', p.path, 'NO JSON-LD on page');
   for (const t of types) {
-    if (t === 'Product') flag('HIGH', p.path, '@type Product present — must not appear without real offers');
+    if (t === 'Product') flag('HIGH', p.path, '@type Product present, must not appear without real offers');
     if (t === 'FAQPage') flag('OK', p.path, 'FAQPage present');
     if (t === 'Service') flag('OK', p.path, 'Service present');
     if (t === 'BreadcrumbList') flag('OK', p.path, 'BreadcrumbList present');
     if (t === 'LocalBusiness') flag('OK', p.path, 'LocalBusiness present');
   }
   const hasRating = JSON.stringify(p.lds).match(/"aggregateRating"/);
-  if (hasRating) flag('HIGH', p.path, 'aggregateRating found — fabrication risk');
+  if (hasRating) flag('HIGH', p.path, 'aggregateRating found, fabrication risk');
   const hasCatalog = JSON.stringify(p.lds).match(/"hasOfferCatalog"/);
-  if (hasCatalog) flag('HIGH', p.path, 'hasOfferCatalog found — phantom Product bug regressed');
+  if (hasCatalog) flag('HIGH', p.path, 'hasOfferCatalog found, phantom Product bug regressed');
 }
 
 // ---- uniqueness checks ----

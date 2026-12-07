@@ -1,0 +1,50 @@
+{
+  "slug": "gas-cutting-nozzles",
+  "name": "Gas Cutting Nozzles (DA & LPG)",
+  "itemId": "SG-WELD-NOZZLES",
+  "category": "Welding & Cutting Accessories",
+  "summary": "Precision copper gas cutting nozzles (ANM for acetylene, PNM for LPG) in sizes 1/32 to 3/32 inch for clean, low-slag steel cutting in Nagpur.",
+  "specs": [
+    {
+      "label": "Types",
+      "value": "ANM (Acetylene single-piece) and PNM (LPG / Propane two-piece)"
+    },
+    {
+      "label": "Sizes",
+      "value": "1/32, 3/64, 1/16, 5/64, 3/32 inch"
+    },
+    {
+      "label": "Material",
+      "value": "High-conductivity tellurium copper"
+    },
+    {
+      "label": "Application",
+      "value": "3 mm to 300 mm steel plate cutting"
+    }
+  ],
+  "applications": [
+    "Manual and pug-machine oxy-fuel steel cutting",
+    "Fabrication shops in Hingna MIDC and Butibori",
+    "CNC profile cutting tables",
+    "Scrap cutting and heavy engineering maintenance"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/cylinder-cap.svg",
+      "alt": "Copper ANM and PNM gas cutting nozzles in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Gas Cutting Nozzles (ANM & PNM) Nagpur | Sunrise Gases",
+    "description": "Copper ANM (acetylene) and PNM (LPG) gas cutting nozzles in all sizes in Nagpur for clean steel plate cutting and fabrication. Call +91-7743916090."
+  },
+  "about": [
+    "Worn cutting nozzles waste oxygen and fuel gas while leaving rough slag edges. Sunrise Gases stocks precision-drilled copper ANM and PNM nozzles in all standard sizes for Nagpur fabrication shops."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between ANM and PNM cutting nozzles?",
+      "answer": "ANM nozzles are one-piece copper nozzles for dissolved acetylene, while PNM nozzles are two-piece nozzles built for LPG and propane."
+    }
+  ]
+}

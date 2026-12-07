@@ -13,7 +13,7 @@ const other = BUSINESS.branches.find((x) => x.slug !== b.slug)!;
 const isOffice = b.slug === 'sadar';
 const title = isOffice ? 'Sunrise Gases Sadar Office, Nagpur | Orders & Enquiries' : 'Sunrise Gases MIDC Hingna Road Godown, Nagpur';
 const description = isOffice
-  ? `Sunrise Gases registered office at Gandhi Chowk, Sadar, Nagpur — enquiries, orders and billing. Cylinders delivered across Nagpur. Call ${BUSINESS.phone}.`
+  ? `Sunrise Gases registered office at Gandhi Chowk, Sadar, Nagpur, enquiries, orders and billing. Cylinders delivered across Nagpur. Call ${BUSINESS.phone}.`
   : `Sunrise Gases office, godown and cylinder dispatch at MIDC Hingna Road, Nagpur. Open 24 hours. Delivery across Nagpur. Call ${BUSINESS.phone}.`;
 const does = isOffice
   ? ['Enquiries, quotations and order booking', 'Billing and accounts', 'Cylinders transported to Sadar, with delivery across Nagpur']
@@ -32,14 +32,14 @@ const schemas = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnt
 ---
 <BaseLayout title={title} description={description} businessSchema="full" schemas={schemas} crumbName={b.name}>
   <article class="lp">
-    <h1 class="lp-title">Sunrise Gases — {b.name}, Nagpur</h1>
+    <h1 class="lp-title">Sunrise Gases, {b.name}, Nagpur</h1>
     <p class="lp-lead">{b.blurb}</p>
     <div class="lp-grid">
       <section class="lp-card">
         <h2 class="lp-h2" style="margin-top:0">Address &amp; contact</h2>
         <address>{b.streetAddress}<br />Nagpur, Maharashtra {b.postalCode}</address>
         <p class="lp-p"><a class="lp-link" href={b.mapUrl} target="_blank" rel="noopener">Open in Google Maps →</a></p>
-        <p class="lp-p">Phone: <a class="lp-link" href={telLink}>{BUSINESS.phone}</a><br />Email: <a class="lp-link" href={mailtoLink('Enquiry')}>{BUSINESS.email}</a><br />{b.open24 ? BUSINESS.hoursText : 'Call or WhatsApp any time — orders are taken 24 hours a day.'}</p>
+        <p class="lp-p">Phone: <a class="lp-link" href={telLink}>{BUSINESS.phone}</a><br />Email: <a class="lp-link" href={mailtoLink('Enquiry')}>{BUSINESS.email}</a><br />{b.open24 ? BUSINESS.hoursText : 'Call or WhatsApp any time, orders are taken 24 hours a day.'}</p>
       </section>
       <section class="lp-card"><MapEmbed src={b.embedUrl} title={`Map of ${b.name}`} height={260} /></section>
     </div>

@@ -1,4 +1,4 @@
-# Sunrise Gases — origin robots.txt
+# Sunrise Gases, origin robots.txt
 # Cloudflare's "managed robots.txt" prepends the AI-training crawler blocks
 # (GPTBot, ClaudeBot, Google-Extended, CCBot, ...) and its Content-Signal line
 # (search=yes, ai-train=no, use=reference). Keep this file free of training-bot

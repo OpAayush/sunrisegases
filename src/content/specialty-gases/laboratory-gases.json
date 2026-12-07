@@ -1,0 +1,34 @@
+{
+  "slug": "laboratory-gases",
+  "name": "Laboratory & Analytical Gases",
+  "itemId": "SG-SPEC-LABGAS",
+  "tier": "ultra-high-purity",
+  "purity": "99.995% (Grade 4.5) to 99.999% (Grade 5.0)",
+  "certification": "Batch purity analysis certificate and MSDS available on request",
+  "traceability": "Dedicated clean-service cylinders with brass or SS valves",
+  "applications": [
+    "Gas Chromatography (GC, GC-MS) carrier and make-up gases",
+    "ICP-OES, ICP-MS, and Atomic Absorption Spectroscopy (AAS)",
+    "Pharma QA/QC laboratories in Hingna MIDC and Butibori",
+    "University, pathology, and soil/water testing labs in Nagpur"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/p10-gas-cylinder.webp",
+      "alt": "High-purity laboratory and analytical gas cylinders in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Laboratory & Analytical Gases Nagpur | Sunrise Gases",
+    "description": "High-purity laboratory gases (UHP Nitrogen, Argon, Helium, Hydrogen, Zero Air, AAS Acetylene) in Nagpur for GC, ICP and pharma labs. Call +91-7743916090."
+  },
+  "about": [
+    "Analytical instruments like GC, AAS, and ICP require ultra-low moisture and hydrocarbon levels to prevent baseline drift and column damage. Sunrise Gases supplies Grade 4.5 and Grade 5.0 laboratory gases along with stainless steel double-stage regulators in Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "Do you supply AAS-grade acetylene and nitrous oxide for spectroscopy?",
+      "answer": "Yes. We supply high-purity instrument-grade acetylene, nitrous oxide, argon, helium, nitrogen, and zero air for Nagpur laboratories."
+    }
+  ]
+}

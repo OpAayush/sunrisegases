@@ -14,7 +14,7 @@ const logoSrc = logo['/src/assets/products/logo-sunrise-gases.webp'].default.src
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-col">
-      <img src={logoSrc} alt="Sunrise Gases — industrial and specialty gas manufacturer in Nagpur" class="footer-logo" />
+      <img src={logoSrc} alt="Sunrise Gases: industrial, medical and specialty gas supplier in Nagpur" class="footer-logo" />
       <p class="footer-text">{footerData.description}</p>
       <p class="footer-text"><a href={telLink}>Call {BUSINESS.phone}</a> · <a href={mailtoLink('Enquiry')}>Email</a> · <a href={waLink("Hi Sunrise Gases, I would like a quote.")} target="_blank" rel="noopener">WhatsApp</a></p>
     </div>
@@ -22,12 +22,21 @@ const logoSrc = logo['/src/assets/products/logo-sunrise-gases.webp'].default.src
       <h3 class="footer-heading">Products</h3>
       <ul class="footer-list">
         <li><a href="/gases/">Industrial gases</a></li>
+        <li><a href="/medical/">Medical gases &amp; oxygen</a></li>
+        <li><a href="/welding/">Welding supplies</a></li>
+        <li><a href="/medical/">Medical gases &amp; oxygen</a></li>
+        <li><a href="/welding/">Welding supplies</a></li>
+        <li><a href="/medical/">Medical gases &amp; oxygen</a></li>
+        <li><a href="/welding/">Welding supplies</a></li>
         <li><a href="/gas-mixtures/">Gas mixtures</a></li>
         <li><a href="/refrigerants/">Refrigerants</a></li>
         <li><a href="/cryogenic/">Cryogenic</a></li>
         <li><a href="/specialty-gases/">Specialty gases</a></li>
         <li><a href="/equipment/">Gas equipment</a></li>
         <li><a href="/fire-safety/">Fire safety</a></li>
+        <li><a href="/biomass-fuel/">Biomass fuel (briquettes)</a></li>
+        <li><a href="/biomass-fuel/">Biomass fuel (briquettes)</a></li>
+        <li><a href="/biomass-fuel/">Biomass fuel (briquettes)</a></li>
         <li><a href="/balloons/">Advertising balloons</a></li>
       </ul>
     </div>
@@ -39,6 +48,9 @@ const logoSrc = logo['/src/assets/products/logo-sunrise-gases.webp'].default.src
         <li><a href="/quality-and-safety/">Quality & safety</a></li>
         <li><a href="/contact/">Contact</a></li>
         <li><a href="/service-area/">Delivery areas</a></li>
+        <li><a href="/locations/">Nagpur locations</a></li>
+        <li><a href="/locations/">Nagpur locations</a></li>
+        <li><a href="/locations/">Nagpur locations</a></li>
         <li><a href="/locations/sadar/">Sadar office</a></li>
         <li><a href="/locations/hingna-midc/">MIDC Hingna Road godown</a></li>
         {LOCAL_PAGES.map((l) => <li><a href={`/${l.slug}/`}>{l.crumb}</a></li>)}

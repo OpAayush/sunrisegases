@@ -1,0 +1,50 @@
+{
+  "slug": "gas-cutting-torch",
+  "name": "Gas Cutting Torch (Oxy-Fuel Cutter)",
+  "itemId": "SG-WELD-CUTTORCH",
+  "category": "Welding & Cutting Equipment",
+  "summary": "Heavy-duty brass oxy-acetylene and oxy-LPG gas cutting torches in Nagpur for steel plate cutting, scrap yards, and structural fabrication.",
+  "specs": [
+    {
+      "label": "Fuel Compatibility",
+      "value": "Oxy-Acetylene (DA) and Oxy-LPG models"
+    },
+    {
+      "label": "Cutting Capacity",
+      "value": "Up to 300 mm mild steel plate (nozzle dependent)"
+    },
+    {
+      "label": "Construction",
+      "value": "Forged brass head with stainless steel gas tubes"
+    },
+    {
+      "label": "Safety Option",
+      "value": "Compatible with flashback arrestors"
+    }
+  ],
+  "applications": [
+    "Steel plate cutting in MIDC fabrication shops",
+    "Scrap yard dismantling and demolition",
+    "Boiler, shipyard, and railway repair work",
+    "Beveling and gouging heavy steel sections"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/industrial-gas-regulators.webp",
+      "alt": "Heavy-duty oxy-fuel gas cutting torch in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Gas Cutting Torch Supplier in Nagpur | Sunrise Gases",
+    "description": "Heavy-duty brass oxy-acetylene and oxy-LPG gas cutting torches in Nagpur for steel fabrication and scrap cutting. Ready stock. Call +91-7743916090."
+  },
+  "about": [
+    "Sunrise Gases supplies durable brass-head gas cutting torches engineered for Indian workshop conditions. Pair them with our flashback arrestors, twin hoses, and oxygen/DA or LPG cylinders for safe, clean cuts."
+  ],
+  "faq": [
+    {
+      "question": "Do you stock both acetylene and LPG gas cutting sets?",
+      "answer": "Yes. We stock complete cutting torches, nozzles, regulators, and flashback arrestors for both dissolved acetylene and industrial LPG."
+    }
+  ]
+}

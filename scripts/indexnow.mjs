@@ -53,7 +53,7 @@ const newestSource = newestMtime([
 ]);
 
 if (sitemapMtime < newestSource) {
-  die('dist/client/sitemap.xml is older than src/ or public/ — rebuild with `npm run build` before running indexnow.');
+  die('dist/client/sitemap.xml is older than src/ or public/, rebuild with `npm run build` before running indexnow.');
 }
 
 const xml = readFileSync(sitemapFile, 'utf8');
@@ -61,11 +61,11 @@ const xml = readFileSync(sitemapFile, 'utf8');
 // The generated sitemap has loc+lastmod only. <priority>/<changefreq> are the
 // fingerprint of the retired hand-written sitemap, so treat them as a stale build.
 if (/<priority>|<changefreq>/.test(xml)) {
-  die('dist/client/sitemap.xml still has <priority>/<changefreq> — that is the retired hand-written sitemap. Rebuild and check for a public/sitemap.xml shadowing src/pages/sitemap.xml.ts.');
+  die('dist/client/sitemap.xml still has <priority>/<changefreq>, that is the retired hand-written sitemap. Rebuild and check for a public/sitemap.xml shadowing src/pages/sitemap.xml.ts.');
 }
 
 const urlList = [...new Set([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]))];
-if (!urlList.length) die('No <loc> entries found in dist/client/sitemap.xml — refusing to submit an empty sitemap.');
+if (!urlList.length) die('No <loc> entries found in dist/client/sitemap.xml, refusing to submit an empty sitemap.');
 
 const res = await fetch('https://api.indexnow.org/IndexNow', {
   method: 'POST',
@@ -78,8 +78,8 @@ const detail = (await res.text().catch(() => '')).trim();
 // key validation pending. The endpoint returns either, so accept the 2xx range.
 if (res.status !== 200 && res.status !== 202) {
   const reason = { 400: 'invalid format', 403: 'key not valid at keyLocation', 422: 'URLs do not belong to the host', 429: 'rate limited' }[res.status] ?? 'unexpected response';
-  console.error(`IndexNow rejected the submission: HTTP ${res.status} (${reason})${detail ? ` — ${detail}` : ''}`);
+  console.error(`IndexNow rejected the submission: HTTP ${res.status} (${reason})${detail ? `, ${detail}` : ''}`);
   process.exit(1);
 }
 const note = res.status === 202 ? ' (accepted, key validation pending)' : '';
-console.log(`IndexNow ${res.status} ${urlList.length} URLs${note}${detail ? ` — ${detail}` : ''}`);
+console.log(`IndexNow ${res.status} ${urlList.length} URLs${note}${detail ? `, ${detail}` : ''}`);

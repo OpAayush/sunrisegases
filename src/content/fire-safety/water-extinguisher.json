@@ -18,8 +18,8 @@
     }
   ],
   "seo": {
-    "title": "Water Fire Extinguisher in Nagpur | Sunrise Gases",
-    "description": "Water based fire extinguishers for Class A fires. Available in 9 and 50 Ltr capacities. Supplied from Nagpur."
+    "title": "Water CO2 Fire Extinguisher Nagpur | Sunrise Gases",
+    "description": "Water CO2 fire extinguishers (9L, 50L) and refilling in Nagpur for Class A wood, paper, textile and warehouse fire protection. Call +91-7743916090."
   },
   "faq": [
     {
@@ -31,9 +31,10 @@
       "answer": "It is rated for A. Always check the label on your extinguisher and never use an unsuitable type on electrical or flammable-liquid fires."
     }
   ],
-  "hindi": "नागपुर में वॉटर अग्निशामक यंत्र — कागज़, लकड़ी और कपड़े की आग (क्लास A) के लिए। बिजली या तेल की आग पर पानी का उपयोग न करें। रिफिलिंग के लिए +91-9422416090 पर कॉल या WhatsApp करें।",
+  "hindi": "नागपुर में वॉटर अग्निशामक यंत्र, कागज़, लकड़ी और कपड़े की आग (क्लास A) के लिए। बिजली या तेल की आग पर पानी का उपयोग न करें। रिफिलिंग के लिए +91-7743916090 पर कॉल या WhatsApp करें।",
   "about": [
-    "Water extinguishers are for Class A fires only — paper, wood, cloth and similar solids — and work by cooling. They are common in homes, offices, schools and warehouses.",
+    "Water extinguishers are for Class A fires only, paper, wood, cloth and similar solids, and work by cooling. They are common in homes, offices, schools and warehouses.",
     "Never use a water extinguisher on electrical, oil or flammable-liquid fires. Check the pressure and service date regularly."
-  ]
+  ],
+  "itemId": "SG-FIRE-WATER"
 }

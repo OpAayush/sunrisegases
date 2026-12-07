@@ -14,3 +14,7 @@
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+
+/feeds/openai-products.jsonl
+  X-Robots-Tag: noindex
+  Content-Type: application/x-ndjson; charset=utf-8

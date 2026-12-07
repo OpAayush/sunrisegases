@@ -1,0 +1,35 @@
+{
+  "slug": "liquid-level-measuring-scale",
+  "name": "Liquid Nitrogen Measuring Scale (Dipstick)",
+  "itemId": "SG-CRYO-SCALE",
+  "sublimationOrBoilOff": "Quick 5-second frost-line reading with negligible LN2 loss",
+  "storageAndHandling": "Insert vertically to the bottom of the cryocan, hold 5 to 10 seconds, withdraw and read the frost line.",
+  "applications": [
+    "Daily LN2 level checks in IVF and semen banks",
+    "Preventing sample thawing in veterinary AI cryocans",
+    "Inventory tracking in Nagpur labs and clinics"
+  ],
+  "forms": [
+    "100 cm graduated cryogenic dipstick"
+  ],
+  "grade": "Non-Conductive / Anodized Aluminium Cryo Dipstick",
+  "images": [
+    {
+      "src": "../../assets/products/cryocan.svg",
+      "alt": "Liquid nitrogen level measuring scale dipstick in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Liquid Nitrogen Measuring Scale Nagpur | Sunrise Gases",
+    "description": "Graduated liquid nitrogen level measuring scales (dipsticks) in Nagpur for accurate LN2 monitoring in IOCL cryocans and dewars. Call +91-7743916090."
+  },
+  "about": [
+    "Never guess how much liquid nitrogen is left in a semen bank or IVF cryocan. A graduated cryogenic dipstick gives an instant, clear frost-line reading in centimetres so you schedule refills before samples are at risk."
+  ],
+  "faq": [
+    {
+      "question": "Is the dipstick compatible with IOCL BA-11 and BA-35 cryocans?",
+      "answer": "Yes. Our graduated scales work with all standard IOCL BA and TA series cryocans."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "paper-blasting-cylinder",
+  "name": "Paper Blasting CO2 Cylinder",
+  "safety": {
+    "sdsUrl": "/documents/sds/carbon-dioxide.pdf",
+    "hazardClass": "Liquefied Compressed Gas, Asphyxiant"
+  },
+  "itemId": "SG-GAS-PAPERBLAST",
+  "formula": "CO2",
+  "summary": "Event paper blasting CO2 cylinders (siphon/dip-tube) in Nagpur for confetti cannons, wedding entries, stage shows, and CO2 fog jets.",
+  "grades": [
+    {
+      "name": "Event Liquid Withdrawal (Dip-Tube)",
+      "purity": "99.5%+",
+      "uses": [
+        "confetti blasters",
+        "CO2 stage jets",
+        "wedding entries"
+      ]
+    }
+  ],
+  "supplyForms": [
+    "liquid-withdrawal CO2 cylinder"
+  ],
+  "packaging": [
+    {
+      "type": "Event CO2 Cylinder",
+      "sizes": [
+        "4.5 kg",
+        "9 kg",
+        "22.5 kg",
+        "30 kg"
+      ]
+    }
+  ],
+  "applications": [
+    "Wedding baraat and bridal entry paper confetti blasting in Nagpur",
+    "Concert and DJ stage CO2 cryo jet effects",
+    "Corporate launch and award show special effects",
+    "Event management agencies across Nagpur and Vidarbha"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/co2-cylinder.webp",
+      "alt": "Paper blasting CO2 cylinder for wedding confetti and stage effects in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Paper Blasting CO2 Cylinder in Nagpur | Sunrise Gases",
+    "description": "Event paper blasting and CO2 cryo jet cylinders in Nagpur for weddings, confetti cannons and stage shows. 24x7 refill and rental. Call +91-7743916090."
+  },
+  "about": [
+    "Event planners and DJ teams across Nagpur rely on liquid-withdrawal CO2 cylinders to power paper confetti blasters and dramatic white CO2 stage jets.",
+    "Sunrise Gases keeps ready stock of filled paper-blasting CO2 cylinders for urgent wedding and concert bookings 24 hours a day, 7 days a week."
+  ],
+  "faq": [
+    {
+      "question": "Do you refill paper blasting CO2 cylinders for wedding events on Sundays?",
+      "answer": "Yes. Sunrise Gases takes orders and supplies cylinders 24x7, including Sundays and wedding season nights."
+    }
+  ],
+  "hindi": "नागपुर में शादी और स्टेज इवेंट के लिए पेपर ब्लास्टिंग और CO2 जेट सिलेंडर 24x7 उपलब्ध। कॉल करें +91-7743916090।"
+}

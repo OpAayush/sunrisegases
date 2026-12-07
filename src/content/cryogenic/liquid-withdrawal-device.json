@@ -1,0 +1,37 @@
+{
+  "slug": "liquid-withdrawal-device",
+  "name": "Liquid Withdrawal Device (LWD)",
+  "itemId": "SG-CRYO-LWD",
+  "sublimationOrBoilOff": "Self-pressurizing controlled transfer with minimal splash and boil-off loss",
+  "storageAndHandling": "Tighten collar securely on compatible 35L/50L/55L dewar neck; vent pressure slowly after dispensing.",
+  "applications": [
+    "Safe dispensing of liquid nitrogen into small flasks and cryoguns",
+    "Dermatology clinics and pathology labs in Nagpur",
+    "Food and ice-cream parlour LN2 dispensing",
+    "Industrial lab transfers without tipping heavy containers"
+  ],
+  "forms": [
+    "50 mm neck LWD",
+    "64 mm / 80 mm neck LWD"
+  ],
+  "grade": "Stainless Steel Cryogenic Dispenser",
+  "images": [
+    {
+      "src": "../../assets/products/dewar.svg",
+      "alt": "Liquid nitrogen withdrawal device LWD in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Liquid Withdrawal Device (LWD) Nagpur | Sunrise Gases",
+    "description": "Stainless steel Liquid Withdrawal Devices (LWD) for safe liquid nitrogen dispensing from 35L and 55L dewars in Nagpur. Call +91-7743916090."
+  },
+  "about": [
+    "Pouring liquid nitrogen by tilting a heavy 35L or 55L tank is dangerous and wastes gas. A Liquid Withdrawal Device (LWD) uses gentle self-pressurization and a cryogenic discharge valve to dispense LN2 smoothly at the turn of a knob."
+  ],
+  "faq": [
+    {
+      "question": "Which cryocans does the LWD fit?",
+      "answer": "Tell us your tank model (e.g., TA-55 or 50L dewar) and neck diameter and we will match the right LWD fitting."
+    }
+  ]
+}

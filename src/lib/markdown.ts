@@ -1,9 +1,9 @@
 import { buildFacts } from './facts';
 import { BUSINESS } from '../data/business';
 
-const SKIP = new Set(['slug', 'name', 'seo', 'images', 'overview', 'keyFacts', 'about', 'faq', 'safety', 'summary']);
+const SKIP = new Set(['slug', 'name', 'seo', 'images', 'overview', 'keyFacts', 'about', 'faq', 'safety', 'summary', 'itemId', 'brand']);
 const label = (k: string) => k.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
-const flat = (v: any): string => Array.isArray(v) ? v.map(flat).join(', ') : v && typeof v === 'object' ? Object.values(v).map(flat).join(' — ') : String(v);
+const flat = (v: any): string => Array.isArray(v) ? v.map(flat).join(', ') : v && typeof v === 'object' ? Object.values(v).map(flat).join(' - ') : String(v);
 
 export function toMarkdown(collection: string, d: any): string {
   const L: string[] = [`# ${d.name}`, ''];
@@ -22,8 +22,18 @@ export function toMarkdown(collection: string, d: any): string {
     if (Array.isArray(v) && v.length) { L.push(`## ${label(k)}`, ''); v.forEach((it) => L.push(`- ${flat(it)}`)); L.push(''); }
     else if (typeof v === 'string' && v) L.push(`**${label(k)}:** ${v}`, '');
   }
-  if (d.safety?.hazardClass) L.push(`**Hazard class:** ${d.safety.hazardClass}. Safety Data Sheet available on request.`, '');
+  if (d.safety?.hazardClass) L.push(`**Hazard class:** ${d.safety.hazardClass}. Safety Data Sheet (MSDS) and test certificates available on request.`, '');
   if (d.faq?.length) { L.push('## Frequently asked questions', ''); d.faq.forEach((f: any) => L.push(`### ${f.question}`, '', f.answer, '')); }
-  L.push('## Order or enquire', '', `- Phone: ${BUSINESS.phone}`, `- WhatsApp: https://wa.me/${BUSINESS.whatsapp}`, `- Email: ${BUSINESS.email}`, `- Orders taken 24 hours a day, 7 days a week`, '- Delivery: Nagpur and nearby districts (within roughly 200 km — confirm on call)', '');
-  return L.join('\n');
+  L.push(
+    '## Order or enquire',
+    '',
+    `- Phone: ${BUSINESS.phone}`,
+    `- WhatsApp: https://wa.me/${BUSINESS.whatsapp}`,
+    `- Email: ${BUSINESS.email}`,
+    '- Orders taken 24 hours a day, 7 days a week',
+    '- Delivery: Own fleet across Nagpur (Sadar, MIDC Hingna, Butibori, Kalmeshwar, Kamptee) and nearby districts within 200 km',
+    '',
+  );
+  return L.join('
+');
 }

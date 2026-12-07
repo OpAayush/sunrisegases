@@ -1,0 +1,39 @@
+{
+  "slug": "cryogenic-safety-ppe",
+  "name": "Cryogenic Safety Gloves, Apron & Face Shield",
+  "itemId": "SG-CRYO-PPE",
+  "sublimationOrBoilOff": "Insulated thermal protection against -196 C liquid nitrogen splashes and cold burns",
+  "storageAndHandling": "Keep cryogenic gloves dry; inspect apron and visor before every LN2 transfer.",
+  "applications": [
+    "Liquid nitrogen pouring and cryocan refilling",
+    "Dry ice handling in cold chain and catering units",
+    "Pharma, IVF, and university labs in Nagpur",
+    "Industrial shrink-fitting safety compliance"
+  ],
+  "forms": [
+    "Mid-arm Cryo Gloves",
+    "Elbow-length Cryo Gloves",
+    "Cryo Apron",
+    "Full Face Shield"
+  ],
+  "grade": "Waterproof Thermal Cryogenic PPE",
+  "images": [
+    {
+      "src": "../../assets/products/cylinder-safety-guards.webp",
+      "alt": "Cryogenic safety gloves apron and face shield in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Cryogenic Safety Gloves & PPE Nagpur | Sunrise Gases",
+    "description": "Cryogenic safety gloves, waterproof cryo aprons and full face shields in Nagpur for liquid nitrogen and dry ice handling. Call +91-7743916090."
+  },
+  "about": [
+    "Liquid nitrogen (-196 C) and dry ice (-78.5 C) can cause severe frostbite on bare skin or ordinary leather gloves. Sunrise Gases supplies insulated cryogenic gloves, cryo aprons, and splash face shields for safe daily handling in Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "Can I buy cryogenic gloves alone without a full kit?",
+      "answer": "Yes. Cryogenic gloves, aprons, and face shields are available individually or as a complete safety set."
+    }
+  ]
+}

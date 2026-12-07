@@ -1,0 +1,36 @@
+{
+  "slug": "fire-extinguisher-ball",
+  "name": "Auto Fire Extinguisher Ball",
+  "itemId": "SG-FIRE-BALL",
+  "agentType": "Self-Activating Dry Chemical Powder Fire Ball",
+  "fireClassRating": [
+    "Class A",
+    "Class B",
+    "Class C",
+    "Electrical"
+  ],
+  "sizes": [
+    "1.3 kg (Standard Ball with Wall Bracket)"
+  ],
+  "dischargeTime": "Self-activates within 3 to 5 seconds of direct flame contact",
+  "refillInterval": "Maintenance-free up to 5 years shelf life",
+  "images": [
+    {
+      "src": "../../assets/products/extinguisher-abc.svg",
+      "alt": "Automatic self-activating fire extinguisher ball in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Fire Extinguisher Ball Supplier Nagpur | Sunrise Gases",
+    "description": "Self-activating 1.3 kg auto fire extinguisher balls with mounting brackets in Nagpur for DB boxes, shops, kitchens and vehicles. Call +91-7743916090."
+  },
+  "about": [
+    "An automatic fire extinguisher ball mounts directly over electrical distribution boards, inverters, gas stoves, or server shelves, or can simply be rolled into a fire from a safe distance. On flame contact, it activates automatically and disperses ABC powder across a 360-degree radius."
+  ],
+  "faq": [
+    {
+      "question": "Where should a fire extinguisher ball be installed?",
+      "answer": "Mount it with the included bracket above high-risk spots like electrical DB panels, inverter racks, or shop storage corners."
+    }
+  ]
+}

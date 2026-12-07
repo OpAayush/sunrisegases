@@ -34,9 +34,18 @@ const nameClass = `detail-name${hero.size === 'lg' ? ' detail-name--lg' : hero.s
 const section = Astro.url.pathname.split('/').filter(Boolean)[0] ?? '';
 const sectionLabel = COLLECTION_LABELS[section] ?? 'Products';
 const mdHref = Astro.url.pathname.replace(/\/$/, '') + '.md';
+const firstRasterImg = images?.find((img) => img.src.format !== 'svg');
+const ogImage = firstRasterImg?.src.src;
+const ogImageAlt = firstRasterImg?.alt ?? `${hero.name} supplied by Sunrise Gases in Nagpur`;
+const firstRasterImg = images?.find((img) => img.src.format !== 'svg');
+const ogImage = firstRasterImg?.src.src;
+const ogImageAlt = firstRasterImg?.alt ?? `${hero.name} supplied by Sunrise Gases in Nagpur`;
+const firstRasterImg = images?.find((img) => img.src.format !== 'svg');
+const ogImage = firstRasterImg?.src.src;
+const ogImageAlt = firstRasterImg?.alt ?? `${hero.name} supplied by Sunrise Gases in Nagpur`;
 ---
 
-<BaseLayout mdHref={mdHref} crumbName={hero.name} title={title} description={description} schemas={schemas}>
+<BaseLayout mdHref={mdHref} crumbName={hero.name} title={title} description={description} schemas={schemas} ogImage={ogImage} ogImageAlt={ogImageAlt}>
   <article class="detail">
     <header class={heroClass}>
       {hero.category ? (

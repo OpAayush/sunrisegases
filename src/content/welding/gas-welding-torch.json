@@ -1,0 +1,50 @@
+{
+  "slug": "gas-welding-torch",
+  "name": "Gas Welding Torch (Brazing & Welding)",
+  "itemId": "SG-WELD-WELDTORCH",
+  "category": "Welding & Cutting Equipment",
+  "summary": "Precision brass oxy-acetylene gas welding and brazing torches in Nagpur for HVAC copper brazing, auto body repair, and sheet metal welding.",
+  "specs": [
+    {
+      "label": "Body",
+      "value": "Ergonomic solid brass handle with fine needle valves"
+    },
+    {
+      "label": "Tips",
+      "value": "Interchangeable copper welding nozzles (No. 1 to No. 13)"
+    },
+    {
+      "label": "Gas Compatibility",
+      "value": "Oxygen + Dissolved Acetylene or LPG"
+    },
+    {
+      "label": "Use Case",
+      "value": "Brazing, soldering, pre-heating, and light fusion welding"
+    }
+  ],
+  "applications": [
+    "HVAC and refrigeration copper tube brazing",
+    "Sheet metal and automotive body repair",
+    "Plumbing, radiator, and jewellery workshop brazing",
+    "Maintenance workshops across Nagpur"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/gas-regulators.webp",
+      "alt": "Brass oxy-acetylene gas welding and brazing torch in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Gas Welding & Brazing Torch Nagpur | Sunrise Gases",
+    "description": "Brass oxy-acetylene gas welding and copper brazing torches in Nagpur for HVAC technicians, auto workshops and fabricators. Call +91-7743916090."
+  },
+  "about": [
+    "Lightweight, balanced brass gas welding torches give HVAC technicians and fabricators fine flame control for silver brazing, copper piping, and light steel welding."
+  ],
+  "faq": [
+    {
+      "question": "Can HVAC technicians buy brazing torches and refrigerants together?",
+      "answer": "Yes. We stock refrigerants (R134a, R410A, R404A, R407C, R22), nitrogen for pressure testing, and brazing torches under one roof in Nagpur."
+    }
+  ]
+}

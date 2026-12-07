@@ -1,0 +1,51 @@
+{
+  "slug": "portable-oxygen-kit",
+  "name": "Portable Oxygen Cylinder Kit",
+  "itemId": "SG-MED-PORTABLE-KIT",
+  "category": "Medical Kits",
+  "summary": "Complete portable aluminium medical oxygen cylinder kit (2L to 5L) with regulator, mask, and carry bag for travel, ambulances, and home backup in Nagpur.",
+  "specs": [
+    {
+      "label": "Cylinder Capacity",
+      "value": "2L, 3L, 5L lightweight aluminium"
+    },
+    {
+      "label": "Kit Contents",
+      "value": "Filled cylinder, regulator/flowmeter, mask, carry bag"
+    },
+    {
+      "label": "Weight",
+      "value": "Lightweight corrosion-resistant aluminium body"
+    },
+    {
+      "label": "Refillable",
+      "value": "Yes, refillable at Sunrise Gases Nagpur"
+    }
+  ],
+  "applications": [
+    "Patient transport and ambulance emergency kits",
+    "Outpatient travel and home emergency backup",
+    "First-aid rooms in factories and offices in Nagpur",
+    "Dental and minor procedure clinics"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/cylinder-aluminium.svg",
+      "alt": "Portable aluminium medical oxygen cylinder kit in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Portable Oxygen Cylinder Kit in Nagpur | Sunrise Gases",
+    "description": "Lightweight aluminium portable oxygen cylinder kits (2L to 5L) with flowmeter, mask and carry bag in Nagpur for travel, clinics and home care. Call +91-7743916090."
+  },
+  "about": [
+    "Our portable medical oxygen kits pair a lightweight CCOE-approved aluminium cylinder with a precision flowmeter, breathing mask, and carry bag so patients and first responders can move safely without heavy steel cylinders.",
+    "Every portable kit is fully refillable at Sunrise Gases in Nagpur, making it far more reliable than single-use oxygen cans."
+  ],
+  "faq": [
+    {
+      "question": "Can the portable aluminium oxygen cylinder be refilled in Nagpur?",
+      "answer": "Yes. Bring it to Sunrise Gases or call for a refill across Nagpur."
+    }
+  ]
+}

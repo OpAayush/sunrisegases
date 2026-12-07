@@ -4,7 +4,7 @@ import { ROUTED } from '../lib/collections';
 import { toMarkdown } from '../lib/markdown';
 
 export const GET: APIRoute = async () => {
-  const parts: string[] = ['# Sunrise Gases — full site content (Markdown)\n'];
+  const parts: string[] = ['# Sunrise Gases - Full Site Content (Markdown)\n'];
   for (const c of ROUTED) {
     const items = (await getCollection(c as any)).sort((a: any, b: any) => a.data.name.localeCompare(b.data.name));
     items.forEach((e: any) => parts.push(`<!-- https://sunrisegases.com/${c}/${e.data.slug}/ -->\n${toMarkdown(c, e.data)}`));

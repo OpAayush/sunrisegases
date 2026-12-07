@@ -1,0 +1,51 @@
+{
+  "slug": "sawdust-briquettes",
+  "name": "Sawdust Briquettes (White Coal)",
+  "itemId": "SG-BIO-BRIQUETTES",
+  "category": "Biomass Fuel",
+  "summary": "High-calorific 90mm sawdust biomass briquettes (white coal) supplied in bulk across Nagpur, Hingna MIDC, Butibori, and Vidarbha for industrial boilers.",
+  "specs": [
+    {
+      "label": "Diameter",
+      "value": "90 mm cylindrical solid briquettes"
+    },
+    {
+      "label": "Calorific Value",
+      "value": "4,000 to 4,400 kcal/kg (approx.)"
+    },
+    {
+      "label": "Moisture / Ash",
+      "value": "Low moisture (<10%) and low ash (<5%)"
+    },
+    {
+      "label": "Supply Format",
+      "value": "Loose tipper loads or 40 kg / 50 kg bags"
+    }
+  ],
+  "applications": [
+    "Industrial steam boilers and thermic fluid heaters",
+    "Textile, spinning, and dyeing mills in Butibori MIDC",
+    "Food processing, dairy, and oil extraction plants",
+    "Brick kilns, foundries, and commercial heating"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/factory-nagpur.webp",
+      "alt": "90mm sawdust biomass briquettes white coal in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Sawdust Briquettes (White Coal) Nagpur | Sunrise Gases",
+    "description": "High-calorific 90mm sawdust biomass briquettes (white coal) in Nagpur for industrial boilers in Hingna MIDC and Butibori. Bulk delivery. Call +91-7743916090."
+  },
+  "about": [
+    "Sawdust briquettes (commonly called white coal) are compressed, binder-free biomass fuel blocks that replace fossil coal in industrial boilers and thermic fluid heaters. They burn cleaner with far lower ash and sulphur emissions.",
+    "Sunrise Gases arranges regular bulk truckloads and bagged supplies of biomass briquettes for factories in Hingna MIDC, Butibori, Kalmeshwar, Wardha, and Bhandara."
+  ],
+  "faq": [
+    {
+      "question": "What is the minimum order for sawdust briquettes in Nagpur?",
+      "answer": "We supply both bagged quantities for trials and full truckloads for factories. Call +91-7743916090 with your monthly tonnage."
+    }
+  ]
+}

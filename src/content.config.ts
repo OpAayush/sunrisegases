@@ -12,6 +12,8 @@ const extras = {
   faq: z
     .array(z.object({ question: z.string(), answer: z.string() }))
     .optional(),
+  itemId: z.string().optional(),
+  brand: z.string().optional(),
 };
 
 const seo = z.object({
@@ -46,14 +48,6 @@ const gases = defineCollection({
       images: z.array(z.object({ src: image(), alt: z.string() })),
       seo,
       ...extras,
-      faq: z
-        .array(
-          z.object({
-            question: z.string(),
-            answer: z.string(),
-          }),
-        )
-        .optional(),
     }),
 });
 
@@ -85,7 +79,7 @@ const specialtyGases = defineCollection({
     z.object({
       slug: z.string(),
       name: z.string(),
-      tier: z.enum(["ultra-high-purity", "calibration"]),
+      tier: z.enum(["ultra-high-purity", "calibration", "specialty"]),
       purity: z.string(),
       certification: z.string(),
       traceability: z.string(),
@@ -133,14 +127,6 @@ const cryogenic = defineCollection({
       images: z.array(z.object({ src: image(), alt: z.string() })),
       seo,
       ...extras,
-      faq: z
-        .array(
-          z.object({
-            question: z.string(),
-            answer: z.string(),
-          }),
-        )
-        .optional(),
     }),
 });
 
@@ -187,6 +173,54 @@ const balloons = defineCollection({
       customization: z.array(z.string()).optional(),
       heliumRequirement: z.string().optional(),
       applications: z.array(z.string()).optional(),
+      images: z.array(z.object({ src: image(), alt: z.string() })),
+      seo,
+      ...extras,
+    }),
+});
+
+const medical = defineCollection({
+  loader: glob({ pattern: "**/*.json", base: "./src/content/medical" }),
+  schema: ({ image }) =>
+    z.object({
+      slug: z.string(),
+      name: z.string(),
+      category: z.string(),
+      summary: z.string(),
+      specs: z.array(z.object({ label: z.string(), value: z.string() })),
+      applications: z.array(z.string()),
+      images: z.array(z.object({ src: image(), alt: z.string() })),
+      seo,
+      ...extras,
+    }),
+});
+
+const welding = defineCollection({
+  loader: glob({ pattern: "**/*.json", base: "./src/content/welding" }),
+  schema: ({ image }) =>
+    z.object({
+      slug: z.string(),
+      name: z.string(),
+      category: z.string(),
+      summary: z.string(),
+      specs: z.array(z.object({ label: z.string(), value: z.string() })),
+      applications: z.array(z.string()),
+      images: z.array(z.object({ src: image(), alt: z.string() })),
+      seo,
+      ...extras,
+    }),
+});
+
+const biomassFuel = defineCollection({
+  loader: glob({ pattern: "**/*.json", base: "./src/content/biomass-fuel" }),
+  schema: ({ image }) =>
+    z.object({
+      slug: z.string(),
+      name: z.string(),
+      category: z.string(),
+      summary: z.string(),
+      specs: z.array(z.object({ label: z.string(), value: z.string() })),
+      applications: z.array(z.string()),
       images: z.array(z.object({ src: image(), alt: z.string() })),
       seo,
       ...extras,
@@ -253,6 +287,9 @@ export const collections = {
   equipment,
   "fire-safety": fireSafety,
   balloons,
+  medical,
+  welding,
+  "biomass-fuel": biomassFuel,
   industries,
   site,
 };

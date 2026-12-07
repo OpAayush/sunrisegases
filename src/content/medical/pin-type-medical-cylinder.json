@@ -1,0 +1,51 @@
+{
+  "slug": "pin-type-medical-cylinder",
+  "name": "Pin-Type Medical Gas Cylinder",
+  "itemId": "SG-MED-PINTYPE",
+  "category": "Medical Cylinders",
+  "summary": "Pin-index medical cylinders for oxygen and nitrous oxide designed to fit hospital anaesthesia machines and Boyles apparatus safely without gas mix-ups.",
+  "specs": [
+    {
+      "label": "Valve Standard",
+      "value": "Pin-Index Safety System (PISS) yoke valve"
+    },
+    {
+      "label": "Gases Supported",
+      "value": "Medical Oxygen (O2) and Nitrous Oxide (N2O)"
+    },
+    {
+      "label": "Capacity",
+      "value": "5L (A-Type) and 10L (B-Type)"
+    },
+    {
+      "label": "Compliance",
+      "value": "BIS and CCOE (PESO) approved"
+    }
+  ],
+  "applications": [
+    "Operation theatre anaesthesia workstations and Boyles machines",
+    "Dental sedation setups",
+    "Emergency resuscitation trolleys",
+    "Hospital ICU backup yokes"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/cylinder-steel.svg",
+      "alt": "Pin-type medical gas cylinder for anaesthesia machines in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Pin-Type Medical Gas Cylinders Nagpur | Sunrise Gases",
+    "description": "Pin-index medical oxygen and nitrous oxide cylinders in Nagpur for OT anaesthesia machines and Boyles apparatus. CCOE approved. Call +91-7743916090."
+  },
+  "about": [
+    "Pin-index medical cylinders use dedicated pin positions on the cylinder valve so an oxygen cylinder can never be accidentally connected to a nitrous oxide yoke on an anaesthesia machine.",
+    "Sunrise Gases supplies and refills pin-type oxygen and nitrous oxide cylinders for hospitals, nursing homes, and surgical centres across Nagpur and Vidarbha."
+  ],
+  "faq": [
+    {
+      "question": "Do you refill existing pin-type hospital cylinders?",
+      "answer": "Yes, provided the cylinder has a valid hydrostatic test date and undamaged pin-index valve."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "helium-10l-cylinder",
+  "name": "Helium 10L Portable Cylinder",
+  "itemId": "SG-GAS-HELIUM10L",
+  "formula": "He",
+  "summary": "Compact 10-litre portable helium gas cylinder in Nagpur for party balloons, mall promotions, event decorators, and light leak-testing jobs.",
+  "grades": [
+    {
+      "name": "Balloon & Event Grade",
+      "purity": "99.0%+",
+      "uses": [
+        "party balloons",
+        "foil balloons",
+        "mall launches"
+      ]
+    },
+    {
+      "name": "Industrial / Lab Grade",
+      "purity": "99.99%",
+      "uses": [
+        "portable leak detection",
+        "field testing"
+      ]
+    }
+  ],
+  "supplyForms": [
+    "10L compressed portable cylinder"
+  ],
+  "packaging": [
+    {
+      "type": "Portable Steel Cylinder",
+      "sizes": [
+        "10L (approx. 1.5 Cu.M.)"
+      ]
+    }
+  ],
+  "applications": [
+    "Birthday parties, weddings, and retail launch balloon decor in Nagpur",
+    "Foil and latex helium balloon inflation on site",
+    "Portable HVAC and industrial leak testing",
+    "Small-scale advertising balloon top-ups"
+  ],
+  "safety": {
+    "sdsUrl": "/documents/sds/helium.pdf",
+    "hazardClass": "Compressed Gas, Non-Flammable"
+  },
+  "images": [
+    {
+      "src": "../../assets/products/helium-cylinder.webp",
+      "alt": "10L portable helium gas cylinder for balloons in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "10L Portable Helium Cylinder in Nagpur | Sunrise Gases",
+    "description": "Compact 10L portable helium gas cylinders in Nagpur for party balloons, events and leak testing. Easy transport, safe non-flammable gas. Call +91-7743916090."
+  },
+  "about": [
+    "Need helium for a birthday, wedding, or store launch without hauling a heavy 47L industrial cylinder? Our 10L portable helium cylinder fits easily in a car boot and inflates dozens of latex or foil balloons safely.",
+    "Unlike hydrogen, helium is completely non-flammable and safe for indoor venues, malls, and family events across Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "How many balloons can a 10L helium cylinder inflate?",
+      "answer": "A standard 10L cylinder holds roughly 1.5 cubic metres of helium, enough for about 90 to 110 standard 11-inch latex balloons depending on fill size."
+    },
+    {
+      "question": "Can I rent a 10L helium cylinder for a weekend event in Nagpur?",
+      "answer": "Yes. Call or WhatsApp +91-7743916090 for cylinder rental and refill options in Nagpur."
+    }
+  ],
+  "hindi": "नागपुर में पार्टी और इवेंट बैलून के लिए 10L पोर्टेबल हीलियम गैस सिलेंडर। सुरक्षित और नॉन-फ्लेमेबल गैस। कॉल करें +91-7743916090।"
+}

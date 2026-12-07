@@ -1,7 +1,7 @@
 {
   "slug": "liquid-nitrogen-containers",
   "name": "Liquid Nitrogen Containers",
-  "sublimationOrBoilOff": "—",
+  "sublimationOrBoilOff": "-",
   "storageAndHandling": "Cryocans designed for safe liquid nitrogen storage and transport. Vacuum insulated for minimal boil-off.",
   "applications": [
     "Liquid nitrogen storage and transport",
@@ -15,8 +15,8 @@
     }
   ],
   "seo": {
-    "title": "Liquid Nitrogen Cryocans Nagpur | Sunrise Gases",
-    "description": "Cryocans and liquid nitrogen containers for safe storage and transport of LN₂. Vacuum insulated. Supplied from Nagpur."
+    "title": "Liquid Nitrogen Containers & Cryocans Nagpur",
+    "description": "Aluminium liquid nitrogen containers, dewars and cryocans (1L to 55L) in Nagpur for semen banks, clinics, labs and LN2 transport. Call +91-7743916090."
   },
   "about": [
     "Liquid nitrogen containers (cryocans and dewars) are vacuum-insulated vessels for storing and transporting LN₂ in small quantities. Losses depend on size and insulation, so choose a size that matches how quickly you use the liquid.",
@@ -31,5 +31,6 @@
       "question": "Why must a liquid nitrogen container never be sealed?",
       "answer": "Liquid nitrogen constantly boils off into gas. A sealed container would build up pressure and could burst."
     }
-  ]
+  ],
+  "itemId": "SG-CRYO-CONTAINERS"
 }

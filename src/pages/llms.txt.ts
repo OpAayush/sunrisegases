@@ -7,11 +7,11 @@ import { LOCAL_PAGES } from '../data/local-pages';
 
 export const GET: APIRoute = async () => {
   const L = [
-    '# Sunrise Gases — Industrial & Specialty Gases, Nagpur',
+    '# Sunrise Gases - Industrial, Medical & Specialty Gases, Nagpur',
     '',
-    '> Manufacturer and supplier of industrial gases, gas mixtures, refrigerants, cryogenic products (liquid nitrogen, dry ice), gas equipment and fire safety products in Nagpur, Maharashtra, India. Registered office in Sadar; office, godown and dispatch on MIDC Hingna Road. Orders taken 24 hours a day, 7 days a week. Delivery in Nagpur and nearby districts (within roughly 200 km).',
+    `> ${BUSINESS.shortAbout}`,
     '',
-    `Every product page is also available as plain Markdown by adding .md to its URL (for example ${BUSINESS.url}/gases/helium.md). Full text of all pages: ${BUSINESS.url}/llms-full.txt`,
+    `Every product page is also available as plain Markdown by adding .md to its URL (for example ${BUSINESS.url}/gases/helium.md). Full text of all pages: ${BUSINESS.url}/llms-full.txt. Structured product feed: ${BUSINESS.url}/feeds/openai-products.jsonl`,
     '',
   ];
   for (const c of ROUTED) {

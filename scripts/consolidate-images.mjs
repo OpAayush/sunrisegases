@@ -8,7 +8,7 @@ const DST_PUBLIC = 'public';
 
 const EXIF_DESC = {
   IFD0: {
-    ImageDescription: 'Sunrise Gases — industrial and specialty gas manufacturer in Nagpur, Maharashtra, India',
+    ImageDescription: 'Sunrise Gases, industrial and specialty gas manufacturer in Nagpur, Maharashtra, India',
   },
 };
 

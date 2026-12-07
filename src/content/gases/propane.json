@@ -1,0 +1,70 @@
+{
+  "slug": "propane",
+  "name": "Propane Gas",
+  "itemId": "SG-GAS-PROPANE",
+  "formula": "C3H8",
+  "summary": "High-purity industrial propane gas cylinders in Nagpur for oxy-fuel metal cutting, heat treatment, glass working, and commercial heating.",
+  "grades": [
+    {
+      "name": "Industrial Fuel Grade",
+      "purity": "95%+",
+      "uses": [
+        "metal cutting",
+        "pre-heating",
+        "furnaces"
+      ]
+    },
+    {
+      "name": "High-Purity Propane",
+      "purity": "99.5%+",
+      "uses": [
+        "calibration",
+        "aerosol propellant",
+        "lab burners"
+      ]
+    }
+  ],
+  "supplyForms": [
+    "liquefied gas in cylinders"
+  ],
+  "packaging": [
+    {
+      "type": "Cylinder",
+      "sizes": [
+        "19 kg",
+        "33 kg",
+        "47.5 kg"
+      ]
+    }
+  ],
+  "applications": [
+    "Oxy-propane heavy steel plate cutting and beveling",
+    "Industrial furnaces, kilns, and heat treatment",
+    "Forklift fuel and warehouse heating",
+    "Glass shaping and brazing operations in Nagpur MIDC"
+  ],
+  "safety": {
+    "sdsUrl": "/documents/sds/propane.pdf",
+    "hazardClass": "Flammable Liquefied Gas"
+  },
+  "images": [
+    {
+      "src": "../../assets/products/cylinder-lpg.svg",
+      "alt": "Industrial propane gas cylinder supplied in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Industrial Propane Gas Cylinder Nagpur | Sunrise Gases",
+    "description": "Industrial and high-purity propane gas cylinders in Nagpur for steel cutting, heat treatment and furnaces in Hingna MIDC and Butibori. Call +91-7743916090."
+  },
+  "about": [
+    "Industrial propane delivers clean, steady flame heat for heavy steel cutting, pre-heating, and foundry operations at a lower operating cost than dissolved acetylene in high-volume shops.",
+    "Sunrise Gases supplies tested, CCOE-approved propane cylinders across Hingna MIDC, Butibori, Kalmeshwar, and surrounding Vidarbha industrial zones."
+  ],
+  "faq": [
+    {
+      "question": "Can propane replace acetylene for steel cutting?",
+      "answer": "Yes, for cutting and pre-heating thick steel plates using PNM propane cutting nozzles and propane-compatible regulators."
+    }
+  ]
+}

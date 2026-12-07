@@ -1,0 +1,50 @@
+{
+  "slug": "medical-gas-pipeline-system",
+  "name": "Medical Gas Pipeline System (MGPS)",
+  "itemId": "SG-MED-MGPS",
+  "category": "Medical Infrastructure",
+  "summary": "Hospital medical gas pipeline systems (MGPS), oxygen/N2O manifolds, bed-head panels, alarm panels, and copper piping support in Nagpur and Vidarbha.",
+  "specs": [
+    {
+      "label": "Gases Covered",
+      "value": "Medical Oxygen, Nitrous Oxide, Medical Air, Vacuum"
+    },
+    {
+      "label": "Components",
+      "value": "Auto/semi-auto manifolds, area valve service units (AVSU), bed-head units, gas outlets"
+    },
+    {
+      "label": "Piping",
+      "value": "Degreased medical-grade seamless copper tubes"
+    },
+    {
+      "label": "Service Area",
+      "value": "Nagpur, Wardha, Bhandara, Amravati, Chandrapur and Vidarbha"
+    }
+  ],
+  "applications": [
+    "New hospital ICU and OT medical gas installations",
+    "Nursing home central oxygen manifold upgrades",
+    "Pipeline pressure testing and maintenance",
+    "Bed-head panel and alarm panel replacements"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/gas-manifold-system.webp",
+      "alt": "Medical gas pipeline system and oxygen manifold in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Medical Gas Pipeline System (MGPS) Nagpur | Sunrise Gases",
+    "description": "Medical gas pipeline systems (MGPS), oxygen manifolds, bed-head panels and outlets for hospitals and nursing homes in Nagpur. Call +91-7743916090."
+  },
+  "about": [
+    "Centralized Medical Gas Pipeline Systems (MGPS) eliminate the need to wheel heavy cylinders into hospital wards and operation theatres. Sunrise Gases supports Nagpur hospitals with manifolds, control panels, area valves, and ongoing bulk cylinder supply."
+  ],
+  "faq": [
+    {
+      "question": "Do you supply both the MGPS manifold and ongoing oxygen cylinders?",
+      "answer": "Yes. We provide manifold hardware as well as scheduled Jumbo D-Type oxygen and N2O cylinder deliveries across Nagpur."
+    }
+  ]
+}

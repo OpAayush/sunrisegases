@@ -6,14 +6,14 @@ import { LOCAL_PAGES } from '../data/local-pages';
 import '../styles/local-pages.css';
 
 const faqs = [
-  { q: 'Which areas do you deliver gas cylinders to?', a: `We deliver across Nagpur (${BUSINESS.serviceCore.slice(0, 6).join(', ')} and more) and to nearby towns such as ${BUSINESS.serviceCore.slice(6, 11).join(', ')}. Delivery to districts within roughly 200 km of Nagpur is possible — call to confirm your location.` },
+  { q: 'Which areas do you deliver gas cylinders to?', a: `We deliver across Nagpur (${BUSINESS.serviceCore.slice(0, 6).join(', ')} and more) and to nearby towns such as ${BUSINESS.serviceCore.slice(6, 11).join(', ')}. Delivery to districts within roughly 200 km of Nagpur is possible, call to confirm your location.` },
   { q: 'Do you deliver outside Nagpur?', a: `Yes, on request. We serve customers within roughly 200 km of Nagpur, such as ${BUSINESS.serviceExtended.slice(0, 5).join(', ')}, and can arrange longer distances for larger orders.` },
   { q: 'Where do deliveries dispatch from?', a: 'Deliveries go out from our office and godown on MIDC Hingna Road, Nagpur.' },
   { q: 'How do I order a gas cylinder delivery in Nagpur?', a: `Call ${BUSINESS.phone} or message us on WhatsApp with the gas, quantity and delivery location. Orders are taken 24 hours a day, 7 days a week.` },
 ];
 const schemas = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 ---
-<BaseLayout title="Gas Cylinder Delivery in Nagpur & Nearby | Sunrise Gases" description="Industrial gas cylinder delivery across Nagpur, Kamptee, Hingna, Butibori, Wardha, Bhandara and more. Orders 24×7. Call +91-9422416090." schemas={schemas} crumbName="Delivery areas">
+<BaseLayout title="Gas Cylinder Delivery in Nagpur & Nearby | Sunrise Gases" description="Industrial gas cylinder delivery across Nagpur, Kamptee, Hingna, Butibori, Wardha, Bhandara and more. Orders 24×7. Call +91-7743916090." schemas={schemas} crumbName="Delivery areas">
   <article class="lp">
     <h1 class="lp-title">Gas cylinder delivery in Nagpur and nearby areas</h1>
     <p class="lp-lead">Sunrise Gases delivers industrial and specialty gas cylinders across Nagpur and the surrounding region. Deliveries are dispatched from our office and godown on MIDC Hingna Road, and orders are taken 24 hours a day.</p>

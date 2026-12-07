@@ -1,0 +1,50 @@
+{
+  "slug": "ss-double-stage-regulator",
+  "name": "SS Double-Stage Gas Regulator",
+  "itemId": "SG-EQ-SSREG",
+  "category": "Regulators",
+  "summary": "SS-316 stainless steel double-stage pressure regulators in Nagpur for UHP gases, calibration mixtures, GC/ICP labs, and corrosive specialty gases.",
+  "specs": [
+    {
+      "label": "Body & Diaphragm",
+      "value": "SS-316 bar-stock body with stainless steel diaphragm"
+    },
+    {
+      "label": "Design",
+      "value": "Double-stage constant delivery pressure"
+    },
+    {
+      "label": "Inlet Pressure",
+      "value": "Up to 200 / 230 bar"
+    },
+    {
+      "label": "Outlet Range",
+      "value": "0 to 4 bar, 0 to 10 bar, or 0 to 16 bar options"
+    }
+  ],
+  "applications": [
+    "Gas Chromatography (GC), ICP, and analytical lab lines",
+    "Pharma QA/QC and R&D laboratories in Nagpur",
+    "Calibration gas mixtures and corrosive specialty gases",
+    "Ultra-high-purity (99.999%) nitrogen, argon, helium, and hydrogen"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/regulator-dual.svg",
+      "alt": "SS-316 double-stage UHP gas pressure regulator in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "SS Double-Stage Gas Regulator Nagpur | Sunrise Gases",
+    "description": "SS-316 double-stage stainless steel gas regulators in Nagpur for UHP 99.999% gases, calibration blends and GC/ICP labs. Call +91-7743916090."
+  },
+  "about": [
+    "A double-stage stainless steel regulator maintains rock-steady outlet pressure even as cylinder pressure drops from full to empty, preventing drift in GC and ICP analyzers while eliminating elastomer outgassing."
+  ],
+  "faq": [
+    {
+      "question": "Why use an SS-316 regulator instead of brass for UHP gases?",
+      "answer": "SS-316 diaphragms prevent air diffusion and moisture contamination, protecting Grade 5.0 (99.999%) gas purity."
+    }
+  ]
+}

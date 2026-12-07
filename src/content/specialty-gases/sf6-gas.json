@@ -1,0 +1,35 @@
+{
+  "slug": "sf6-gas",
+  "name": "SF6 Gas (Sulphur Hexafluoride)",
+  "itemId": "SG-SPEC-SF6",
+  "tier": "specialty",
+  "purity": "99.9% to 99.995% (IEC 60376 Compliant)",
+  "certification": "IEC 60376 dielectric grade with batch test certificate and MSDS",
+  "traceability": "Batch-traceable cylinder filling with moisture and acidity check",
+  "applications": [
+    "High-voltage Gas Insulated Switchgear (GIS) and circuit breakers",
+    "Power substation commissioning and top-up in Nagpur, Koradi, and Mauda",
+    "High-voltage transformer and switchgear testing labs",
+    "Power utilities, railways, and electrical EPC contractors"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/cylinder-uhp.svg",
+      "alt": "SF6 Sulphur Hexafluoride dielectric gas cylinder in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "SF6 Gas Cylinder Supplier in Nagpur | Sunrise Gases",
+    "description": "IEC 60376 grade SF6 (Sulphur Hexafluoride) gas cylinders in Nagpur for GIS switchgear, circuit breakers and power substations. COA included. Call +91-7743916090."
+  },
+  "about": [
+    "Sulphur Hexafluoride (SF6) is the primary dielectric and arc-quenching gas used inside high-voltage circuit breakers and Gas Insulated Switchgear (GIS).",
+    "Sunrise Gases supplies IEC 60376 compliant SF6 cylinders (10 kg, 40 kg, 50 kg) with moisture analysis reports and MSDS to power plants, substations, and electrical contractors across Nagpur, Koradi, Khaparkheda, Mauda, and Chandrapur."
+  ],
+  "faq": [
+    {
+      "question": "Do you provide test certificates with SF6 cylinders?",
+      "answer": "Yes. Every SF6 supply comes with purity/moisture test documentation and MSDS on request."
+    }
+  ]
+}

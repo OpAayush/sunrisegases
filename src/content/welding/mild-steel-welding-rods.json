@@ -1,0 +1,50 @@
+{
+  "slug": "mild-steel-welding-rods",
+  "name": "Mild Steel Welding Rods (Electrodes)",
+  "itemId": "SG-WELD-MSRODS",
+  "category": "Welding Consumables",
+  "summary": "Rutile and low-hydrogen mild steel arc welding electrodes (E6013, E7018) in 2.5mm, 3.15mm, and 4.0mm sizes for Nagpur fabrication and construction.",
+  "specs": [
+    {
+      "label": "Grades",
+      "value": "E6013 (General Purpose Rutile) and E7018 (Low Hydrogen Structural)"
+    },
+    {
+      "label": "Diameters",
+      "value": "2.50 mm, 3.15 mm, 4.00 mm, 5.00 mm"
+    },
+    {
+      "label": "Packaging",
+      "value": "Standard packets and master cartons"
+    },
+    {
+      "label": "Current",
+      "value": "AC / DC compatible"
+    }
+  ],
+  "applications": [
+    "Structural steel fabrication and shed erection in Hingna MIDC and Butibori",
+    "Gates, grills, trusses, and general engineering workshops",
+    "Heavy machinery repair and railway maintenance",
+    "Construction site reinforcement work in Nagpur"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/factory-nagpur.webp",
+      "alt": "Mild steel welding electrodes supplied in Nagpur by Sunrise Gases"
+    }
+  ],
+  "seo": {
+    "title": "Mild Steel Welding Rods Supplier Nagpur | Sunrise Gases",
+    "description": "Mild steel welding electrodes (E6013, E7018) in 2.5mm, 3.15mm and 4mm sizes in Nagpur for fabrication shops, MIDC and construction. Call +91-7743916090."
+  },
+  "about": [
+    "Order your welding rods right alongside your oxygen, argon, and CO2 cylinders from Sunrise Gases in Nagpur. We supply smooth-striking E6013 general-purpose electrodes and E7018 low-hydrogen structural electrodes with easy slag removal and consistent arc stability."
+  ],
+  "faq": [
+    {
+      "question": "Can I get welding rods delivered along with my gas cylinders?",
+      "answer": "Yes. We deliver welding consumables together with your shielding and cutting gas orders across Nagpur, Hingna MIDC, and Butibori."
+    }
+  ]
+}

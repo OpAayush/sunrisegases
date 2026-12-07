@@ -1,4 +1,4 @@
-export const CONTENT_UPDATED = '2026-09-30';
+export const CONTENT_UPDATED = '2026-12-07';
 
 export interface Branch {
   slug: string;
@@ -16,21 +16,25 @@ export interface Branch {
 export const BUSINESS = {
   name: 'Sunrise Gases',
   url: 'https://sunrisegases.com',
-  phone: '+91-9422416090',
-  phoneTel: '+919422416090',
+  phone: '+91-7743916090',
+  alternatePhone: '+91-9422416090',
+  phoneTel: '+917743916090',
   whatsapp: '919422416090',
   email: 'contact@sunrisegases.com',
   founded: '2013',
   hoursText: 'Open 24 hours, 7 days a week',
-  // Google Business Profile CID (decimal). Verify against the real profile.
-  gbpCid: '5443013244051232339',
+  shortAbout:
+    'Sunrise Gases (Nagpur, 24x7) supplies UHP, industrial, medical, calibration & specialty gases, refrigerants, dry ice, liquid nitrogen, welding gear, fire extinguishers & balloons. BIS/CCOE-approved cylinders, ISO-certified supply, MSDS/test certificates, own delivery fleet across Central India.',
+  // Google Business Profile CID (decimal).
+  gbpCid: '1266583998891811550',
   branches: [
     {
       slug: 'sadar',
       name: 'Sadar Office',
       role: 'Registered office',
-      blurb: 'Our registered office in Sadar handles enquiries, orders and billing. Cylinders are transported to Sadar as well, with deliveries across Nagpur dispatched from our MIDC Hingna Road godown.',
-      open24: false, // TODO: set true only if the Sadar office is really open 24 hours
+      blurb:
+        'Our registered office at Gandhi Chowk, Sadar handles enquiries, quotations, order booking, and billing for Nagpur customers. Cylinders are transported to Sadar as well, with deliveries across Nagpur dispatched from our MIDC Hingna Road godown.',
+      open24: false,
       streetAddress: 'Meghraj Chawl, 212A, Gandhi Chowk, Sadar',
       postalCode: '440001',
       mapUrl: 'https://maps.app.goo.gl/pmto13xLtkvdeTrn9',
@@ -41,7 +45,8 @@ export const BUSINESS = {
       slug: 'hingna-midc',
       name: 'MIDC Hingna Road Office & Godown',
       role: 'Office, godown and dispatch',
-      blurb: 'Our operating base: office, godown and cylinder dispatch. Deliveries across Nagpur and nearby districts go out from here.',
+      blurb:
+        'Our 24x7 operating base at W52, MIDC Hingna Road houses cylinder stock, cryocans, and dispatch for Nagpur, Butibori, Kalmeshwar, Kamptee, Wadi, and nearby Vidarbha districts.',
       open24: true,
       streetAddress: 'Sharma Engineering Works, W52, near Digdoh Gram Panchayat, MIDC, Hingna Road',
       postalCode: '440016',
@@ -50,13 +55,56 @@ export const BUSINESS = {
       geo: { lat: 21.1154769, lng: 79.0007651 },
     },
   ] as Branch[],
-  serviceCore: ['Nagpur city', 'Sadar', 'Hingna', 'MIDC Hingna Road', 'Kamptee', 'Kalmeshwar', 'Butibori', 'Wadi', 'Koradi', 'Mauda', 'Katol', 'Saoner', 'Ramtek', 'Umred', 'Narkhed'],
-  serviceExtended: ['Wardha', 'Bhandara', 'Gondia', 'Chandrapur', 'Amravati', 'Yavatmal', 'Chhindwara'],
+  serviceCore: [
+    'Nagpur city',
+    'Sadar',
+    'Hingna',
+    'MIDC Hingna Road',
+    'Butibori MIDC',
+    'Kamptee',
+    'Kalmeshwar',
+    'Wadi',
+    'Koradi',
+    'Mauda',
+    'Katol',
+    'Saoner',
+    'Ramtek',
+    'Umred',
+    'Narkhed',
+  ],
+  serviceExtended: [
+    'Wardha',
+    'Bhandara',
+    'Gondia',
+    'Chandrapur',
+    'Amravati',
+    'Yavatmal',
+    'Chhindwara',
+  ],
 };
 
 export const telLink = `tel:${BUSINESS.phoneTel}`;
-export const mailtoLink = (subject: string, body = '') => `mailto:${BUSINESS.email}?subject=${encodeURIComponent(subject)}${body ? '&body=' + encodeURIComponent(body) : ''}`;
-export const waLink = (text: string) => `https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(text)}`;
+export const mailtoLink = (subject: string, body = '') =>
+  `mailto:${BUSINESS.email}?subject=${encodeURIComponent(subject)}${body ? '&body=' + encodeURIComponent(body) : ''}`;
+export const waLink = (text: string) =>
+  `https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(text)}`;
+
+export const SERVICE_AREAS_SCHEMA = [
+  'Nagpur',
+  'Sadar',
+  'Hingna',
+  'Butibori',
+  'Kamptee',
+  'Kalmeshwar',
+  'Wadi',
+  'Koradi',
+  'Mauda',
+  'Wardha',
+  'Bhandara',
+  'Gondia',
+  'Chandrapur',
+  'Amravati',
+].map((name) => ({ '@type': 'City', name }));
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 
@@ -78,13 +126,13 @@ export function businessGraph() {
         email,
         telephone: phone,
         foundingDate: founded,
-        description: 'Industrial and specialty gas manufacturer and supplier in Nagpur, Maharashtra. Registered office in Sadar; office, godown and dispatch on MIDC Hingna Road. Orders taken 24 hours a day.',
+        description: BUSINESS.shortAbout,
         sameAs: [`https://www.google.com/maps?cid=${BUSINESS.gbpCid}`],
       },
       ...BUSINESS.branches.map((b) => ({
         '@type': 'LocalBusiness',
         '@id': `${url}/#${b.slug}`,
-        name: `${name} — ${b.name}`,
+        name: `${name} - ${b.name}`,
         url: `${url}/locations/${b.slug}/`,
         parentOrganization: { '@id': orgId },
         telephone: phone,

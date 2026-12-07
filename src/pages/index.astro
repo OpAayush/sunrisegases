@@ -17,56 +17,59 @@ const icons = import.meta.glob<{ default: ImageMetadata }>('/src/assets/products
 const iconSrc = (name: string) => icons[`/src/assets/products/${name}.svg`].default.src;
 
 const gases = await getCollection('gases');
+const medical = await getCollection('medical');
+const welding = await getCollection('welding');
 const equipment = await getCollection('equipment');
 const fireSafety = await getCollection('fire-safety');
+const cryogenic = await getCollection('cryogenic');
+const biomassFuel = await getCollection('biomass-fuel');
 const balloons = await getCollection('balloons');
 
 const secondaryCategories = [
-  { collection: equipment, label: 'Equipment', href: '/equipment/', description: 'Cylinders, valves, manifolds, and gas handling accessories', icon: 'icon-truck' },
-  { collection: fireSafety, label: 'Fire Safety', href: '/fire-safety/', description: 'Extinguishers and fire suppression', icon: 'icon-fire-extinguisher' },
-  { collection: balloons, label: 'Balloons', href: '/balloons/', description: 'Custom advertising balloons for events', icon: 'icon-package' },
+  { collection: medical, label: 'Medical Gases', href: '/medical/', description: 'Medical oxygen cylinders, rentals, N2O, flowmeters and MGPS', icon: 'icon-shield' },
+  { collection: welding, label: 'Welding Supplies', href: '/welding/', description: 'Welding rods, ER70S-6 MIG wire, cutting torches and nozzles', icon: 'icon-flame' },
+  { collection: cryogenic, label: 'Cryogenic & Dry Ice', href: '/cryogenic/', description: 'Dry ice blocks/pellets, liquid nitrogen, IOCL cryocans and PPE', icon: 'icon-snowflake' },
+  { collection: equipment, label: 'Gas Equipment', href: '/equipment/', description: 'BIS/CCOE cylinders, valves, manifolds and SS/brass regulators', icon: 'icon-truck' },
+  { collection: fireSafety, label: 'Fire Safety', href: '/fire-safety/', description: 'ABC, CO2, clean agent, ceiling extinguishers and refilling', icon: 'icon-fire-extinguisher' },
+  { collection: balloons, label: 'Advertising Balloons', href: '/balloons/', description: 'Custom sky balloons and inflatable air dancers for launches', icon: 'icon-package' },
+  { collection: biomassFuel, label: 'Biomass Fuel', href: '/biomass-fuel/', description: '90mm sawdust briquettes (white coal) for industrial boilers', icon: 'icon-flame' },
 ];
 
 const faqs: { q: string; a: string; lang?: string }[] = [
   {
-    "q": "How do I book a gas cylinder in Nagpur?",
-    "a": "Call +91-9422416090 or message us on WhatsApp. Cylinder supply and refill are available 24 hours, 7 days a week, with delivery across Nagpur and nearby areas."
+    q: "How do I book a gas cylinder in Nagpur?",
+    a: "Call +91-7743916090 or message us on WhatsApp. Industrial, medical, and specialty gas cylinder supply and refilling are available 24 hours a day, 7 days a week across Nagpur and nearby areas."
   },
   {
-    "q": "Are you a gas agency in Nagpur?",
-    "a": "Sunrise Gases is a gas manufacturer and supplier in Nagpur — industrial and specialty gases, refrigerants, dry ice, fire safety equipment, and gas equipment, serving Central India since 2013."
+    q: "Are your gas cylinders BIS-certified and CCOE approved?",
+    a: "Yes. All cylinders are hydrostatically tested, BIS-certified, and approved by the Chief Controller of Explosives (CCOE / PESO), Government of India. MSDS and test certificates are provided on request."
   },
   {
-    "q": "Do you deliver gas cylinders near me?",
-    "a": "Yes. We deliver across Nagpur (Sadar, Gandhi Chowk, MIDC Hingna Road) and surrounding areas including Kamptee, Hingna, and Kalmeshwar."
+    q: "Which areas in and around Nagpur do you deliver to?",
+    a: "We deliver across Nagpur (Sadar, MIDC Hingna Road, Butibori MIDC, Kalmeshwar, Kamptee, Wadi, Koradi, Mauda) and districts within 200 km including Wardha, Bhandara, Gondia, Chandrapur, Amravati, Yavatmal, and Chhindwara."
   },
   {
-    "q": "Which areas do you deliver gas cylinders to?",
-    "a": "We deliver across Nagpur and nearby towns including Kamptee, Hingna, Kalmeshwar, Butibori and Wadi, and to districts within roughly 200 km such as Wardha, Bhandara, Gondia and Chandrapur. Call to confirm delivery for your location."
+    q: "Do you supply medical oxygen cylinders, dry ice, and liquid nitrogen in Nagpur?",
+    a: "Yes. We maintain our own fleet of gas cylinders and cryocans for 24x7 medical oxygen (sale, rent, refill), food-grade dry ice blocks and pellets, and liquid nitrogen (LN2) refills in Nagpur."
   },
   {
-    "q": "Where are you located in Nagpur?",
-    "a": "Our registered office is at Gandhi Chowk, Sadar (enquiries, orders, billing). Our office, godown and cylinder dispatch are on MIDC Hingna Road. Cylinders are transported across Nagpur, including to Sadar."
+    q: "Where are your offices and godown located in Nagpur?",
+    a: "Our registered office is at Meghraj Chawl, 212A, Gandhi Chowk, Sadar, Nagpur 440001. Our main office, godown, and cylinder dispatch are at W52, MIDC, Hingna Road, Nagpur 440016."
   },
   {
-    "q": "नागपुर में गैस एजेंसी कहाँ है?",
-    "a": "हमारा कार्यालय मेघराज चावल, 212A, गांधी चौक, सदर, नागपुर 440001 में है और फैक्ट्री MIDC, हिंगणा रोड पर है। फोन: +91-9422416090।",
-    "lang": "hi"
+    q: "नागपुर में गैस एजेंसी कहाँ है?",
+    a: "हमारा कार्यालय मेघराज चावल, 212A, गांधी चौक, सदर, नागपुर 440001 में है और गोदाम W52, MIDC, हिंगणा रोड, नागपुर 440016 पर है। फोन: +91-7743916090।",
+    lang: "hi"
   },
   {
-    "q": "क्या आप 24 घंटे गैस सिलेंडर की डिलीवरी करते हैं?",
-    "a": "हाँ, हम सप्ताह के सातों दिन 24 घंटे नागपुर, कामठी, हिंगणा और कलमेश्वर में गैस सिलेंडर की डिलीवरी करते हैं।",
-    "lang": "hi"
+    q: "क्या आप 24 घंटे गैस सिलेंडर की डिलीवरी करते हैं?",
+    a: "हाँ, हम सप्ताह के सातों दिन 24 घंटे नागपुर, हिंगणा MIDC, बुटीबोरी, कामठी और कलमेश्वर में इंडस्ट्रियल और मेडिकल गैस सिलेंडर की डिलीवरी करते हैं।",
+    lang: "hi"
   },
   {
-    "q": "ऑक्सीजन सिलेंडर कहाँ से मिलता है?",
-    "a": "ऑक्सीजन, नाइट्रोजन, आर्गन, कार्बन डाइऑक्साइड, हीलियम, हाइड्रोजन, LPG और अमोनिया सिलेंडर नागपुर से सप्लाई होते हैं। 10L, 20L और 47L सिलेंडर उपलब्ध हैं।",
-    "lang": "hi"
-  },
-  {
-    "q": "ड्राई आइस कहाँ मिलती है?",
-    "a": "फूड ग्रेड ड्राई आइस ब्लॉक और पाउडर फॉर्म में नागपुर में उपलब्ध है — इवेंट, कोल्ड चेन और फूड ट्रांसपोर्ट के लिए।",
-    "lang": "hi"
+    q: "नागपुर में ड्राई आइस और लिक्विड नाइट्रोजन कहाँ मिलता है?",
+    a: "फूड ग्रेड ड्राई आइस ब्लॉक/पेलेट्स और लिक्विड नाइट्रोजन (LN2) रिफिल नागपुर में सनराइज़ गैसेस पर 24x7 उपलब्ध है। कॉल करें +91-7743916090।",
+    lang: "hi"
   }
 ];
 const faqSchema = {
@@ -76,15 +79,15 @@ const faqSchema = {
 };
 ---
 
-<BaseLayout businessSchema="full" title="Sunrise Gases Nagpur — Industrial Gas Cylinders, 24×7" description="Industrial and specialty gas cylinders in Nagpur — oxygen, nitrogen, argon, CO₂, helium, P10, dry ice. Orders 24×7. Call +91-9422416090." schemas={[faqSchema]}>
+<BaseLayout businessSchema="full" title="Sunrise Gases Nagpur | Industrial & Medical Gases 24x7" description="Nagpur supplier of UHP, industrial, medical & refrigerant gases, dry ice, liquid nitrogen, welding & fire safety. BIS/CCOE cylinders, 24x7 delivery: +91-7743916090." schemas={[faqSchema]}>
   <section class="hero">
     <div class="hero-bg-decor" aria-hidden="true">
       <img src={iconSrc('icon-flame')} alt="" />
     </div>
     <div class="hero-content">
-      <h1 class="hero-title">Industrial &amp; specialty<br />gases <span class="hero-accent">manufactured in Nagpur</span></h1>
-      <p class="hero-subtitle">Oxygen &middot; Nitrogen &middot; Argon &middot; Carbon Dioxide &middot; Hydrogen &middot; Helium &middot; Dissolved Acetylene &middot; LPG &middot; Ammonia</p>
-      <p class="hero-subtitle">Gas agency in Nagpur — cylinder supply, refill &amp; 24-hour delivery.</p>
+      <h1 class="hero-title">Industrial, medical &amp; specialty<br />gases <span class="hero-accent">supplied across Nagpur</span></h1>
+      <p class="hero-subtitle">Oxygen &middot; Nitrogen &middot; Argon &middot; CO2 &middot; Medical Oxygen &middot; Dry Ice &middot; Liquid Nitrogen &middot; Refrigerants &middot; Welding &middot; Fire Safety</p>
+      <p class="hero-trust">BIS-certified &amp; CCOE (PESO) approved cylinders &middot; ISO-certified plant sourcing &middot; Own cylinder &amp; cryocan fleet &middot; 24x7 Nagpur delivery</p>
       <ContactCTA variant="hero" />
     </div>
   </section>
@@ -105,25 +108,27 @@ const faqSchema = {
         );
       })}
     </div>
-    <a href="/gases/" class="gas-all-link">View all gases and products &rarr;</a>
+    <a href="/gases/" class="gas-all-link">View all industrial gases &rarr;</a>
   </section>
 
   <section class="also-section">
     <div class="also-row">
-      <span class="also-label">Also</span>
+      <span class="also-label">Specialty &amp; Cooling</span>
       <a href="/gas-mixtures/" class="also-link">
-        <img src={iconSrc('icon-flame')} alt="" class="also-icon" /> Mixture gases
+        <img src={iconSrc('icon-flame')} alt="" class="also-icon" /> Gas mixtures (Argoshield, P10, Zero Air)
       </a>
       <a href="/specialty-gases/" class="also-link">
-        <img src={iconSrc('icon-shield')} alt="" class="also-icon" /> Specialty &amp; calibration
+        <img src={iconSrc('icon-shield')} alt="" class="also-icon" /> UHP, SF6 &amp; calibration gases
       </a>
       <a href="/refrigerants/" class="also-link">
-        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" /> Refrigerants
+        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" /> Refrigerants (R134a, R410A, R404A)
       </a>
-      <a href="/cryogenic/" class="also-link">
-        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" /> Cryogenic
+      <a href="/cryogenic/dry-ice/" class="also-link">
+        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" /> Dry ice Nagpur
       </a>
-      (LN₂, dry ice)
+      <a href="/cryogenic/liquid-nitrogen/" class="also-link">
+        <img src={iconSrc('icon-snowflake')} alt="" class="also-icon" /> Liquid nitrogen (LN2)
+      </a>
     </div>
   </section>
 
@@ -144,16 +149,17 @@ const faqSchema = {
 
   <section class="gallery-section">
     <div class="gallery">
-      <Image src={homepage1} alt="Sunrise Gases facility, Nagpur" class="gallery-img" widths={[160, 320]} sizes="(max-width: 600px) 160px, 200px" loading="lazy" />
-      <Image src={homepage2} alt="Gas cylinders at Sunrise Gases, Nagpur" class="gallery-img" widths={[160, 320]} sizes="(max-width: 600px) 160px, 200px" loading="lazy" />
+      <Image src={homepage1} alt="Sunrise Gases cylinder facility in Nagpur" class="gallery-img" widths={[160, 320]} sizes="(max-width: 600px) 160px, 200px" loading="lazy" />
+      <Image src={homepage2} alt="BIS and CCOE approved gas cylinders at Sunrise Gases Nagpur" class="gallery-img" widths={[160, 320]} sizes="(max-width: 600px) 160px, 200px" loading="lazy" />
     </div>
   </section>
 
   <section class="lp" style="padding-bottom:0">
-    <h2 class="lp-h2" style="margin-top:0">Gas cylinder delivery across Nagpur and nearby areas</h2>
-    <p class="lp-p">Sunrise Gases delivers industrial and specialty gas cylinders across Nagpur and to towns and districts within roughly 200 km. Call or WhatsApp with the gas, quantity and location and we will confirm availability, price and delivery time.</p>
-    <ul class="lp-chips">{BUSINESS.serviceCore.slice(0, 10).map((a) => <li>{a}</li>)}</ul>
-    <p class="lp-p" style="margin-top:0.75rem"><a class="lp-link" href="/service-area/">See all delivery areas &rarr;</a></p>
+    <h2 class="lp-h2" style="margin-top:0">Gas cylinder delivery across Nagpur and within 200 km</h2>
+    <p class="lp-p">Sunrise Gases delivers industrial, medical, and specialty gas cylinders, cryocans, and dry ice across Nagpur and Vidarbha. Call or WhatsApp with the gas, quantity, and location for immediate availability and delivery timing.</p>
+    <ul class="lp-chips">{BUSINESS.serviceCore.slice(0, 12).map((a) => <li>{a}</li>)}</ul>
+    <p class="lp-p" style="margin-top:0.75rem"><a class="lp-link" href="/service-area/">See all Nagpur &amp; 200 km delivery areas &rarr;</a></p>
+
     <h2 class="lp-h2">Our two Nagpur locations</h2>
     <div class="lp-grid">
       {BUSINESS.branches.map((b) => (
@@ -164,24 +170,31 @@ const faqSchema = {
         </div>
       ))}
     </div>
-    <h2 class="lp-h2">How to order</h2>
-    <ol class="lp-steps">
-      <li>Call {BUSINESS.phone} or WhatsApp us the gas or product, quantity and delivery location.</li>
-      <li>We confirm availability, price and delivery time.</li>
-      <li>Your cylinders are transported to your address.</li>
-    </ol>
-    <h2 class="lp-h2">Popular services in Nagpur</h2>
-    <ul class="lp-chips">{LOCAL_PAGES.map((l) => <li><a class="lp-link" href={`/${l.slug}/`}>{l.crumb}</a></li>)}<li><a class="lp-link" href="/service-area/">Delivery areas</a></li></ul>
-    <h2 class="lp-h2">More from Sunrise Gases</h2>
+    <p class="lp-p" style="margin-top:0.75rem"><a class="lp-link" href="/locations/">View all Nagpur branches &rarr;</a></p>
+
+    <h2 class="lp-h2">Nagpur gas services</h2>
     <ul class="lp-chips">
-      <li><a class="lp-link" href="/refrigerants/r134a/">R134a refrigerant</a></li>
-      <li><a class="lp-link" href="/refrigerants/r404a/">R404A refrigerant</a></li>
-      <li><a class="lp-link" href="/refrigerants/r407c/">R407C refrigerant</a></li>
-      <li><a class="lp-link" href="/refrigerants/r410a/">R410A refrigerant</a></li>
-      <li><a class="lp-link" href="/fire-safety/abc-powder-fire-extinguishers/">ABC fire extinguishers</a></li>
-      <li><a class="lp-link" href="/balloons/advertising-balloons/">Advertising balloons</a></li>
-      <li><a class="lp-link" href="/industries/aerospace/">Gases for aerospace</a></li>
-      <li><a class="lp-link" href="/industries/power-and-energy/">Gases for power &amp; energy</a></li>
+      {LOCAL_PAGES.map((l) => <li><a class="lp-link" href={`/${l.slug}/`}>{l.crumb}</a></li>)}
+      <li><a class="lp-link" href="/service-area/">Delivery areas</a></li>
+      <li><a class="lp-link" href="/quality-and-safety/">BIS &amp; CCOE safety standards</a></li>
+    </ul>
+
+    <h2 class="lp-h2">Industries &amp; popular products in Nagpur</h2>
+    <ul class="lp-chips">
+      <li><a class="lp-link" href="/medical/medical-oxygen-cylinder/">Medical oxygen cylinders</a></li>
+      <li><a class="lp-link" href="/medical/oxygen-cylinder-on-rent/">Oxygen cylinder on rent</a></li>
+      <li><a class="lp-link" href="/cryogenic/dry-ice/">Dry ice in Nagpur</a></li>
+      <li><a class="lp-link" href="/cryogenic/liquid-nitrogen/">Liquid nitrogen (LN2)</a></li>
+      <li><a class="lp-link" href="/cryogenic/iocl-cryocan-ba3/">IOCL Cryocans</a></li>
+      <li><a class="lp-link" href="/specialty-gases/sf6-gas/">SF6 dielectric gas</a></li>
+      <li><a class="lp-link" href="/gas-mixtures/argoshield/">Argoshield welding gas</a></li>
+      <li><a class="lp-link" href="/industries/hospitals-and-healthcare/">Hospitals &amp; healthcare</a></li>
+      <li><a class="lp-link" href="/industries/welding-and-fabrication/">Welding &amp; fabrication</a></li>
+      <li><a class="lp-link" href="/industries/food-and-cold-chain/">Food &amp; cold chain</a></li>
+      <li><a class="lp-link" href="/industries/pharma-tyre-and-labs/">Pharma, tyre &amp; labs</a></li>
+      <li><a class="lp-link" href="/industries/power-and-energy/">Power &amp; energy</a></li>
+      <li><a class="lp-link" href="/industries/aerospace/">Aerospace</a></li>
+      <li><a class="lp-link" href="/industries/construction-and-engineering/">Construction &amp; engineering</a></li>
     </ul>
   </section>
 
@@ -198,347 +211,65 @@ const faqSchema = {
   </section>
 
   <section class="cta-section">
-    <p class="cta-text">Need a gas cylinder refill or booking in Nagpur? We're open 24 hours, 7 days a week.</p>
+    <p class="cta-text">Need a gas cylinder refill, medical oxygen, dry ice, or bulk supply in Nagpur? We are open 24 hours a day, 7 days a week.</p>
     <a href="/contact/" class="cta-button">Get a quote &rarr;</a>
   </section>
 </BaseLayout>
 
 <style>
-  .hero {
-    max-width: var(--space-container);
-    margin: 0 auto;
-    padding: var(--space-section) 1.5rem 0;
-    position: relative;
-    overflow: hidden;
-  }
-  .hero-bg-decor {
-    position: absolute;
-    right: -3rem;
-    top: -4rem;
-    width: 280px;
-    height: 280px;
-    opacity: 0.04;
-    pointer-events: none;
-    user-select: none;
-  }
-  .hero-bg-decor img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-  }
-  .hero-content {
-    max-width: 800px;
-  }
-  .hero-title {
-    font-family: var(--font-serif);
-    font-weight: 600;
-    font-size: var(--text-hero);
-    line-height: 1.2;
-    color: var(--color-text);
-    margin-bottom: 0.75rem;
-  }
-  .hero-accent {
-    color: var(--color-accent);
-  }
-  .hero-subtitle {
-    font-size: var(--text-body);
-    color: var(--color-text-secondary);
-    line-height: 1.5;
-    max-width: 600px;
-  }
+  .hero { max-width: var(--space-container); margin: 0 auto; padding: var(--space-section) 1.5rem 0; position: relative; overflow: hidden; }
+  .hero-bg-decor { position: absolute; right: -3rem; top: -4rem; width: 280px; height: 280px; opacity: 0.04; pointer-events: none; user-select: none; }
+  .hero-bg-decor img { width: 100%; height: 100%; object-fit: contain; }
+  .hero-content { max-width: 820px; }
+  .hero-title { font-family: var(--font-serif); font-weight: 600; font-size: var(--text-hero); line-height: 1.2; color: var(--color-text); margin-bottom: 0.75rem; }
+  .hero-accent { color: var(--color-accent); }
+  .hero-subtitle { font-size: var(--text-body); color: var(--color-text-secondary); line-height: 1.5; max-width: 680px; }
+  .hero-trust { font-size: var(--text-small); color: var(--color-accent-text); font-weight: 500; margin-top: 0.5rem; }
 
-  .gas-grid-section {
-    max-width: var(--space-container);
-    margin: 0 auto;
-    padding: var(--space-section) 1.5rem 0;
-  }
-  .gas-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-  }
-  .gas-card {
-    background: var(--color-card);
-    border-radius: var(--radius-cards);
-    padding: 1.25rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-    transition: box-shadow var(--transition-fast), transform var(--transition-fast);
-    position: relative;
-  }
-  .gas-card:hover {
-    box-shadow: var(--shadow-lg);
-    transform: translateY(-2px);
-    text-decoration: none;
-    z-index: 1;
-  }
-  :global(.gas-card-img) {
-    width: 48px;
-    height: 48px;
-    object-fit: contain;
-    margin-bottom: 0.375rem;
-    border-radius: 8px;
-  }
-  .gas-formula {
-    font-family: var(--font-mono);
-    font-size: var(--text-formula);
-    font-weight: 400;
-    color: var(--color-accent-text);
-    line-height: 1.2;
-  }
-  .gas-name {
-    font-size: var(--text-small);
-    font-weight: 500;
-    color: var(--color-text);
-  }
-  .gas-purity {
-    font-size: 0.75rem;
-    color: var(--color-text-secondary);
-    margin-top: 0.125rem;
-  }
-  .gas-all-link {
-    display: inline-block;
-    margin-top: 1rem;
-    font-size: var(--text-small);
-    font-weight: 500;
-    color: var(--color-accent-text);
-  }
-  .gas-all-link:hover {
-    text-decoration: underline;
-  }
+  .gas-grid-section { max-width: var(--space-container); margin: 0 auto; padding: var(--space-section) 1.5rem 0; }
+  .gas-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+  .gas-card { background: var(--color-card); border-radius: var(--radius-cards); padding: 1.25rem; display: flex; flex-direction: column; gap: 0.25rem; transition: box-shadow var(--transition-fast), transform var(--transition-fast); position: relative; }
+  .gas-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); text-decoration: none; z-index: 1; }
+  :global(.gas-card-img) { width: 48px; height: 48px; object-fit: contain; margin-bottom: 0.375rem; border-radius: 8px; }
+  .gas-formula { font-family: var(--font-mono); font-size: var(--text-formula); font-weight: 400; color: var(--color-accent-text); line-height: 1.2; }
+  .gas-name { font-size: var(--text-small); font-weight: 500; color: var(--color-text); }
+  .gas-purity { font-size: 0.75rem; color: var(--color-text-secondary); margin-top: 0.125rem; }
+  .gas-all-link { display: inline-block; margin-top: 1rem; font-size: var(--text-small); font-weight: 500; color: var(--color-accent-text); }
+  .gas-all-link:hover { text-decoration: underline; }
 
-  .also-section {
-    max-width: var(--space-container);
-    margin: 0 auto;
-    padding: var(--space-section) 1.5rem 0;
-  }
-  .also-row {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 0.5rem 0.25rem;
-    font-size: var(--text-body);
-    color: var(--color-text-secondary);
-    line-height: 1.5;
-  }
-  .also-label {
-    font-weight: 600;
-    color: var(--color-accent-text);
-    margin-right: 0.25rem;
-  }
-  .also-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.25rem;
-    color: var(--color-accent-text);
-    text-decoration: underline;
-    text-underline-offset: 2px;
-    text-decoration-thickness: 1px;
-  }
-  .also-link:hover {
-    text-decoration-thickness: 2px;
-  }
-  .also-icon {
-    width: 14px;
-    height: 14px;
-    flex-shrink: 0;
-  }
+  .also-section { max-width: var(--space-container); margin: 0 auto; padding: var(--space-section) 1.5rem 0; }
+  .also-row { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 0.75rem; font-size: var(--text-body); color: var(--color-text-secondary); line-height: 1.5; }
+  .also-label { font-weight: 600; color: var(--color-accent-text); margin-right: 0.25rem; }
+  .also-link { display: inline-flex; align-items: center; gap: 0.25rem; color: var(--color-accent-text); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+  .also-link:hover { text-decoration-thickness: 2px; }
+  .also-icon { width: 14px; height: 14px; flex-shrink: 0; }
 
-  .categories-section {
-    max-width: var(--space-container);
-    margin: 0 auto;
-    padding: var(--space-section) 1.5rem 0;
-  }
-  .categories-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-  }
-  .category-card {
-    background: var(--color-card);
-    border-radius: var(--radius-cards);
-    padding: 2rem 1.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    transition: box-shadow var(--transition-fast), transform var(--transition-fast);
-  }
-  .category-card:hover {
-    box-shadow: var(--shadow-lg);
-    transform: translateY(-2px);
-    text-decoration: none;
-  }
-  .category-card-icon {
-    width: 40px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--color-marigold-glow);
-    border-radius: 12px;
-    margin-bottom: 0.25rem;
-  }
-  .category-card-icon img {
-    width: 22px;
-    height: 22px;
-  }
-  .category-title {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: var(--text-h2);
-    color: var(--color-text);
-    line-height: var(--leading-tight);
-  }
-  .category-description {
-    font-size: var(--text-small);
-    color: var(--color-text-secondary);
-    line-height: 1.4;
-  }
-  .category-count {
-    font-size: 0.75rem;
-    color: var(--color-accent-text);
-    font-weight: 500;
-    margin-top: auto;
-  }
+  .categories-section { max-width: var(--space-container); margin: 0 auto; padding: var(--space-section) 1.5rem 0; }
+  .categories-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+  .category-card { background: var(--color-card); border-radius: var(--radius-cards); padding: 1.75rem 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; transition: box-shadow var(--transition-fast), transform var(--transition-fast); }
+  .category-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); text-decoration: none; }
+  .category-card-icon { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: var(--color-marigold-glow); border-radius: 12px; margin-bottom: 0.25rem; }
+  .category-card-icon img { width: 22px; height: 22px; }
+  .category-title { font-family: var(--font-display); font-weight: 700; font-size: var(--text-h2); color: var(--color-text); line-height: var(--leading-tight); }
+  .category-description { font-size: var(--text-small); color: var(--color-text-secondary); line-height: 1.4; }
+  .category-count { font-size: 0.75rem; color: var(--color-accent-text); font-weight: 500; margin-top: auto; }
 
-  .gallery-section {
-    max-width: var(--space-container);
-    margin: 0 auto;
-    padding: var(--space-section) 1.5rem 0;
-  }
-  .gallery {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-  .gallery-img {
-    width: 200px;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 16px;
-    box-shadow: var(--shadow-sm);
-    border: 1px solid var(--color-border);
-  }
+  .gallery-section { max-width: var(--space-container); margin: 0 auto; padding: var(--space-section) 1.5rem 0; }
+  .gallery { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .gallery-img { width: 200px; height: 200px; object-fit: cover; border-radius: 16px; box-shadow: var(--shadow-sm); border: 1px solid var(--color-border); }
 
-  .cta-section {
-    max-width: var(--space-container);
-    margin: 0 auto;
-    padding: var(--space-section) 1.5rem;
-    text-align: center;
-  }
-  .faq-section {
-    max-width: var(--space-container);
-    margin: 0 auto;
-    padding: var(--space-section) 1.5rem 0;
-  }
-  .faq-section-title {
-    font-family: var(--font-serif);
-    font-weight: 600;
-    font-size: var(--text-hero);
-    line-height: 1.2;
-    color: var(--color-text);
-    margin-bottom: 1.5rem;
-  }
-  .faq-list {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-  .faq-item {
-    background: var(--color-card);
-    border-radius: var(--radius-cards);
-    padding: 1.25rem 1.5rem;
-    box-shadow: var(--shadow-sm);
-  }
-  .faq-question {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: var(--text-h3);
-    color: var(--color-text);
-    margin-bottom: 0.5rem;
-  }
-  .faq-answer {
-    font-size: var(--text-body);
-    color: var(--color-text-secondary);
-    line-height: 1.6;
-  }
-  .cta-text {
-    font-size: var(--text-h3);
-    font-weight: 500;
-    margin-bottom: 1.25rem;
-    color: var(--color-text);
-  }
-  .cta-button {
-    display: inline-block;
-    padding: 0.75rem 2rem;
-    font-size: var(--text-body);
-    font-weight: 600;
-    background: var(--color-cta);
-    color: #fff;
-    border-radius: var(--radius-buttons);
-    box-shadow: var(--shadow-sm);
-    transition: opacity var(--transition-fast), transform var(--transition-fast);
-  }
-  .cta-button:hover {
-    opacity: 0.9;
-    transform: translateY(-1px);
-    text-decoration: none;
-  }
+  .cta-section { max-width: var(--space-container); margin: 0 auto; padding: var(--space-section) 1.5rem; text-align: center; }
+  .faq-section { max-width: var(--space-container); margin: 0 auto; padding: var(--space-section) 1.5rem 0; }
+  .faq-section-title { font-family: var(--font-serif); font-weight: 600; font-size: var(--text-hero); line-height: 1.2; color: var(--color-text); margin-bottom: 1.5rem; }
+  .faq-list { display: flex; flex-direction: column; gap: 0.75rem; }
+  .faq-item { background: var(--color-card); border-radius: var(--radius-cards); padding: 1.25rem 1.5rem; box-shadow: var(--shadow-sm); }
+  .faq-question { font-family: var(--font-display); font-weight: 700; font-size: var(--text-h3); color: var(--color-text); margin-bottom: 0.5rem; }
+  .faq-answer { font-size: var(--text-body); color: var(--color-text-secondary); line-height: 1.6; }
+  .cta-text { font-size: var(--text-h3); font-weight: 500; margin-bottom: 1.25rem; color: var(--color-text); }
+  .cta-button { display: inline-block; padding: 0.75rem 2rem; font-size: var(--text-body); font-weight: 600; background: var(--color-cta); color: #fff; border-radius: var(--radius-buttons); box-shadow: var(--shadow-sm); transition: opacity var(--transition-fast), transform var(--transition-fast); }
+  .cta-button:hover { opacity: 0.9; transform: translateY(-1px); text-decoration: none; }
 
-  @media (max-width: 900px) {
-    .gas-grid {
-      grid-template-columns: repeat(3, 1fr);
-    }
-    .categories-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-  }
-  @media (max-width: 600px) {
-    .gas-grid {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.75rem;
-    }
-    .categories-grid {
-      grid-template-columns: 1fr;
-    }
-    .gas-card {
-      padding: 1rem;
-    }
-    .category-card {
-      padding: 1.5rem;
-    }
-    .cta-button {
-      display: block;
-      text-align: center;
-      width: 100%;
-    }
-  }
-  @media (max-width: 400px) {
-    .hero {
-      padding: 2rem 1rem 0;
-    }
-    .hero-bg-decor {
-      display: none;
-    }
-    .hero-title {
-      font-size: 1.75rem;
-    }
-    .hero-subtitle {
-      font-size: 0.875rem;
-    }
-    .also-row {
-      font-size: 0.875rem;
-    }
-    .gas-grid {
-      grid-template-columns: 1fr 1fr;
-      gap: 0.5rem;
-    }
-    .gas-card {
-      padding: 0.75rem;
-    }
-    .gas-formula {
-      font-size: 1rem;
-    }
-  }
+  @media (max-width: 900px) { .gas-grid { grid-template-columns: repeat(3, 1fr); } .categories-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) { .gas-grid { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; } .categories-grid { grid-template-columns: 1fr; } .gas-card { padding: 1rem; } .category-card { padding: 1.5rem; } .cta-button { display: block; text-align: center; width: 100%; } }
+  @media (max-width: 400px) { .hero { padding: 2rem 1rem 0; } .hero-bg-decor { display: none; } .hero-title { font-size: 1.75rem; } .hero-subtitle { font-size: 0.875rem; } .also-row { font-size: 0.875rem; } .gas-grid { grid-template-columns: 1fr 1fr; gap: 0.5rem; } .gas-card { padding: 0.75rem; } .gas-formula { font-size: 1rem; } }
 </style>

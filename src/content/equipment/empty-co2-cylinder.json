@@ -1,0 +1,50 @@
+{
+  "slug": "empty-co2-cylinder",
+  "name": "Empty CO2 Gas Cylinder",
+  "itemId": "SG-EQ-EMPTY-CO2",
+  "category": "Cylinders",
+  "summary": "New BIS-certified, CCOE-approved empty seamless steel CO2 gas cylinders (4.5 kg, 9 kg, 22.5 kg, 30 kg) in Nagpur with wheel valve and test certificate.",
+  "specs": [
+    {
+      "label": "Capacities",
+      "value": "4.5 kg, 9 kg, 22.5 kg, 30 kg CO2"
+    },
+    {
+      "label": "Standard",
+      "value": "IS:7285 seamless steel, CCOE / PESO approved"
+    },
+    {
+      "label": "Valve",
+      "value": "IS:3224 brass wheel-operated CO2 valve with safety burst disc"
+    },
+    {
+      "label": "Options",
+      "value": "Standard gas withdrawal or Dip-Tube (siphon) liquid withdrawal"
+    }
+  ],
+  "applications": [
+    "MIG welding workshops in Hingna MIDC and Butibori",
+    "Soft drink, soda fountain, and brewery carbonation",
+    "Event paper blasting and stage CO2 jets",
+    "Fire suppression and aquarium CO2 systems"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/co2-cylinder.webp",
+      "alt": "Empty BIS certified CO2 gas cylinder in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Empty CO2 Gas Cylinder Supplier Nagpur | Sunrise Gases",
+    "description": "Buy new BIS-certified, CCOE-approved empty CO2 gas cylinders (4.5 kg to 30 kg) in Nagpur for welding, beverages and events. Call +91-7743916090."
+  },
+  "about": [
+    "Sunrise Gases supplies new seamless steel empty CO2 cylinders with approved brass wheel valves, safety burst discs, neck rings, and valid CCOE test certificates in Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "Can I order an empty CO2 cylinder with a dip tube for paper blasting?",
+      "answer": "Yes. Specify liquid withdrawal (dip tube) when ordering and we will supply the right configuration."
+    }
+  ]
+}

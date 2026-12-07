@@ -1,0 +1,35 @@
+{
+  "slug": "calibration-mixture-gases",
+  "name": "Calibration Gas Mixtures",
+  "itemId": "SG-SPEC-CALMIX",
+  "tier": "calibration",
+  "purity": "Custom ppm / % gravimetric blends (+/- 1% to 2% accuracy)",
+  "certification": "Certificate of Analysis (COA) traceable to national/international standards",
+  "traceability": "Gravimetrically prepared with cylinder serial number and expiry date",
+  "applications": [
+    "Gas detector and safety sensor bump-testing (CO, H2S, CH4, O2, LEL)",
+    "Stack emission and Continuous Emission Monitoring Systems (CEMS)",
+    "Automotive exhaust gas analyzers and PUC calibration",
+    "Industrial process analyzers in power, cement, and chemical plants"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/calibration-gas-mixtures.webp",
+      "alt": "Traceable calibration gas mixture cylinders in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Calibration Gas Mixtures in Nagpur | Sunrise Gases",
+    "description": "Traceable calibration gas mixtures (CO, H2S, CH4, NO, SO2, O2) with COA in Nagpur for CEMS, gas detectors and testing labs. Call +91-7743916090."
+  },
+  "about": [
+    "Accurate environmental monitoring and workplace gas detection depend on traceable calibration standards. Sunrise Gases supplies multi-component and single-component calibration mixtures in aluminium and steel cylinders with Certificates of Analysis.",
+    "We support cement plants, thermal power stations, pharma QA labs, and safety officers across Nagpur and Central India."
+  ],
+  "faq": [
+    {
+      "question": "Can you supply 4-gas bump test cylinders for portable gas detectors?",
+      "answer": "Yes. We supply standard 4-gas mixes (CH4, O2, CO, H2S in N2) as well as custom CEMS and lab calibration blends."
+    }
+  ]
+}

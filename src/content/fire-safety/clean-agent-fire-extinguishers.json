@@ -1,0 +1,39 @@
+{
+  "slug": "clean-agent-fire-extinguishers",
+  "name": "Clean Agent Fire Extinguisher",
+  "itemId": "SG-FIRE-CLEANAGENT",
+  "agentType": "Residue-Free Clean Agent (FK-5-1-12 / HFC-236fa)",
+  "fireClassRating": [
+    "Class A",
+    "Class B",
+    "Class C",
+    "Electrical"
+  ],
+  "sizes": [
+    "2 kg",
+    "4 kg",
+    "6 kg"
+  ],
+  "dischargeTime": "8 to 15 seconds",
+  "refillInterval": "Annual inspection; refill after discharge or per IS:2190",
+  "images": [
+    {
+      "src": "../../assets/products/fire-extinguishers.webp",
+      "alt": "Residue-free clean agent fire extinguisher in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Clean Agent Fire Extinguisher Nagpur | Sunrise Gases",
+    "description": "Residue-free clean agent fire extinguishers (2 kg, 4 kg, 6 kg) in Nagpur for server rooms, CNC machines, labs and hospitals. Call +91-7743916090."
+  },
+  "about": [
+    "Dry powder extinguishers can ruin circuit boards, servers, and medical scanners. Clean agent fire extinguishers suppress Class A, B, C, and live electrical fires rapidly and evaporate completely with zero corrosive residue.",
+    "Ideal for IT offices, server racks, CNC panels, diagnostic labs, and hospital equipment rooms across Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "Why choose a clean agent extinguisher over ABC powder for server rooms?",
+      "answer": "Clean agent leaves zero powder residue and is electrically non-conductive, so sensitive electronics stay protected."
+    }
+  ]
+}

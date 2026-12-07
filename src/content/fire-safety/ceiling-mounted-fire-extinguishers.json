@@ -1,0 +1,39 @@
+{
+  "slug": "ceiling-mounted-fire-extinguishers",
+  "name": "Automatic Ceiling-Mounted Fire Extinguisher",
+  "itemId": "SG-FIRE-CEILING",
+  "agentType": "Automatic Modular ABC Powder or Clean Agent (68 C Quartzoid Bulb)",
+  "fireClassRating": [
+    "Class A",
+    "Class B",
+    "Class C",
+    "Electrical"
+  ],
+  "sizes": [
+    "2 kg",
+    "5 kg",
+    "10 kg"
+  ],
+  "dischargeTime": "Automatic discharge within seconds at 68 C",
+  "refillInterval": "Annual pressure check; refill after activation",
+  "images": [
+    {
+      "src": "../../assets/products/extinguisher-abc.svg",
+      "alt": "Automatic ceiling-mounted modular fire extinguisher in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Ceiling-Mounted Fire Extinguisher Nagpur | Sunrise Gases",
+    "description": "Automatic ceiling-mounted modular fire extinguishers (2 kg, 5 kg, 10 kg) in Nagpur for unattended electrical panels, server rooms and kitchens. Call +91-7743916090."
+  },
+  "about": [
+    "Ceiling-mounted modular extinguishers protect unmanned areas 24x7. When ambient heat reaches 68 C, the heat-sensitive glass sprinkler bulb bursts automatically and floods the hazard zone with ABC powder or clean agent.",
+    "Popular in Nagpur electrical rooms, UPS cabins, generator rooms, paint stores, and commercial kitchens."
+  ],
+  "faq": [
+    {
+      "question": "Does a ceiling-mounted fire extinguisher need electricity or a fire alarm panel?",
+      "answer": "No. It operates completely automatically via a 68 C thermal glass bulb with zero external power needed."
+    }
+  ]
+}

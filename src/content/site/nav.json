@@ -1,12 +1,39 @@
 {
   "kind": "nav",
   "links": [
-    { "label": "Gases", "href": "/gases/", "icon": "icon-gas-cylinder" },
-    { "label": "Equipment", "href": "/equipment/", "icon": "icon-truck" },
-    { "label": "Fire Safety", "href": "/fire-safety/", "icon": "icon-fire-extinguisher" },
-    { "label": "Balloons", "href": "/balloons/", "icon": "icon-package" },
-    { "label": "Industries", "href": "/industries/" },
-    { "label": "About", "href": "/about/" },
-    { "label": "Contact", "href": "/contact/", "icon": "icon-phone" }
+    {
+      "label": "Gases",
+      "href": "/gases/",
+      "icon": "icon-gas-cylinder"
+    },
+    {
+      "label": "Medical",
+      "href": "/medical/",
+      "icon": "icon-shield"
+    },
+    {
+      "label": "Welding",
+      "href": "/welding/",
+      "icon": "icon-flame"
+    },
+    {
+      "label": "Equipment",
+      "href": "/equipment/",
+      "icon": "icon-truck"
+    },
+    {
+      "label": "Fire Safety",
+      "href": "/fire-safety/",
+      "icon": "icon-fire-extinguisher"
+    },
+    {
+      "label": "Industries",
+      "href": "/industries/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/",
+      "icon": "icon-phone"
+    }
   ]
 }

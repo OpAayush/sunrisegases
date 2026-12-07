@@ -1,0 +1,49 @@
+{
+  "slug": "wheel-operated-cylinder-valves",
+  "name": "Wheel-Operated Gas Cylinder Valves",
+  "itemId": "SG-EQ-WHEELVALVE",
+  "category": "Valves & Fittings",
+  "summary": "IS:3224 forged brass wheel-operated and key-operated high-pressure gas cylinder valves in Nagpur for CO2, oxygen, nitrogen, argon, and LPG cylinders.",
+  "specs": [
+    {
+      "label": "Standard",
+      "value": "IS:3224 BIS-certified forged brass valves"
+    },
+    {
+      "label": "Operation",
+      "value": "Handwheel-operated (CO2, medical, lab) and spindle/key-operated"
+    },
+    {
+      "label": "Safety",
+      "value": "Integral pressure relief / burst disc on CO2 models"
+    },
+    {
+      "label": "Outlet Threads",
+      "value": "Standard Indian right-hand (inert/O2) and left-hand (flammable)"
+    }
+  ],
+  "applications": [
+    "Cylinder valve replacement during hydrostatic re-testing",
+    "CO2 welding, beverage, and event cylinders",
+    "Industrial and medical gas cylinder maintenance in Nagpur"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/cylinder-cap.svg",
+      "alt": "IS:3224 brass wheel-operated gas cylinder valves in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Wheel-Operated Cylinder Valves Nagpur | Sunrise Gases",
+    "description": "IS:3224 BIS-certified forged brass wheel-operated gas cylinder valves in Nagpur for CO2, oxygen, nitrogen and argon cylinders. Call +91-7743916090."
+  },
+  "about": [
+    "Wheel-operated cylinder valves let operators open and close gas cylinders smoothly by hand without hunting for a spindle key. Sunrise Gases supplies genuine IS:3224 brass valves for industrial, CO2, and specialty cylinders in Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "Can I replace a leaking cylinder valve myself?",
+      "answer": "Never remove a valve from a pressurized cylinder. Bring the empty cylinder to a certified filling station or call Sunrise Gases for safe inspection."
+    }
+  ]
+}

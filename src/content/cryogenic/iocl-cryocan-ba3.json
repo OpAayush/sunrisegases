@@ -1,0 +1,41 @@
+{
+  "slug": "iocl-cryocan-ba3",
+  "name": "IOCL Cryocan (BA-3 / BA-11 / BA-35)",
+  "itemId": "SG-CRYO-IOCL-BA3",
+  "sublimationOrBoilOff": "Ultra-low liquid nitrogen evaporation loss via multi-layer super-insulation vacuum jacket",
+  "storageAndHandling": "Store upright in a well-ventilated area; keep neck plug seated loosely to allow pressure venting; never seal airtight.",
+  "applications": [
+    "Dairy and veterinary artificial insemination (AI) semen straw storage",
+    "IVF clinics and fertility centres in Nagpur",
+    "Dermatology clinics for liquid nitrogen cryotherapy",
+    "Portable LN2 field transport across Nagpur and Vidarbha"
+  ],
+  "forms": [
+    "BA-3 (3L)",
+    "BA-11 (11L)",
+    "BA-20 (20L)",
+    "BA-35 (35L)",
+    "TA-55 (55L)"
+  ],
+  "grade": "IBP / IOCL Vacuum-Insulated Aluminium Cryocan",
+  "images": [
+    {
+      "src": "../../assets/products/cryocan.svg",
+      "alt": "IOCL Cryocan BA-3 liquid nitrogen container in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "IOCL Cryocan (BA-3, BA-11, BA-35) Nagpur | Sunrise Gases",
+    "description": "Genuine IOCL Cryocan liquid nitrogen containers (BA-3, BA-11, BA-20, BA-35, TA-55) in Nagpur with LN2 refilling for dairy AI and clinics. Call +91-7743916090."
+  },
+  "about": [
+    "IOCL Cryocans are the trusted Indian standard for long-hold liquid nitrogen storage in veterinary AI centres, dairy farms, dermatology clinics, and research labs.",
+    "Sunrise Gases supplies genuine IOCL cryocans in Nagpur along with canisters, lockable lids, dipsticks, and 24x7 liquid nitrogen refilling from our own cryocan fleet."
+  ],
+  "faq": [
+    {
+      "question": "Do you refill IOCL cryocans with liquid nitrogen in Nagpur?",
+      "answer": "Yes. Bring your BA-3, BA-11, BA-20, BA-35, or TA-55 cryocan to our Nagpur facility or schedule a refill delivery."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "nitrous-oxide",
+  "name": "Medical Nitrous Oxide (N2O)",
+  "itemId": "SG-MED-N2O",
+  "category": "Medical Gases",
+  "summary": "IP-grade medical nitrous oxide (N2O) cylinders in Nagpur for hospital operation theatres, surgical anaesthesia, and dental clinics.",
+  "specs": [
+    {
+      "label": "Formula",
+      "value": "N2O (Medical IP Grade)"
+    },
+    {
+      "label": "Cylinder Types",
+      "value": "Pin-Index A-Type, B-Type, and Bullnose D-Type"
+    },
+    {
+      "label": "Color Code",
+      "value": "Blue medical cylinder with CCOE stamping"
+    },
+    {
+      "label": "Documentation",
+      "value": "MSDS and batch test certificate on request"
+    }
+  ],
+  "applications": [
+    "Surgical anaesthesia in hospital operation theatres",
+    "Dental analgesia and sedation",
+    "Obstetric pain management",
+    "Medical gas manifold supply in Nagpur hospitals"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/cylinder-generic.svg",
+      "alt": "Medical nitrous oxide N2O gas cylinder in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Medical Nitrous Oxide (N2O) Gas Nagpur | Sunrise Gases",
+    "description": "IP-grade medical nitrous oxide (N2O) gas cylinders in Nagpur for hospital OTs, anaesthesia machines and dental clinics. 24x7 supply. Call +91-7743916090."
+  },
+  "about": [
+    "Medical Nitrous Oxide (N2O) is an essential anaesthetic and analgesic gas used in hospital operation theatres and dental practices. Sunrise Gases supplies IP-grade N2O in pin-index and manifold cylinders.",
+    "We serve hospitals and surgical centres across Dhantoli, Ramdaspeth, Sadar, Civil Lines, and nearby Vidarbha towns with scheduled and emergency deliveries."
+  ],
+  "faq": [
+    {
+      "question": "In which cylinder sizes do you supply medical nitrous oxide?",
+      "answer": "We supply N2O in pin-index A-Type and B-Type cylinders for anaesthesia trolleys as well as larger D-Type cylinders for central medical gas manifolds."
+    }
+  ]
+}

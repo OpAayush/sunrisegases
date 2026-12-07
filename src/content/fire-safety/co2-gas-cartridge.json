@@ -1,0 +1,38 @@
+{
+  "slug": "co2-gas-cartridge",
+  "name": "CO2 Gas Cartridge for Fire Extinguishers",
+  "itemId": "SG-FIRE-CARTRIDGE",
+  "agentType": "ISI-Marked High-Pressure CO2 Expellant Cartridge (IS:4947)",
+  "fireClassRating": [
+    "Compatible with Water CO2",
+    "Foam",
+    "DCP Extinguishers"
+  ],
+  "sizes": [
+    "60 gm",
+    "120 gm",
+    "200 gm",
+    "300 gm"
+  ],
+  "dischargeTime": "Instant expellant pressurization upon plunger strike",
+  "refillInterval": "Weigh annually; replace if weight loss exceeds 10% or after use",
+  "images": [
+    {
+      "src": "../../assets/products/extinguisher-co2.svg",
+      "alt": "IS:4947 CO2 gas expellant cartridge for fire extinguishers in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "CO2 Gas Cartridge (IS:4947) in Nagpur | Sunrise Gases",
+    "description": "ISI-marked IS:4947 CO2 gas cartridges (60g, 120g, 200g, 300g) in Nagpur for Water CO2, Foam and DCP fire extinguisher refilling. Call +91-7743916090."
+  },
+  "about": [
+    "Cartridge-type Water CO2, Mechanical Foam, and DCP fire extinguishers depend on a full, leak-free IS:4947 CO2 gas cartridge to expel the extinguishing agent. Sunrise Gases supplies genuine 60 gm, 120 gm, 200 gm, and 300 gm cartridges for fire safety contractors and factory refilling in Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "Do you also refill the fire extinguisher body along with replacing the CO2 cartridge?",
+      "answer": "Yes. We provide complete fire extinguisher refilling, hydro-testing, and spare parts in Nagpur."
+    }
+  ]
+}

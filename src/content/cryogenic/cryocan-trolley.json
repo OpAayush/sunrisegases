@@ -1,0 +1,36 @@
+{
+  "slug": "cryocan-trolley",
+  "name": "Cryocan & Dewar Roller Base Trolley",
+  "itemId": "SG-CRYO-TROLLEY",
+  "sublimationOrBoilOff": "Protects vacuum jacket from floor impact damage that causes rapid boil-off",
+  "storageAndHandling": "Roll smoothly on level floors; lock castors before dispensing liquid nitrogen.",
+  "applications": [
+    "Moving heavy 35L and 55L liquid nitrogen containers safely",
+    "IVF centres, hospitals, and laboratories in Nagpur",
+    "Dairy AI stations and industrial workshops"
+  ],
+  "forms": [
+    "35L Base Trolley",
+    "50L/55L Base Trolley"
+  ],
+  "grade": "Heavy-Duty Powder-Coated / SS Roller Base",
+  "images": [
+    {
+      "src": "../../assets/products/trolley.svg",
+      "alt": "Cryocan and dewar roller trolley in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Cryocan & Dewar Trolley in Nagpur | Sunrise Gases",
+    "description": "Heavy-duty roller base trolleys for 35L and 55L liquid nitrogen cryocans and dewars in Nagpur. Protect vacuum jackets. Call +91-7743916090."
+  },
+  "about": [
+    "Dragging an aluminium liquid nitrogen dewar across concrete damages the base seam and breaks the vacuum insulation. A fitted 5-castor cryocan trolley makes moving 35L and 55L tanks effortless and protects your investment."
+  ],
+  "faq": [
+    {
+      "question": "Do your cryocan trolleys have locking wheels?",
+      "answer": "Yes, swivel castors with brakes keep the tank steady while dispensing."
+    }
+  ]
+}

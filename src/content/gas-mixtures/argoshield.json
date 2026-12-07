@@ -1,0 +1,74 @@
+{
+  "slug": "argoshield",
+  "name": "Argoshield Gas",
+  "itemId": "SG-MIX-ARGOSHIELD",
+  "components": [
+    {
+      "gas": "Argon (Ar)",
+      "ratio": "75% - 92%"
+    },
+    {
+      "gas": "Carbon Dioxide (CO2)",
+      "ratio": "8% - 25%"
+    },
+    {
+      "gas": "Oxygen (O2, optional)",
+      "ratio": "0% - 2%"
+    }
+  ],
+  "blendRationale": "Argoshield combines argon with controlled levels of carbon dioxide (and optional oxygen) to stabilize the MIG/MAG welding arc, improve bead penetration, and cut weld spatter on carbon steel and stainless steel.",
+  "applications": [
+    "MIG and MAG welding of mild steel and structural steel",
+    "Automotive chassis and heavy equipment fabrication",
+    "Sheet metal welding in Nagpur MIDC and Butibori workshops",
+    "Pipeline, boiler, and railway fabrication"
+  ],
+  "packaging": [
+    {
+      "type": "High-Pressure Steel Cylinder",
+      "sizes": [
+        "10L",
+        "47L (7 Cu.M.)"
+      ]
+    },
+    {
+      "type": "Manifold Cylinder Pack",
+      "sizes": [
+        "12-cylinder and 16-cylinder banks"
+      ]
+    }
+  ],
+  "safety": {
+    "sdsUrl": "/documents/sds/argoshield.pdf",
+    "hazardClass": "Compressed Gas, Asphyxiant"
+  },
+  "images": [
+    {
+      "src": "../../assets/products/argon-shield.webp",
+      "alt": "Argoshield MIG MAG welding shielding gas cylinder supplied by Sunrise Gases Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Argoshield Welding Gas in Nagpur | Sunrise Gases",
+    "description": "Argoshield (Argon + CO2) MIG/MAG shielding gas cylinders in Nagpur, Hingna MIDC and Butibori. Low spatter, CCOE approved cylinders. Call +91-7743916090."
+  },
+  "about": [
+    "Argoshield is a pre-blended Argon and CO2 shielding gas designed for MIG and MAG welding. Compared to pure CO2, Argoshield produces a smoother arc, cleaner weld beads, lower spatter, and faster travel speeds across light sheet metal and heavy structural sections.",
+    "Sunrise Gases supplies BIS-certified, CCOE-approved Argoshield cylinders from our MIDC Hingna Road godown to fabrication shops across Hingna, Butibori, Kalmeshwar, Kamptee, and within 200 km of Nagpur. MSDS and test certificates are available on request."
+  ],
+  "faq": [
+    {
+      "question": "What is the standard Argoshield blend ratio?",
+      "answer": "Common MIG/MAG blends are 80% Argon + 20% CO2 or 82% Argon + 18% CO2 for mild steel, and 92% Argon + 8% CO2 for thinner sheet metal. Tell us your material thickness and wire type for the right blend."
+    },
+    {
+      "question": "Do you deliver Argoshield cylinders to Hingna MIDC and Butibori?",
+      "answer": "Yes. We deliver Argoshield cylinders across Hingna MIDC, Butibori, Kalmeshwar, Wadi, and all of Nagpur 24 hours a day, 7 days a week."
+    },
+    {
+      "question": "Can I refill or exchange my Argoshield cylinder in Nagpur?",
+      "answer": "Yes. We offer both cylinder refilling and quick empty-for-full exchange for fabrication units in Nagpur."
+    }
+  ],
+  "hindi": "नागपुर में आर्गोशील्ड (Argon + CO2) MIG/MAG वेल्डिंग शील्डिंग गैस सिलेंडर। कम स्पैटर और साफ वेल्डिंग के लिए हिंगणा MIDC, बुटीबोरी और नागपुर में 24 घंटे डिलीवरी। कॉल करें +91-7743916090।"
+}

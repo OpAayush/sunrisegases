@@ -1,0 +1,51 @@
+{
+  "slug": "empty-medical-oxygen-cylinder",
+  "name": "Empty Medical Oxygen Cylinder",
+  "itemId": "SG-MED-EMPTY-O2",
+  "category": "Medical Cylinders",
+  "summary": "New BIS-certified, CCOE-approved empty seamless steel and aluminium medical oxygen cylinders with bullnose or pin-index valves in Nagpur.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Seamless Manganese Steel or Lightweight Aluminium"
+    },
+    {
+      "label": "Water Capacity",
+      "value": "5L, 10L (B-Type), 46.7L (D-Type)"
+    },
+    {
+      "label": "Valve Options",
+      "value": "Bullnose (IS:3224) or Pin-Index Valve"
+    },
+    {
+      "label": "Certification",
+      "value": "BIS IS:7285 and CCOE / PESO Approved"
+    }
+  ],
+  "applications": [
+    "Hospital cylinder bank expansion",
+    "Home care backup cylinder ownership",
+    "Ambulance fleet outfitting in Nagpur",
+    "Clinics and diagnostic centres"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/oxygen-cylinder.webp",
+      "alt": "Empty BIS certified medical oxygen cylinder in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Empty Medical Oxygen Cylinder Nagpur | Sunrise Gases",
+    "description": "Buy new BIS-certified, CCOE-approved empty medical oxygen cylinders (10L B-type, 47L D-type) in Nagpur with valve and test certificate. Call +91-7743916090."
+  },
+  "about": [
+    "If your hospital, clinic, or family wants to own a dedicated medical oxygen cylinder, Sunrise Gases supplies brand-new empty seamless steel and aluminium cylinders with valid CCOE and BIS test certificates.",
+    "All empty cylinders come fitted with approved valves, neck rings, and protective caps, ready for immediate first fill at our Nagpur facility."
+  ],
+  "faq": [
+    {
+      "question": "Do empty cylinders come with a test certificate?",
+      "answer": "Yes. Every new empty medical oxygen cylinder is supplied with BIS and CCOE (PESO) compliance documentation."
+    }
+  ]
+}

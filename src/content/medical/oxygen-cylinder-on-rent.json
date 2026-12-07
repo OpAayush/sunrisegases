@@ -1,0 +1,56 @@
+{
+  "slug": "oxygen-cylinder-on-rent",
+  "name": "Oxygen Cylinder on Rent",
+  "itemId": "SG-MED-O2RENT",
+  "category": "Medical Rental",
+  "summary": "Medical oxygen cylinders on rent in Nagpur (10L B-Type and 47L Jumbo D-Type) with regulator, humidifier bottle, nasal cannula, and 24x7 refill support.",
+  "specs": [
+    {
+      "label": "Rental Sizes",
+      "value": "10L (B-Type) and 46.7L (Jumbo D-Type)"
+    },
+    {
+      "label": "Included Kit Options",
+      "value": "Flowmeter regulator, humidifier bottle, mask or cannula, trolley"
+    },
+    {
+      "label": "Refill Support",
+      "value": "Quick empty-for-full exchange across Nagpur"
+    },
+    {
+      "label": "Service Hours",
+      "value": "Open 24 hours, 7 days a week"
+    }
+  ],
+  "applications": [
+    "Post-hospital recovery and home oxygen therapy in Nagpur",
+    "Short-term patient respiratory support",
+    "Backup oxygen during power outages for concentrator users",
+    "Temporary medical camps and events"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/oxygen-cylinder-blue.webp",
+      "alt": "Medical oxygen cylinder on rent for home care in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Oxygen Cylinder on Rent in Nagpur 24x7 | Sunrise Gases",
+    "description": "Rent medical oxygen cylinders in Nagpur (10L B-type and 47L Jumbo) for home patient care with flowmeter, mask and doorstep delivery. Call +91-7743916090."
+  },
+  "about": [
+    "Renting a medical oxygen cylinder is the quickest, most affordable option for home recovery or backup oxygen in Nagpur. We deliver clean, pressure-tested cylinders directly to your home in Sadar, Dharampeth, Civil Lines, Dhantoli, Sitabuldi, Hingna, and nearby areas.",
+    "Our team can also supply the complete bedside kit including an oxygen flowmeter with humidifier bottle, spanner, mask or nasal cannula, and cylinder trolley."
+  ],
+  "faq": [
+    {
+      "question": "How fast can I get an oxygen cylinder on rent in Nagpur?",
+      "answer": "Call +91-7743916090 anytime. We dispatch from our Nagpur godown 24x7 and confirm exact delivery time on the call."
+    },
+    {
+      "question": "Do you also provide the flowmeter and mask with rented cylinders?",
+      "answer": "Yes. Flowmeters, humidifier bottles, masks, cannulas, and trolleys are available along with the rented cylinder."
+    }
+  ],
+  "hindi": "नागपुर में होम केयर के लिए मेडिकल ऑक्सीजन सिलेंडर किराए पर (10L B-Type और 47L Jumbo) फ्लोमीटर और मास्क के साथ 24 घंटे उपलब्ध। कॉल करें +91-7743916090।"
+}

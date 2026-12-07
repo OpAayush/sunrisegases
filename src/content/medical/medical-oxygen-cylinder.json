@@ -1,0 +1,56 @@
+{
+  "slug": "medical-oxygen-cylinder",
+  "name": "Medical Oxygen Cylinder",
+  "itemId": "SG-MED-O2CYL",
+  "category": "Medical Gases",
+  "summary": "IP-grade medical oxygen cylinders (Type A, B, and Jumbo D) supplied 24x7 in Nagpur for hospitals, nursing homes, ambulances, and home patient care.",
+  "specs": [
+    {
+      "label": "Purity",
+      "value": "99.5% min (Medical IP Grade)"
+    },
+    {
+      "label": "Cylinder Sizes",
+      "value": "5L (A-Type), 10L (B-Type), 46.7L (Jumbo D-Type)"
+    },
+    {
+      "label": "Compliance",
+      "value": "BIS-certified, CCOE (PESO) approved seamless cylinders"
+    },
+    {
+      "label": "Availability",
+      "value": "24x7 refill, sale and emergency delivery in Nagpur"
+    }
+  ],
+  "applications": [
+    "Hospital ICUs, wards, and operation theatres in Nagpur",
+    "Emergency ambulance oxygen supply",
+    "Home care oxygen therapy for patients",
+    "Nursing homes and clinics across Vidarbha"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/oxygen-cylinder-blue.webp",
+      "alt": "Medical oxygen gas cylinder supplied in Nagpur by Sunrise Gases"
+    }
+  ],
+  "seo": {
+    "title": "Medical Oxygen Cylinder in Nagpur 24x7 | Sunrise Gases",
+    "description": "IP-grade medical oxygen cylinders (B-type 10L and Jumbo D-type 47L) in Nagpur for hospitals, clinics and home care. 24x7 refill and delivery. Call +91-7743916090."
+  },
+  "about": [
+    "Sunrise Gases supplies medical-grade oxygen cylinders across Nagpur for hospitals, clinics, ambulances, and home respiratory care. Every cylinder is hydrostatically tested, BIS-certified, and CCOE (PESO) approved.",
+    "We keep ready stock of 10L B-Type cylinders for home and ambulance use as well as 46.7L Jumbo D-Type cylinders for hospital manifolds. Call +91-7743916090 anytime for urgent refilling or delivery in Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "What medical oxygen cylinder sizes are available in Nagpur?",
+      "answer": "We supply 5L A-Type, 10L B-Type (portable/home care), and 46.7L Jumbo D-Type (hospital manifold) medical oxygen cylinders."
+    },
+    {
+      "question": "Do you deliver medical oxygen cylinders at night in Nagpur?",
+      "answer": "Yes. Our Nagpur order line (+91-7743916090) operates 24 hours a day, 7 days a week for hospital and home-care oxygen requirements."
+    }
+  ],
+  "hindi": "नागपुर में मेडिकल ऑक्सीजन सिलेंडर (B-Type 10L और Jumbo D-Type 47L) अस्पताल, क्लिनिक और होम केयर के लिए 24x7 उपलब्ध। कॉल करें +91-7743916090।"
+}

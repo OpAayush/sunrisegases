@@ -1,0 +1,50 @@
+{
+  "slug": "brass-high-pressure-regulator",
+  "name": "Brass High-Pressure Gas Regulator",
+  "itemId": "SG-EQ-BRASSREG",
+  "category": "Regulators",
+  "summary": "Heavy-duty forged brass high-pressure single and double-stage regulators in Nagpur for nitrogen purging, HVAC pressure testing, and industrial lines.",
+  "specs": [
+    {
+      "label": "Material",
+      "value": "Forged heavy-duty brass body"
+    },
+    {
+      "label": "Outlet Pressure",
+      "value": "High-pressure models up to 40 bar / 60 bar"
+    },
+    {
+      "label": "Gases",
+      "value": "Nitrogen, Oxygen, Argon, CO2, Hydrogen, Helium"
+    },
+    {
+      "label": "Gauges",
+      "value": "Dual inlet and outlet Bourdon pressure gauges"
+    }
+  ],
+  "applications": [
+    "HVAC and VRF copper pipeline nitrogen pressure testing (up to 40 bar)",
+    "Industrial pipeline purging and leak testing in Hingna MIDC",
+    "Hydraulic accumulator nitrogen charging",
+    "Heavy fabrication and industrial gas control"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/industrial-gas-regulators.webp",
+      "alt": "Forged brass high-pressure nitrogen gas regulator in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Brass High-Pressure Regulator Nagpur | Sunrise Gases",
+    "description": "Heavy-duty brass high-pressure gas regulators (up to 40-60 bar) in Nagpur for HVAC nitrogen pressure testing and industrial purging. Call +91-7743916090."
+  },
+  "about": [
+    "Standard welding regulators top out at 10 bar, which is not enough for VRF air-conditioning leak checks or hydraulic accumulator charging. Our high-pressure forged brass regulators safely regulate nitrogen up to 40 to 60 bar."
+  ],
+  "faq": [
+    {
+      "question": "Is this regulator suitable for 40 bar VRF AC nitrogen pressure testing?",
+      "answer": "Yes. Ask for our 40 bar / 60 bar high-pressure nitrogen regulator when calling."
+    }
+  ]
+}

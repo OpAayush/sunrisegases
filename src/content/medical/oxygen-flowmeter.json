@@ -1,0 +1,51 @@
+{
+  "slug": "oxygen-flowmeter",
+  "name": "Oxygen Flowmeter & Humidifier",
+  "itemId": "SG-MED-FLOWMETER",
+  "category": "Medical Accessories",
+  "summary": "Medical oxygen flowmeters with pressure gauge, humidifier bottle, and BPC control knob for cylinders and hospital wall outlets in Nagpur.",
+  "specs": [
+    {
+      "label": "Flow Range",
+      "value": "0 to 15 LPM calibrated glass or polycarbonate tube"
+    },
+    {
+      "label": "Variants",
+      "value": "Cylinder BPC flowmeter and Central Pipeline Ward Vacuum / Wall flowmeter"
+    },
+    {
+      "label": "Humidifier",
+      "value": "Autoclavable polycarbonate bottle included"
+    },
+    {
+      "label": "Connection",
+      "value": "Bullnose / Side-stem for Indian medical oxygen cylinders"
+    }
+  ],
+  "applications": [
+    "Home care oxygen cylinder regulation",
+    "Hospital ward bed-head oxygen panels",
+    "Ambulance oxygen dispensing",
+    "Nursing homes and ICUs across Nagpur"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/regulator.svg",
+      "alt": "Medical oxygen flowmeter with humidifier bottle in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Oxygen Flowmeter & Humidifier Nagpur | Sunrise Gases",
+    "description": "Medical oxygen BPC flowmeters with humidifier bottles and pressure gauges in Nagpur for cylinders and hospital pipelines. Ready stock. Call +91-7743916090."
+  },
+  "about": [
+    "A reliable oxygen flowmeter ensures patients receive the exact prescribed flow rate in litres per minute (LPM) while humidifying dry cylinder gas for comfort.",
+    "Sunrise Gases stocks heavy-duty brass BPC flowmeters, pressure gauges, spanners, nasal cannulas, and non-rebreather masks for immediate pickup or delivery in Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "Does the flowmeter fit standard 10L and 47L oxygen cylinders?",
+      "answer": "Yes. Our BPC flowmeters fit standard Indian bullnose medical oxygen cylinder valves."
+    }
+  ]
+}

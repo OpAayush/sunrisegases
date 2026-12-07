@@ -1,0 +1,40 @@
+{
+  "slug": "liquid-nitrogen-tank",
+  "name": "Liquid Nitrogen Storage Tank (Dewar)",
+  "itemId": "SG-CRYO-LN2TANK",
+  "sublimationOrBoilOff": "Low daily evaporation rate engineered for multi-week static holding of LN2 at -196 C",
+  "storageAndHandling": "Keep upright on a level surface or cryocan trolley; use cryogenic gloves and face shield during transfer.",
+  "applications": [
+    "Bulk LN2 storage for food freezing and molecular gastronomy",
+    "Industrial shrink-fitting of bearings and metal shafts in MIDC workshops",
+    "Hospital and laboratory central LN2 reserves",
+    "Large dairy and livestock breeding centres"
+  ],
+  "forms": [
+    "20L",
+    "35L",
+    "50L",
+    "55L",
+    "Pressurized PLC / Dura cylinders"
+  ],
+  "grade": "Heavy-Duty Cryogenic Dewar / Storage Vessel",
+  "images": [
+    {
+      "src": "../../assets/products/dewar.svg",
+      "alt": "Liquid nitrogen cryogenic storage tank and dewar in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Liquid Nitrogen Storage Tank Nagpur | Sunrise Gases",
+    "description": "Liquid nitrogen storage tanks and dewars (20L to 55L and PLC vessels) in Nagpur for labs, factories, shrink-fitting and clinics. Call +91-7743916090."
+  },
+  "about": [
+    "For labs and engineering plants that use liquid nitrogen regularly, a dedicated 35L to 55L storage tank cuts refill trips and boil-off losses. Sunrise Gases supplies new LN2 tanks and refills them reliably across Nagpur."
+  ],
+  "faq": [
+    {
+      "question": "Do you provide liquid nitrogen tanks on rent for short projects?",
+      "answer": "Yes. We maintain our own fleet of cryocans and tanks for customers in Nagpur. Call +91-7743916090 for availability."
+    }
+  ]
+}

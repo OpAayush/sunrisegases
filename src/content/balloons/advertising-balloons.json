@@ -11,7 +11,7 @@
   ],
   "customization": [
     "Customized digital printing as per artwork",
-    "Multiple shapes — Oval, Round, Cube, Heart, Custom",
+    "Multiple shapes, Oval, Round, Cube, Heart, Custom",
     "Pantone-matched colors",
     "High thickness material"
   ],
@@ -54,12 +54,12 @@
     }
   ],
   "seo": {
-    "title": "Custom Advertising Balloons in Nagpur | Sunrise Gases",
-    "description": "Custom sky and advertising balloons for events and promotions. Helium-filled, multiple shapes and sizes, full-color printing. Supplied from Nagpur."
+    "title": "Sky Advertising Balloons in Nagpur | Sunrise Gases",
+    "description": "Custom printed sky advertising balloons with helium or hydrogen filling in Nagpur for store launches, real estate projects and expos. Call +91-7743916090."
   },
   "about": [
     "Advertising balloons are large printed balloons filled with helium so they float above an event, shop opening or inauguration, or filled with air for arches and displays. Helium-filled balloons attract attention from a distance and can carry your logo and message.",
-    "Helium requirement depends on balloon size — check the key facts above and order helium with the balloon. Avoid flying balloons in strong wind and keep them clear of power lines."
+    "Helium requirement depends on balloon size, check the key facts above and order helium with the balloon. Avoid flying balloons in strong wind and keep them clear of power lines."
   ],
   "faq": [
     {
@@ -70,5 +70,6 @@
       "question": "How much helium does an advertising balloon need?",
       "answer": "It depends on the balloon size. The helium requirement for each size is listed in the key facts on this page."
     }
-  ]
+  ],
+  "itemId": "SG-BAL-ADV"
 }

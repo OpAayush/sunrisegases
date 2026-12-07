@@ -1,0 +1,50 @@
+{
+  "slug": "medical-gas-mixtures",
+  "name": "Medical Gas Mixtures",
+  "itemId": "SG-MED-MIXTURES",
+  "category": "Medical Gases",
+  "summary": "Custom and standard medical gas mixtures including Carbogen (CO2 + O2), Entonox, Heliox, and lung diffusion blends for Nagpur hospitals and diagnostics.",
+  "specs": [
+    {
+      "label": "Common Blends",
+      "value": "Carbogen (5% CO2 + 95% O2), Heliox, Pulmonary Function blends"
+    },
+    {
+      "label": "Preparation",
+      "value": "Gravimetric blending with purity verification"
+    },
+    {
+      "label": "Packaging",
+      "value": "High-pressure seamless medical cylinders"
+    },
+    {
+      "label": "Documentation",
+      "value": "Certificate of Analysis (COA) and MSDS on request"
+    }
+  ],
+  "applications": [
+    "Pulmonary function testing (PFT) and lung diffusion labs",
+    "Blood gas analyzer calibration in pathology labs",
+    "Ophthalmology and respiratory therapy (Carbogen)",
+    "Clinical research and specialty hospital units"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/calibration-gas-mixtures.webp",
+      "alt": "Medical gas mixtures cylinders supplied in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "Medical Gas Mixtures Supplier Nagpur | Sunrise Gases",
+    "description": "Specialty medical gas mixtures (Carbogen, Heliox, PFT and blood gas blends) in Nagpur for hospitals and diagnostic labs. COA available. Call +91-7743916090."
+  },
+  "about": [
+    "Diagnostic labs, pulmonology clinics, and specialty hospitals rely on accurate medical gas mixtures for patient therapy and analyzer calibration. Sunrise Gases supplies certified medical gas blends in Nagpur with traceable batch documentation."
+  ],
+  "faq": [
+    {
+      "question": "Can you supply custom medical calibration mixtures for blood gas analyzers?",
+      "answer": "Yes. Share your analyzer model or required component percentages and we will supply the matching certified mixture."
+    }
+  ]
+}

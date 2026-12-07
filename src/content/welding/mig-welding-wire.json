@@ -1,0 +1,51 @@
+{
+  "slug": "mig-welding-wire",
+  "name": "MIG Welding Wire (CO2 Wire)",
+  "itemId": "SG-WELD-MIGWIRE",
+  "category": "Welding Consumables",
+  "summary": "Copper-coated ER70S-6 solid MIG/MAG welding wire spools (0.8mm and 1.2mm, 15 kg) in Nagpur for CO2 and Argoshield welding.",
+  "specs": [
+    {
+      "label": "Grade",
+      "value": "AWS A5.18 ER70S-6 Copper-Coated Solid Wire"
+    },
+    {
+      "label": "Wire Diameters",
+      "value": "0.8 mm, 1.0 mm, 1.2 mm"
+    },
+    {
+      "label": "Spool Weight",
+      "value": "15 kg precision layer-wound spools"
+    },
+    {
+      "label": "Shielding Gas",
+      "value": "Pure CO2 or Argoshield (Argon + CO2)"
+    }
+  ],
+  "applications": [
+    "Automotive component and trailer manufacturing",
+    "Sheet metal cabinets and enclosures",
+    "High-speed structural steel MIG welding",
+    "Fabrication units in Hingna MIDC, Butibori, and Kalmeshwar"
+  ],
+  "images": [
+    {
+      "src": "../../assets/products/argon-shield.webp",
+      "alt": "ER70S-6 MIG welding wire spool supplied in Nagpur"
+    }
+  ],
+  "seo": {
+    "title": "MIG Welding Wire (ER70S-6) in Nagpur | Sunrise Gases",
+    "description": "Copper-coated ER70S-6 MIG welding wire spools (0.8mm, 1.2mm, 15 kg) in Nagpur for CO2 and Argoshield fabrication shops. Call +91-7743916090."
+  },
+  "about": [
+    "Precision layer-wound ER70S-6 MIG welding wire feeds smoothly without bird-nesting, giving clean welds with minimal spatter when paired with our CO2 or Argoshield cylinders.",
+    "We keep ready stock of 0.8 mm and 1.2 mm 15 kg spools for Nagpur fabrication and automotive units."
+  ],
+  "faq": [
+    {
+      "question": "Which shielding gas works best with ER70S-6 MIG wire?",
+      "answer": "Both pure CO2 and Argoshield (80% Argon + 20% CO2) work well. Argoshield reduces spatter and gives cleaner beads."
+    }
+  ]
+}
