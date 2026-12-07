@@ -34,6 +34,5 @@ export function toMarkdown(collection: string, d: any): string {
     '- Delivery: Own fleet across Nagpur (Sadar, MIDC Hingna, Butibori, Kalmeshwar, Kamptee) and nearby districts within 200 km',
     '',
   );
-  return L.join('
-');
+  return L.join('\n');
 }

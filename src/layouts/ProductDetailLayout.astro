@@ -43,6 +43,9 @@ const ogImageAlt = firstRasterImg?.alt ?? `${hero.name} supplied by Sunrise Gase
 const firstRasterImg = images?.find((img) => img.src.format !== 'svg');
 const ogImage = firstRasterImg?.src.src;
 const ogImageAlt = firstRasterImg?.alt ?? `${hero.name} supplied by Sunrise Gases in Nagpur`;
+const firstRasterImg = images?.find((img) => img.src.format !== 'svg');
+const ogImage = firstRasterImg?.src.src;
+const ogImageAlt = firstRasterImg?.alt ?? `${hero.name} supplied by Sunrise Gases in Nagpur`;
 ---
 
 <BaseLayout mdHref={mdHref} crumbName={hero.name} title={title} description={description} schemas={schemas} ogImage={ogImage} ogImageAlt={ogImageAlt}>
