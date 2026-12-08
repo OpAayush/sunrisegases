@@ -9,10 +9,7 @@ export default defineConfig({
   site: 'https://sunrisegases.com',
   trailingSlash: 'always',
   compressHTML: true,
-  prefetch: {
-    prefetchAll: false,
-    defaultStrategy: 'hover',
-  },
+  prefetch: false,
   build: {
     inlineStylesheets: 'always',
   },

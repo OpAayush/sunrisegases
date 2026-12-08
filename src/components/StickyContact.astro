@@ -13,8 +13,8 @@ const mail = mailtoLink('Enquiry from website', `Hello Sunrise Gases,\n\nPage: $
 <style is:global>
   .sticky-contact { display: none; }
   @media (max-width: 768px) {
-    .sticky-contact { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; gap: 0.5rem; padding: 0.5rem 0.75rem calc(0.5rem + env(safe-area-inset-bottom)); background: var(--color-bg); box-shadow: 0 -2px 8px rgba(0,0,0,0.12); }
-    body { padding-bottom: 64px; }
+    .sticky-contact { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; gap: 0.5rem; padding: 0.5rem 0.75rem calc(0.5rem + env(safe-area-inset-bottom)); background: rgba(255, 248, 241, 0.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top: 1px solid var(--color-border); }
+    body { padding-bottom: 68px; }
     .sc { flex: 1; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: var(--radius-buttons); font-weight: 600; font-size: var(--text-small); color: #fff; }
     .sc--call { background: var(--color-accent-deep); }
     .sc--wa { background: #0b7a43; }

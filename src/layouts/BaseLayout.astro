@@ -156,6 +156,11 @@ const siteName = 'Sunrise Gases';
   html {
     -webkit-tap-highlight-color: transparent;
     touch-action: manipulation;
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+  }
+  h1, h2 {
+    text-wrap: balance;
   }
 
   * {
@@ -205,8 +210,9 @@ const siteName = 'Sunrise Gases';
     aspect-ratio: 1;
     object-fit: contain;
     background: var(--color-card);
+    border: 1px solid var(--color-border);
     box-shadow: var(--shadow-sm);
-    padding: 0.5rem;
+    padding: 0.75rem;
   }
   .product-card-img {
     width: 48px;
@@ -253,4 +259,6 @@ const siteName = 'Sunrise Gases';
   .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; }
   .crumbs li + li::before { content: "/"; margin-right: 0.4rem; color: var(--color-driftwood); }
   .crumbs a { color: var(--color-accent-text); }
+  .crumbs a:hover { text-decoration: underline; }
+  @media (max-width: 600px) { .crumbs { padding: 0.75rem 1rem 0; } }
 </style>

@@ -31,13 +31,18 @@ const faqSchema = part === 'bottom' && showFaq && data.faq?.length
     {showFaq && data.faq?.length > 0 && (
       <section class="dx-section">
         <h2 class="dx-h2">Frequently asked questions</h2>
-        {data.faq.map((f: any) => (
-          <div class="dx-faq"><h3 class="dx-q">{f.question}</h3><p class="dx-p">{f.answer}</p></div>
-        ))}
+        <div class="dx-faq-list">
+          {data.faq.map((f: any, idx: number) => (
+            <details class="dx-faq" open={idx === 0}>
+              <summary class="dx-q">{f.question}</summary>
+              <p class="dx-p dx-a">{f.answer}</p>
+            </details>
+          ))}
+        </div>
       </section>
     )}
     {data.hindi && (
-      <section class="dx-section" lang="hi">
+      <section class="dx-section dx-hindi" lang="hi">
         <h2 class="dx-h2">हिंदी में जानकारी</h2>
         <p class="dx-p">{data.hindi}</p>
       </section>
@@ -58,8 +63,17 @@ const faqSchema = part === 'bottom' && showFaq && data.faq?.length
   .dx-local { font-size: var(--text-small); color: var(--color-text-secondary); margin: -0.75rem 0 1.5rem; }
   .dx-h2 { font-family: var(--font-display); font-weight: 700; font-size: var(--text-h2); margin-bottom: 0.75rem; }
   .dx-p { max-width: 70ch; margin-bottom: 0.75rem; color: var(--color-text); }
-  .dx-faq { margin-bottom: 1rem; }
-  .dx-q { font-size: var(--text-h3); font-weight: 600; margin-bottom: 0.25rem; }
+  .dx-faq-list { display: flex; flex-direction: column; gap: 0.625rem; max-width: 760px; }
+  .dx-faq { background: var(--color-card); border: 1px solid var(--color-border); border-radius: 12px; padding: 0.875rem 1.125rem; transition: border-color var(--transition-fast); }
+  .dx-faq[open] { border-color: rgba(179, 63, 0, 0.35); }
+  .dx-q { font-size: 1rem; font-weight: 600; color: var(--color-text); cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .dx-q::-webkit-details-marker { display: none; }
+  .dx-q::after { content: "+"; font-weight: 500; font-size: 1.25rem; line-height: 1; color: var(--color-accent-text); flex-shrink: 0; }
+  .dx-faq[open] .dx-q::after { content: "-"; }
+  .dx-a { margin: 0.625rem 0 0; color: var(--color-text-secondary); font-size: 0.9375rem; }
+  .dx-hindi { background: var(--color-card); border: 1px solid var(--color-border); border-radius: var(--radius-cards); padding: 1.25rem 1.5rem; max-width: 760px; }
+  .dx-hindi .dx-p { margin-bottom: 0; }
   .dx-related { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .dx-related a { display: inline-block; padding: 0.5rem 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-tags); background: var(--color-card); font-size: var(--text-small); font-weight: 500; }
+  .dx-related a { display: inline-block; padding: 0.5rem 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-tags); background: var(--color-card); font-size: var(--text-small); font-weight: 500; transition: border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast); }
+  .dx-related a:hover { border-color: var(--color-accent-text); color: var(--color-accent-text); transform: translateY(-1px); }
 </style>

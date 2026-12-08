@@ -23,13 +23,17 @@ const Tag = variant === 'card' ? 'section' : 'div';
   </div>
 </Tag>
 <style>
-  .cta--card { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; background: var(--color-card); border: 1px solid var(--color-border); border-radius: var(--radius-cards); padding: 1.5rem; margin: 2rem 0; }
+  .cta--card { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; background: var(--color-card); border: 1px solid var(--color-border); border-radius: var(--radius-cards); padding: 1.5rem; margin: 2rem 0; box-shadow: var(--shadow-sm); }
   .cta--hero { margin-top: 1.25rem; }
   .cta-title { font-family: var(--font-display); font-weight: 700; font-size: var(--text-h2); line-height: 1.15; }
   .cta-sub { color: var(--color-text-secondary); font-size: var(--text-small); margin-top: 0.25rem; }
   .cta-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.6rem 1.25rem; border-radius: var(--radius-buttons); font-weight: 600; font-size: var(--text-small); color: #fff; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.6rem 1.25rem; border-radius: var(--radius-buttons); font-weight: 600; font-size: var(--text-small); color: #fff; transition: background var(--transition-fast), transform var(--transition-fast), border-color var(--transition-fast); }
+  .btn:hover { transform: translateY(-1px); }
   .btn--call { background: var(--color-accent-deep); }
+  .btn--call:hover { background: #963400; }
   .btn--wa { background: #0b7a43; }
+  .btn--wa:hover { background: #086336; }
   .btn--mail { background: transparent; color: var(--color-text); border: 1.5px solid var(--color-text); }
+  .btn--mail:hover { background: rgba(29, 30, 28, 0.06); }
 </style>
