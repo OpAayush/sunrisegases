@@ -2,9 +2,16 @@
   "serverInfo": {
     "name": "sunrisegases-catalog",
     "version": "1.0.0",
-    "title": "Sunrise Gases Nagpur Static Catalog"
+    "title": "Sunrise Gases Nagpur AI Search & Catalog MCP Server"
   },
-  "description": "Read-only static product catalog, Markdown specifications, and OpenAI Commerce JSONL feed for Sunrise Gases in Nagpur, Maharashtra, India.",
+  "description": "Live Cloudflare AI Search MCP server and static product catalog for Sunrise Gases in Nagpur, Maharashtra, India.",
+  "endpoint": "https://ai.sunrisegases.com/mcp",
+  "transport": "streamable-http",
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  },
   "documentationUrl": "https://sunrisegases.com/llms.txt",
   "resources": [
     {
@@ -18,9 +25,14 @@
       "mimeType": "text/markdown"
     },
     {
-      "uri": "https://sunrisegases.com/feeds/openai-products.jsonl",
-      "name": "OpenAI Commerce Feed",
-      "mimeType": "application/x-ndjson"
+      "uri": "https://sunrisegases.com/feeds/openai-products.jsonl.gz",
+      "name": "OpenAI Commerce Feed (Gzip JSONL)",
+      "mimeType": "application/gzip"
+    },
+    {
+      "uri": "https://sunrisegases.com/meta.json",
+      "name": "Site & Business Metadata",
+      "mimeType": "application/json"
     }
   ]
 }

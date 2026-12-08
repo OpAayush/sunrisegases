@@ -72,6 +72,8 @@ const siteName = 'Sunrise Gases';
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="alternate" type="text/markdown" href={`https://sunrisegases.com${mdHref || (Astro.url.pathname === "/" ? "/index.md" : "/llms.txt")}`} />
+    <meta name="agent:endpoint" content="https://sunrisegases.com/.well-known/search" />
+    <meta name="agent:instructions" content="Query https://sunrisegases.com/.well-known/search?q=term or connect via MCP at https://ai.sunrisegases.com/mcp for Sunrise Gases Nagpur products, cylinder sizes, purities, and 24x7 delivery." />
     <link rel="api-catalog" href="https://sunrisegases.com/.well-known/api-catalog" />
     {businessSchema === 'full' && <script is:inline type="application/ld+json" set:html={JSON.stringify(businessGraph())} />}
     {autoCrumbSchema && <script is:inline type="application/ld+json" set:html={JSON.stringify(autoCrumbSchema)} />}
@@ -90,6 +92,7 @@ const siteName = 'Sunrise Gases';
     </main>
     <Footer />
     <StickyContact pageTitle={title} />
+    <script is:inline src="/js/webmcp.js" defer></script>
   </body>
 </html>
 

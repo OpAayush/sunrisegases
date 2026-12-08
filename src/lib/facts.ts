@@ -85,10 +85,5 @@ export function buildFacts(c: string, d: any): [string, string][] {
   } else if (c === 'industries') {
     f.push(['Relevant products', d.relevantProducts?.map(titleize).join(', ')]);
   }
-  f.push(
-    ['Compliance', 'BIS-certified & CCOE (PESO) approved cylinders; MSDS & test certificates on request'],
-    ['Availability', 'Open 24 hours, 7 days a week'],
-    ['Delivery', 'Own fleet across Nagpur, MIDC Hingna, Butibori, Kalmeshwar, Kamptee and within 200 km'],
-  );
   return f.filter(([, v]) => v && v !== 'undefined') as [string, string][];
 }

@@ -1,0 +1,60 @@
+{
+  "name": "Sunrise Gases",
+  "legalName": "Sunrise Gases",
+  "url": "https://sunrisegases.com/",
+  "description": "ISO-certified industrial, medical, specialty, cryogenic, refrigerant, welding, gas equipment, and fire safety gas cylinder supplier in Nagpur, Maharashtra, India with 24x7 delivery across Vidarbha.",
+  "established": 1995,
+  "location": {
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "country": "IN",
+    "serviceArea": "Nagpur and up to 200 km across Vidarbha"
+  },
+  "contact": {
+    "primaryPhone": "+91-7743916090",
+    "whatsapp": "+91-9422416090",
+    "whatsappUrl": "https://wa.me/919422416090",
+    "email": "info@sunrisegases.com",
+    "hours": "24x7",
+    "contactPage": "https://sunrisegases.com/contact/"
+  },
+  "branches": [
+    {
+      "name": "Sadar Registered Office",
+      "address": "Meghraj Chawl, 212A, Gandhi Chowk, Sadar, Nagpur 440001",
+      "url": "https://sunrisegases.com/locations/sadar/"
+    },
+    {
+      "name": "MIDC Hingna Road Office & Godown",
+      "address": "Sharma Engineering Works, W52, MIDC, Hingna Road, Nagpur 440016",
+      "url": "https://sunrisegases.com/locations/hingna-midc/"
+    }
+  ],
+  "categories": [
+    "Industrial Gases",
+    "Medical Gases & Oxygen",
+    "Gas Mixtures",
+    "Specialty & Lab Gases",
+    "Cryogenic Gases & Containers",
+    "Refrigerants",
+    "Welding Supplies",
+    "Gas Equipment, Cylinders & Valves",
+    "Fire Safety & Extinguishers",
+    "Advertising Balloons",
+    "Biomass Fuel"
+  ],
+  "endpoints": {
+    "sitemap": "https://sunrisegases.com/sitemap.xml",
+    "llmsTxt": "https://sunrisegases.com/llms.txt",
+    "llmsFullTxt": "https://sunrisegases.com/llms-full.txt",
+    "search": "https://sunrisegases.com/.well-known/search",
+    "aiSearch": "https://ai.sunrisegases.com/search",
+    "mcp": "https://ai.sunrisegases.com/mcp",
+    "productFeedGzip": "https://sunrisegases.com/feeds/openai-products.jsonl.gz",
+    "productFeedCsv": "https://sunrisegases.com/feeds/openai-products.csv",
+    "apiCatalog": "https://sunrisegases.com/.well-known/api-catalog",
+    "agentCard": "https://sunrisegases.com/.well-known/agent-card.json",
+    "mcpServerCard": "https://sunrisegases.com/.well-known/mcp/server-card.json",
+    "openApi": "https://sunrisegases.com/openapi.json"
+  }
+}

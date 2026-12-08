@@ -1,12 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
 import ContactCTA from './ContactCTA.astro';
-import { LOCAL_PAGES } from '../data/local-pages';
-import { buildFacts, COLLECTION_LABELS } from '../lib/facts';
+import { COLLECTION_LABELS } from '../lib/facts';
 
 interface Props { part: 'top' | 'bottom'; data: any; collection: string; showFaq?: boolean }
 const { part, data, collection, showFaq = true } = Astro.props;
-const facts = part === 'top' ? buildFacts(collection, data) : [];
 let related: { href: string; name: string }[] = [];
 if (part === 'bottom') {
   const all = await getCollection(collection as any);
@@ -19,16 +17,7 @@ const faqSchema = part === 'bottom' && showFaq && data.faq?.length
 {part === 'top' && (
   <>
     {data.overview && <p class="dx-overview">{data.overview}</p>}
-    <p class="dx-local">Supplied in Nagpur &middot; delivery within roughly 200 km &middot; orders taken 24&times;7</p>
-    {facts.length > 0 && (
-      <section class="dx-section">
-        <h2 class="dx-h2">Key facts</h2>
-        <table class="dx-table">
-          <caption class="sr-only">Key facts for {data.name}</caption>
-          <tbody>{facts.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
-        </table>
-      </section>
-    )}
+    <p class="dx-local">Nagpur &amp; Vidarbha supply &middot; 24&times;7 dispatch</p>
     {data.about?.length > 0 && (
       <section class="dx-section">
         <h2 class="dx-h2">About {data.name}</h2>
@@ -54,10 +43,6 @@ const faqSchema = part === 'bottom' && showFaq && data.faq?.length
       </section>
     )}
     <ContactCTA product={data.name} />
-    <nav class="dx-section" aria-label="Services in Nagpur">
-      <h2 class="dx-h2">Services in Nagpur</h2>
-      <ul class="dx-related">{LOCAL_PAGES.map((l) => <li><a href={`/${l.slug}/`}>{l.crumb}</a></li>)}<li><a href="/service-area/">Delivery areas</a></li></ul>
-    </nav>
     {related.length > 0 && (
       <nav class="dx-section" aria-label="Related products">
         <h2 class="dx-h2">More {COLLECTION_LABELS[collection]?.toLowerCase()}</h2>
@@ -68,15 +53,11 @@ const faqSchema = part === 'bottom' && showFaq && data.faq?.length
   </>
 )}
 <style>
-  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .dx-overview { font-size: 1.125rem; line-height: 1.6; max-width: 70ch; margin: 0 0 1.5rem; }
   .dx-section { margin: 0 0 2rem; }
   .dx-local { font-size: var(--text-small); color: var(--color-text-secondary); margin: -0.75rem 0 1.5rem; }
   .dx-h2 { font-family: var(--font-display); font-weight: 700; font-size: var(--text-h2); margin-bottom: 0.75rem; }
   .dx-p { max-width: 70ch; margin-bottom: 0.75rem; color: var(--color-text); }
-  .dx-table { width: 100%; max-width: 760px; border-collapse: collapse; background: var(--color-card); border-radius: 12px; overflow: hidden; font-size: var(--text-small); }
-  .dx-table th, .dx-table td { text-align: left; vertical-align: top; padding: 0.6rem 0.9rem; border-bottom: 1px solid var(--color-border); }
-  .dx-table th { width: 34%; font-weight: 600; color: var(--color-text-secondary); }
   .dx-faq { margin-bottom: 1rem; }
   .dx-q { font-size: var(--text-h3); font-weight: 600; margin-bottom: 0.25rem; }
   .dx-related { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; }
