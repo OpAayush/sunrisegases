@@ -31,7 +31,12 @@
     "sdsUrl": "/documents/sds/zero-air.pdf",
     "hazardClass": "Non-flammable gas"
   },
-  "images": [],
+  "images": [
+    {
+      "src": "../../assets/products/calibration-gas-mixtures.webp",
+      "alt": "Ultra-pure zero air calibration gas cylinders, Sunrise Gases Nagpur"
+    }
+  ],
   "seo": {
     "title": "Zero Air Cylinder Supplier in Nagpur | Sunrise Gases",
     "description": "Hydrocarbon-free zero air cylinders in Nagpur for gas chromatography (GC-FID), emissions analyzers and testing laboratories. COA on request. Call +91-7743916090."

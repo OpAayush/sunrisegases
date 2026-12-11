@@ -46,7 +46,7 @@ export const BUSINESS = {
       name: 'MIDC Hingna Road Office & Godown',
       role: 'Office, godown and dispatch',
       blurb:
-        'Our 24x7 operating base at W52, MIDC Hingna Road houses cylinder stock, cryocans, and dispatch for Nagpur, Butibori, Kalmeshwar, Kamptee, Wadi, and nearby Vidarbha districts.',
+        'Our 24x7 operating base at W52, MIDC Hingna Road houses cylinder stock, cryocans, and dispatch for Nagpur, nearby MIDC industrial estates, and surrounding Vidarbha districts.',
       open24: true,
       streetAddress: 'Sharma Engineering Works, W52, near Digdoh Gram Panchayat, MIDC, Hingna Road',
       postalCode: '440016',
@@ -90,29 +90,15 @@ export const waLink = (text: string) =>
   `https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(text)}`;
 
 export const SERVICE_AREAS_SCHEMA = [
-  'Nagpur',
-  'Sadar',
-  'Hingna',
-  'Butibori',
-  'Kamptee',
-  'Kalmeshwar',
-  'Wadi',
-  'Koradi',
-  'Mauda',
-  'Wardha',
-  'Bhandara',
-  'Gondia',
-  'Chandrapur',
-  'Amravati',
-].map((name) => ({ '@type': 'City', name }));
-
-const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+  { '@type': 'City', name: 'Nagpur' },
+  { '@type': 'AdministrativeArea', name: 'Vidarbha, Maharashtra' },
+];
 
 export function businessGraph() {
   const { url, name, phone, email, founded } = BUSINESS;
   const orgId = `${url}/#organization`;
   const hours = [{ '@type': 'OpeningHoursSpecification', dayOfWeek: DAYS, opens: '00:00', closes: '23:59' }];
-  const areas = [...BUSINESS.serviceCore, ...BUSINESS.serviceExtended].map((n) => ({ '@type': 'City', name: n }));
+  const areas = SERVICE_AREAS_SCHEMA;
   return {
     '@context': 'https://schema.org',
     '@graph': [

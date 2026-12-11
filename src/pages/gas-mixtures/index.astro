@@ -27,6 +27,31 @@ const items = await getCollection('gas-mixtures');
       </a>
     ))}
   </section>
+
+  <section class="lp" style="padding-block: 0 var(--space-section)">
+    <h2 class="lp-h2">Gas mixture selection guide</h2>
+    <p class="lp-p">Match the pre-blended gas mixture to your welding, laboratory, or fire suppression process.</p>
+    <div style="overflow-x: auto;">
+      <table class="lp-table">
+        <thead>
+          <tr>
+            <th>Mixture</th>
+            <th>Typical composition</th>
+            <th>Primary use</th>
+            <th>Key advantage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><a class="lp-link" href="/gas-mixtures/argoshield/">Argoshield</a></td><td>Argon + CO2 (e.g. 80/20 or 82/18)</td><td>MIG / MAG welding on mild steel</td><td>Lower spatter and cleaner weld bead than pure CO2</td></tr>
+          <tr><td><a class="lp-link" href="/gas-mixtures/p10-gas/">P10 Gas</a></td><td>90% Argon + 10% Methane</td><td>XRF spectrometers and gas-flow proportional counters</td><td>Stable ionisation quenching and repeatable detector counts</td></tr>
+          <tr><td><a class="lp-link" href="/gas-mixtures/hydrogen-nitrogen-mixture/">Forming Gas</a></td><td>5% to 10% Hydrogen in Nitrogen</td><td>Stainless steel annealing, brazing, root purging</td><td>Prevents oxidation while staying below explosive H2 limits</td></tr>
+          <tr><td><a class="lp-link" href="/gas-mixtures/zero-air/">Zero Air</a></td><td>Synthetic air (&lt;0.1 ppm hydrocarbons)</td><td>GC-FID instruments and emission analyzers</td><td>Clean baseline without moisture or hydrocarbon drift</td></tr>
+          <tr><td><a class="lp-link" href="/gas-mixtures/breathing-air/">Breathing Air</a></td><td>20.9% O2 in N2 (oil- and CO-free)</td><td>SCBA sets, confined-space entry, sandblasting</td><td>Tested to respiratory purity limits</td></tr>
+          <tr><td><a class="lp-link" href="/gas-mixtures/argonite/">Argonite (IG-55)</a></td><td>50% Argon + 50% Nitrogen</td><td>Server rooms, electrical panels, clean-agent suppression</td><td>Zero residue, safe for electronics</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 </BaseLayout>
 
 <style>

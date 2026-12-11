@@ -27,6 +27,32 @@ const items = await getCollection('refrigerants');
       </a>
     ))}
   </section>
+
+  <section class="lp" style="padding-block: 0 var(--space-section)">
+    <h2 class="lp-h2">Refrigerant comparison: ASHRAE class, ODP and GWP</h2>
+    <p class="lp-p">Use this quick reference to compare ozone depletion potential (ODP), global warming potential (GWP, AR4), ASHRAE safety classification and typical HVAC applications across the six refrigerants stocked at our Nagpur depot.</p>
+    <div style="overflow-x: auto;">
+      <table class="lp-table">
+        <thead>
+          <tr>
+            <th>Refrigerant</th>
+            <th>ASHRAE class</th>
+            <th>ODP</th>
+            <th>GWP</th>
+            <th>Typical application</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><a class="lp-link" href="/refrigerants/r134a/">R134a</a></td><td>A1 (Non-flammable)</td><td>0</td><td>1430</td><td>Automotive AC, domestic refrigerators, medium-temp chillers</td></tr>
+          <tr><td><a class="lp-link" href="/refrigerants/r410a/">R410A</a></td><td>A1 (Non-flammable)</td><td>0</td><td>2088</td><td>Modern split ACs, VRF systems, heat pumps</td></tr>
+          <tr><td><a class="lp-link" href="/refrigerants/r407c/">R407C</a></td><td>A1 (Non-flammable)</td><td>0</td><td>1774</td><td>Packaged AC units, R22 retrofit chillers</td></tr>
+          <tr><td><a class="lp-link" href="/refrigerants/r404a/">R404A</a></td><td>A1 (Non-flammable)</td><td>0</td><td>3920</td><td>Cold rooms, walk-in freezers, low-temp commercial display</td></tr>
+          <tr><td><a class="lp-link" href="/refrigerants/r22/">R22</a></td><td>A1 (Non-flammable)</td><td>0.055</td><td>1810</td><td>Servicing legacy residential and commercial AC systems</td></tr>
+          <tr><td><a class="lp-link" href="/refrigerants/r123/">R123</a></td><td>B1 (Higher toxicity, non-flammable)</td><td>0.012</td><td>77</td><td>Low-pressure centrifugal water chillers</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 </BaseLayout>
 
 <style>

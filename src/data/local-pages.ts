@@ -178,10 +178,15 @@ export const LOCAL_PAGES: LocalPage[] = [
         { href: '/medical/nitrous-oxide/', label: 'Medical nitrous oxide (N2O)' },
         { href: '/medical/medical-gas-pipeline-system/', label: 'Medical gas pipeline (MGPS)' },
       ] },
-      { h2: 'Home care and hospital delivery areas in Nagpur', paras: ['We deliver across Sadar, Civil Lines, Dharampeth, Dhantoli, Ramdaspeth, Sitabuldi, Hingna, Manish Nagar, Wardha Road, Kamptee, Wadi, and Butibori from our MIDC Hingna Road godown.'], links: [{ href: '/service-area/', label: 'View all Nagpur delivery areas' }] },
+      { h2: 'Medical oxygen cylinder runtime and valve guide', paras: ['Approximate continuous flow duration for a full IP-grade medical oxygen cylinder (150 bar fill pressure). Actual duration varies with line leaks, humidifier setup and residual pressure left in the cylinder.'], table: { head: ['Cylinder size', 'Usable gas volume', 'At 2 LPM', 'At 4 LPM', 'At 6 LPM', 'Valve / regulator fit'], rows: [
+        ['10L B-Type (Home / Ambulance)', 'Approx. 1,500 L', '11 to 12 hours', '5.5 to 6 hours', '3.5 to 4 hours', 'Pin-Index (yoke) or Bullnose (specify when ordering)'],
+        ['46.7L Jumbo D-Type (Hospital)', 'Approx. 7,000 L', '55 to 58 hours', '27 to 29 hours', '18 to 19 hours', 'Bullnose valve (standard hospital regulator / manifold)'],
+      ] } },
+      { h2: 'Choosing between 10L B-Type and 46.7L D-Type cylinders', list: ['10L B-Type cylinders are compact and suited for home patient care, clinics, and ambulance backup.', '46.7L Jumbo D-Type cylinders are built for hospital manifold banks and continuous ward supply.', 'Specify whether you also need an oxygen flowmeter, humidifier bottle, or mask kit when calling for dispatch from our MIDC Hingna Road godown.'], links: [{ href: '/service-area/', label: 'View Nagpur delivery zones' }] },
     ],
     faq: [
       { q: 'Can I rent a 10L medical oxygen cylinder for home care in Nagpur?', a: 'Yes. We provide 10L B-Type and 47L Jumbo D-Type medical oxygen cylinders on rent in Nagpur along with flowmeters, humidifier bottles, and masks.' },
+      { q: 'How long does a 10L B-Type medical oxygen cylinder last at home?', a: 'A full 10L B-Type cylinder holds roughly 1,500 litres of oxygen. At 2 litres per minute (LPM) it lasts about 11 to 12 hours, and at 4 LPM about 5.5 to 6 hours.' },
       { q: 'Are medical oxygen refills available at night in Nagpur?', a: 'Yes. Call +91-7743916090 anytime, 24 hours a day, 7 days a week.' },
     ],
   },

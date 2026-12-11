@@ -16,9 +16,11 @@
   Vary: Accept
 
 /llms.txt
+  X-Robots-Tag: noindex
   Content-Type: text/markdown; charset=utf-8
 
 /llms-full.txt
+  X-Robots-Tag: noindex
   Content-Type: text/markdown; charset=utf-8
 
 /feeds/openai-products.jsonl
@@ -55,3 +57,15 @@
 /.well-known/openapi.json
   Content-Type: application/openapi+json; charset=utf-8
   Access-Control-Allow-Origin: *
+
+/js/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/site.webmanifest
+  Cache-Control: public, max-age=604800
+
+/favicon*.png
+  Cache-Control: public, max-age=2592000
+
+/android-chrome-*.png
+  Cache-Control: public, max-age=2592000

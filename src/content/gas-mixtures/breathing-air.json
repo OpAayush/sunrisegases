@@ -30,7 +30,12 @@
     "sdsUrl": "/documents/sds/breathing-air.pdf",
     "hazardClass": "Non-flammable gas"
   },
-  "images": [],
+  "images": [
+    {
+      "src": "../../assets/products/calibration-gas-mixtures.webp",
+      "alt": "Compressed breathing air gas cylinders supplied in Nagpur"
+    }
+  ],
   "seo": {
     "title": "Breathing Air Cylinders in Nagpur | Sunrise Gases",
     "description": "Oil-free compressed breathing air cylinders in Nagpur for SCBA sets, confined space entry, firefighting and industrial safety. 24x7 supply. Call +91-7743916090."

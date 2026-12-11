@@ -7,13 +7,13 @@ import { getCollection } from 'astro:content';
 const items = await getCollection('biomass-fuel');
 ---
 
-<BaseLayout title="Biomass Fuel & Sawdust Briquettes Nagpur | Sunrise Gases" description="High-calorific 90mm sawdust biomass briquettes (white coal) for industrial boilers in Nagpur, Hingna MIDC, Butibori and Vidarbha. Call +91-7743916090.">
+<BaseLayout title="Biomass Fuel & Sawdust Briquettes Nagpur | Sunrise Gases" description="High-calorific 90mm sawdust biomass briquettes (white coal) for industrial boilers in Nagpur and across Vidarbha. Call +91-7743916090.">
   <header class="catalog-hero">
     <h1 class="catalog-title">Biomass Fuel</h1>
     <p class="catalog-subtitle">90mm eco-friendly sawdust and agricultural waste biomass briquettes (industrial white coal) in Nagpur.</p>
   </header>
 
-  <div class="lp" style="padding-block: 1.25rem 0"><p class="lp-p">High-calorific, low-ash 90mm sawdust and agro-waste biomass briquettes supplied in bulk across Nagpur, MIDC Hingna, Butibori, Kalmeshwar, and Vidarbha factories.</p></div>
+  <div class="lp" style="padding-block: 1.25rem 0"><p class="lp-p">High-calorific, low-ash 90mm sawdust and agro-waste biomass briquettes supplied in bulk across Nagpur, local MIDC industrial estates, and Vidarbha factories.</p></div>
 
   <section class="catalog-grid">
     {items.sort((a, b) => a.data.name.localeCompare(b.data.name)).map((item) => (

@@ -31,7 +31,7 @@ export function toMarkdown(collection: string, d: any): string {
     `- WhatsApp: https://wa.me/${BUSINESS.whatsapp}`,
     `- Email: ${BUSINESS.email}`,
     '- Orders taken 24 hours a day, 7 days a week',
-    '- Delivery: Own fleet across Nagpur (Sadar, MIDC Hingna, Butibori, Kalmeshwar, Kamptee) and nearby districts within 200 km',
+    '- Delivery: Own fleet across Nagpur, nearby MIDC industrial estates, and Vidarbha districts within 200 km',
     '',
   );
   return L.join('\n');

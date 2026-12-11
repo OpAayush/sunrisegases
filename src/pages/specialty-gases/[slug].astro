@@ -2,6 +2,7 @@
 import ProductDetailLayout from '../../layouts/ProductDetailLayout.astro';
 import DetailExtras from '../../components/DetailExtras.astro';
 import { getCollection } from 'astro:content';
+import { SERVICE_AREAS_SCHEMA } from '../../data/business';
 
 export async function getStaticPaths() {
   const items = await getCollection('specialty-gases');
@@ -35,12 +36,7 @@ const serviceSchema = {
     "name": "Sunrise Gases",
     "@id": "https://sunrisegases.com/#organization",
   },
-  "areaServed": [
-    { "@type": "City", "name": "Nagpur" },
-    { "@type": "City", "name": "Kamptee" },
-    { "@type": "City", "name": "Hingna" },
-    { "@type": "City", "name": "Kalmeshwar" },
-  ],
+  "areaServed": SERVICE_AREAS_SCHEMA,
   "image": data.images?.[0] ? `https://sunrisegases.com${data.images[0].src.src}` : undefined,
 };
 ---

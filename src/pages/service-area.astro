@@ -5,33 +5,72 @@ import { BUSINESS } from '../data/business';
 import { LOCAL_PAGES } from '../data/local-pages';
 import '../styles/local-pages.css';
 
+const zones = [
+  {
+    zone: 'Nagpur City & Central Areas',
+    examples: 'Sadar, central Nagpur, residential and hospital zones',
+    dispatch: 'Same-day local delivery from MIDC Hingna Road; billing and enquiries also handled at Sadar office',
+  },
+  {
+    zone: 'Nagpur Industrial Belt (MIDC)',
+    examples: 'Hingna MIDC, Butibori MIDC, Kalmeshwar, Kamptee, Wadi',
+    dispatch: 'Dedicated commercial cylinder and manifold runs 24x7 with exchange and bulk scheduling',
+  },
+  {
+    zone: 'Regional Vidarbha (within ~200 km)',
+    examples: 'Neighbouring districts across Vidarbha and Central India',
+    dispatch: 'Scheduled fleet dispatch on request; call ahead to confirm route timing and minimum order quantity',
+  },
+];
+
 const faqs = [
-  { q: 'Which areas do you deliver gas cylinders to?', a: `We deliver across Nagpur (${BUSINESS.serviceCore.slice(0, 6).join(', ')} and more) and to nearby towns such as ${BUSINESS.serviceCore.slice(6, 11).join(', ')}. Delivery to districts within roughly 200 km of Nagpur is possible, call to confirm your location.` },
-  { q: 'Do you deliver outside Nagpur?', a: `Yes, on request. We serve customers within roughly 200 km of Nagpur, such as ${BUSINESS.serviceExtended.slice(0, 5).join(', ')}, and can arrange longer distances for larger orders.` },
-  { q: 'Where do deliveries dispatch from?', a: 'Deliveries go out from our office and godown on MIDC Hingna Road, Nagpur.' },
+  { q: 'Which areas do you deliver gas cylinders to?', a: 'We deliver across Nagpur city, nearby MIDC industrial estates (including Hingna and Butibori), and surrounding Vidarbha districts within roughly 200 km of Nagpur.' },
+  { q: 'Do you deliver outside Nagpur?', a: 'Yes, on request. We arrange scheduled regional deliveries within roughly 200 km of Nagpur and can coordinate longer runs for bulk industrial or medical orders.' },
+  { q: 'Where do deliveries dispatch from?', a: 'Deliveries are dispatched from our 24x7 office and godown on MIDC Hingna Road, Nagpur.' },
   { q: 'How do I order a gas cylinder delivery in Nagpur?', a: `Call ${BUSINESS.phone} or message us on WhatsApp with the gas, quantity and delivery location. Orders are taken 24 hours a day, 7 days a week.` },
 ];
 const schemas = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 ---
-<BaseLayout title="Gas Cylinder Delivery in Nagpur & Nearby | Sunrise Gases" description="Industrial gas cylinder delivery across Nagpur, Kamptee, Hingna, Butibori, Wardha, Bhandara and more. Orders 24×7. Call +91-7743916090." schemas={schemas} crumbName="Delivery areas">
+<BaseLayout title="Gas Cylinder Delivery Zones in Nagpur | Sunrise Gases" description="24x7 industrial and medical gas cylinder delivery across Nagpur city, local MIDC industrial estates, and Vidarbha within 200 km. Call +91-7743916090." schemas={schemas} crumbName="Delivery areas">
   <article class="lp">
-    <h1 class="lp-title">Gas cylinder delivery in Nagpur and nearby areas</h1>
-    <p class="lp-lead">Sunrise Gases delivers industrial and specialty gas cylinders across Nagpur and the surrounding region. Deliveries are dispatched from our office and godown on MIDC Hingna Road, and orders are taken 24 hours a day.</p>
-    <h2 class="lp-h2">Nagpur and nearby towns</h2>
-    <ul class="lp-chips">{BUSINESS.serviceCore.map((a) => <li>{a}</li>)}</ul>
-    <h2 class="lp-h2">Within roughly 200 km</h2>
-    <p class="lp-p">We also serve customers in these districts. Please call to confirm delivery and timing for your location.</p>
-    <ul class="lp-chips">{BUSINESS.serviceExtended.map((a) => <li>{a}</li>)}</ul>
+    <h1 class="lp-title">Gas cylinder delivery across Nagpur and Vidarbha</h1>
+    <p class="lp-lead">Sunrise Gases operates its own cylinder and cryocan delivery fleet from our MIDC Hingna Road godown, serving factories, hospitals, laboratories, and workshops across Nagpur and within roughly 200 km.</p>
+
+    <h2 class="lp-h2">Delivery zones and dispatch</h2>
+    <table class="lp-table">
+      <thead>
+        <tr>
+          <th>Zone</th>
+          <th>Coverage</th>
+          <th>Dispatch &amp; scheduling</th>
+        </tr>
+      </thead>
+      <tbody>
+        {zones.map((z) => (
+          <tr>
+            <td><strong>{z.zone}</strong></td>
+            <td>{z.examples}</td>
+            <td>{z.dispatch}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+
     <h2 class="lp-h2">How ordering works</h2>
     <ol class="lp-steps">
       <li>Call {BUSINESS.phone} or WhatsApp us the gas or product, quantity and delivery location.</li>
-      <li>We confirm availability and delivery time.</li>
-      <li>Your cylinders are transported to your address from our <a class="lp-link" href="/locations/hingna-midc/">MIDC Hingna Road godown</a>.</li>
+      <li>We confirm cylinder availability, test-date compliance, and dispatch timing.</li>
+      <li>Your cylinders are delivered directly from our <a class="lp-link" href="/locations/hingna-midc/">MIDC Hingna Road godown</a>.</li>
     </ol>
     <ContactCTA />
     <h2 class="lp-h2">Related services</h2>
     <ul class="lp-chips">{LOCAL_PAGES.map((p) => <li><a class="lp-link" href={`/${p.slug}/`}>{p.crumb}</a></li>)}</ul>
     <h2 class="lp-h2">Frequently asked questions</h2>
-    {faqs.map((f) => (<><h3 class="lp-q">{f.q}</h3><p class="lp-p">{f.a}</p></>))}
+    {faqs.map((f) => (
+      <div class="lp-faq">
+        <h3 class="lp-q">{f.q}</h3>
+        <p class="lp-p">{f.a}</p>
+      </div>
+    ))}
   </article>
 </BaseLayout>

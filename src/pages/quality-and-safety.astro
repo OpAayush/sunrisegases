@@ -21,6 +21,34 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </section>
 
     <section class="page-section">
+      <h2 class="section-title">Indian Cylinder Colour Codes (IS 4379 &amp; IS 3933)</h2>
+      <p class="page-text">Under Indian BIS standards (IS 4379 for industrial gases and IS 3933 for medical gases), cylinder body and shoulder colours identify the gas inside. Always confirm the stencilled gas name and neck label before connecting a regulator.</p>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Gas</th>
+              <th>Body colour</th>
+              <th>Shoulder / neck</th>
+              <th>Typical retest interval</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Industrial Oxygen (O2)</td><td>Black</td><td>Black</td><td>Every 5 years</td></tr>
+            <tr><td>Medical Oxygen (IP)</td><td>Black</td><td>White shoulder</td><td>Every 5 years</td></tr>
+            <tr><td>Nitrogen (N2)</td><td>French grey</td><td>Black neck band</td><td>Every 5 years</td></tr>
+            <tr><td>Argon (Ar)</td><td>Peacock blue</td><td>Peacock blue</td><td>Every 5 years</td></tr>
+            <tr><td>Carbon Dioxide (CO2)</td><td>Black</td><td>White / aluminium neck</td><td>Every 5 years</td></tr>
+            <tr><td>Dissolved Acetylene (C2H2)</td><td>Maroon</td><td>Maroon</td><td>Porous mass check per PESO rules</td></tr>
+            <tr><td>Hydrogen (H2)</td><td>Signal red</td><td>Signal red</td><td>Every 5 years</td></tr>
+            <tr><td>Helium (He)</td><td>Middle brown</td><td>Middle brown</td><td>Every 5 years</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="page-text" style="margin-top: 1rem;"><strong>How to read the hydrostatic test date:</strong> Look on the stamped metal shoulder ring near the valve for the month and year (for example, <code>06/24</code> or <code>Q2-24</code>) alongside the PESO testing station mark. Seamless high-pressure cylinders for non-corrosive gases require periodic hydrostatic stretch testing every 5 years; corrosive or toxic gases require shorter intervals (typically 2 years) under the Gas Cylinders Rules, 2016.</p>
+    </section>
+
+    <section class="page-section">
       <h2 class="section-title">Request Safety Documentation</h2>
       <p class="page-text">Need an MSDS, cylinder test certificate, or purity report for your Nagpur facility? Call +91-7743916090, WhatsApp us, or email contact@sunrisegases.com and we will send it promptly.</p>
       <a href="/gases/" class="page-link">Browse all gases &rarr;</a>
@@ -39,4 +67,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   .page-text:last-child { margin-bottom: 0; }
   .page-link { color: var(--color-accent-text); font-weight: 500; }
   .page-link:hover { text-decoration: underline; }
+  .table-wrap { overflow-x: auto; margin-top: 0.75rem; }
+  .spec-table { border-collapse: collapse; width: 100%; max-width: 760px; background: var(--color-card); border-radius: 12px; overflow: hidden; font-size: var(--text-small); }
+  .spec-table th, .spec-table td { text-align: left; padding: 0.65rem 0.9rem; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+  .spec-table thead th { background: var(--color-marigold-glow); color: var(--color-text); font-weight: 600; }
 </style>
